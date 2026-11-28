@@ -14,7 +14,7 @@ player_id,nombre,edad,perfil,especialidad,tsi,cierre_ht,ultimo_precio_visto,vist
 518197957,Lambert,,,,,2026-11-26 17:26,1000,,1000,Satoshian FC,ganado sin competencia
 518264864,Goodwin,,,,,2026-11-26 19:21,1000,,1000,Satoshian FC,ganado sin competencia
 518291831,MacDonald,,PM7 D5 P2 (17a29d),,700,2026-11-27 20:38,1000,,1000,Satoshian FC,ganado sin competencia (tope 3000)
-518292968,Shear,,PM7 D5 P5 W5,,1350,2026-11-27 21:43,85000,2026-11-27 16:00,,,"en curso: 85000 (RKP Rybnik), 18 pujas a 6 h del cierre"
+518292968,Shear,,PM7 D5 P5 W5,,1350,2026-11-27 21:43,85000,2026-11-27 16:00,93000,Al Frente,"en curso: 85000 (RKP Rybnik), 18 pujas a 6 h del cierre"
 518295225,Tucker,,W6 PM4 P5,Technical,490,2026-11-28 00:44,1000,,1000,Satoshian FC,ganado y despedido el 28-nov (sin encaje)
 518312843,Quintanilla,,W8 PM3 (17a0d),,700,2026-11-29 00:31,5000,,,,no se defiende; mediana de mercado 3000
 518280504,Emil Stanke,17a2d,PM7 D6,,800,2026-11-27 05:18,28000,2026-11-27 03:01,29000,FC Viking Čierny Balog,vendido (último precio visto 28000); nos retiramos en 16500
@@ -24,19 +24,26 @@ player_id,nombre,edad,perfil,especialidad,tsi,cierre_ht,ultimo_precio_visto,vist
 516993496,Dimitar Taskov,17a41d,PM8 D5,,1590,2026-11-27 10:01,15000,2026-11-27 08:44,91000,Kedluby,fuera: Kedluby igualó 15000 y agotó nuestro autobid (tope 15000)
 518283748,Nemesi Parés,17a26d,PM7 D5 W5,,870,2026-11-27 11:59,0,2026-11-26 22:39,,,respaldo (tope 2000) solo si se pierden Miolli y Taskov
 518282286,Helmi Schwander,17a38d,PM7 D5,Unpredictable,600,2026-11-27 09:01,0,2026-11-26 22:39,,,respaldo descartado por horario (cierra antes que Taskov y Miolli)
-516208365,Maximilian Stueber,17a79d,PM8 D6,,2340,2026-11-27 21:08,45000,2026-11-27 16:00,,,"en curso: 45000 (Grimskär), 40 pujas a 5 h del cierre"
+516208365,Maximilian Stueber,17a79d,PM8 D6,,2340,2026-11-27 21:08,45000,2026-11-27 16:00,77000,VV Leeuwarden 83,"en curso: 45000 (Grimskär), 40 pujas a 5 h del cierre"
 516351334,Óscar Gil,17a76d,PM8 D7,,2420,2026-11-28 16:00,17000,2026-11-28 06:08,235000,DONG NAI CITY,"autobid nuestro hasta 25000; 17 pujas. Historial: 94000 (18-sep, 17a6d, TSI 1310) -> 136680 (15-nov, 17a64d, TSI 2100) -> 153000 (24-nov, 17a73d, vendedor y comprador Veganitos: venta no completada)"
-518218441,Gerhart Umfahrer,17a72d,PM7 D6,Powerful,1050,2026-11-27 23:17,4000,2026-11-27 23:01,,,FC Uni-Gießen pujó 4000 a 16 min del cierre; no se defendió (72 días: al límite para subir antes de los 18)
-516794237,Ivo Sturzenegger,17a53d,PM7 D6 P4,,1140,2026-11-27 22:10,0,2026-11-27 08:55,,,no pujado: 'controversial person'
-518283428,Mattias Granath,17a68d,PM7 D6,Powerful,1040,2026-11-27 11:25,1000,2026-11-27 08:54,,,no pujado: 'controversial person'
-518299653,Domenik Mileder,17a17d,PM7 D6,Powerful,1050,2026-11-28 08:53,1000,2026-11-27 08:56,,,no pujado: 'controversial person'
-516709534,Lajos Sinkovits,17a60d,PM6 D7 W5 SC5,,3100,2026-11-28 19:55,24000,2026-11-28 19:49,,,"LIBINAKI 24000 a 6 min del cierre; por encima del tope 21000, fuera"
+518218441,Gerhart Umfahrer,17a72d,PM7 D6,Powerful,1050,2026-11-27 23:17,4000,2026-11-27 23:01,4000,FC Uni-Gießen,FC Uni-Gießen pujó 4000 a 16 min del cierre; no se defendió (72 días: al límite para subir antes de los 18)
+516794237,Ivo Sturzenegger,17a53d,PM7 D6 P4,,1140,2026-11-27 22:10,0,2026-11-27 08:55,4000,B Constitución,no pujado: 'controversial person'
+518283428,Mattias Granath,17a68d,PM7 D6,Powerful,1040,2026-11-27 11:25,1000,2026-11-27 08:54,3000,De schellekes,no pujado: 'controversial person'
+518299653,Domenik Mileder,17a17d,PM7 D6,Powerful,1050,2026-11-28 08:53,1000,2026-11-27 08:56,233580,F.C Berghem,no pujado: 'controversial person'
+516709534,Lajos Sinkovits,17a60d,PM6 D7 W5 SC5,,3100,2026-11-28 19:55,24000,2026-11-28 19:49,30000,LIBINAKI,"LIBINAKI 24000 a 6 min del cierre; por encima del tope 21000, fuera"
 517853821,Lang Pingsheng,17a25d,PM7 D6 SC6,,1580,2026-11-29 18:11,1000,2026-11-28 01:52,,,puja nuestra 1000 (tope 16000); pleasant
 518266902,Mikhail Balakhnichev,17a29d,PM6 D7 W6 P5,,1820,2026-11-30 06:14,1000,2026-11-27 09:15,,,pendiente de cupo (tope 10000); pleasant
 518308472,Kurt Kuchenheim,17a40d,PM6 D7 P4,,1210,2026-11-29 19:50,5000,2026-11-27 09:15,,,pendiente de cupo (tope 8000); pleasant
 517263360,Rashid Salemi,17a30d,PM6 D7 W5,,1140,2026-11-29 18:28,1000,2026-11-28 01:52,,,puja nuestra 1000 (tope 6000); pleasant
-517020187,Riccardo Grezar,17a67d,PM7 D5 P5 W5 SC5,,2010,2026-11-27 18:43,1000,2026-11-27 09:05,,,no pujado: controversial person
-518215643,Manuel Barbui,17a78d,PM7 D5 SC5,,1320,2026-11-27 16:36,0,2026-11-27 09:05,,,no pujado: controversial person
+517020187,Riccardo Grezar,17a67d,PM7 D5 P5 W5 SC5,,2010,2026-11-27 18:43,1000,2026-11-27 09:05,2000,minorcateam,no pujado: controversial person
+518215643,Manuel Barbui,17a78d,PM7 D5 SC5,,1320,2026-11-27 16:36,0,2026-11-27 09:05,1000,Fc Swieselo,no pujado: controversial person
 518299071,Pjotr van Turenhout,17a30d,PM6 P6 D5,,1290,2026-11-28 21:06,30000,2026-11-28 20:47,,,Took Army FC 30000 (10 pujas); autobid nuestro agotado en el tope 30000; fuera
 516987223,Edo Šegarić,17a47d,PM6 P6 D5 W6,,2200,2026-11-29 13:30,1000,2026-11-28 05:12,,,puja nuestra 1000 (tope 15000); sympathetic
-517244269,Saša Sinkić,17a35d,PM6 P6 D5,,1460,2026-11-28 15:57,5000,2026-11-28 05:05,,,no pujado: controversial person
+517244269,Saša Sinkić,17a35d,PM6 P6 D5,,1460,2026-11-28 15:57,5000,2026-11-28 05:05,7000,FC Loučka,no pujado: controversial person
+518301531,Vitaliy Yashnov,17a27d,PM6 P6 D5,,830,2026-11-28 11:58,1000,2026-11-28 05:00,2000,Mogilno CMG,no pujado
+517797827,Leo Heinen,17a53d,PM6 P7,,1570,2026-11-28 15:25,1000,2026-11-28 05:00,11000,SPQR URBE,no pujado
+517918383,Magnus Bakkan,17a26d,PM6 P7,,1310,2026-11-28 12:22,15000,2026-11-28 05:00,16000,ARC MAR,no pujado
+516793854,Mykhailo Kaplun,17a67d,PM6 P7 D5 W5 SC5 St8,,3290,2026-11-27 23:21,4000,2026-11-27 16:10,34000,Falkirk2024,no pujado
+516569254,Marlon Emonts,17a62d,PM6 P7 W6 St7,,2070,2026-11-27 23:26,0,2026-11-27 16:10,5000,FC Financial F...,no pujado
+518119671,Oras Vähäsoini,17a39d,PM6 P6 D5,,1360,2026-11-28 10:56,22000,2026-11-28 05:00,22000,Lares C.F.,no pujado; comprado 10 días antes en 2000
+517870768,Lui Witt,17a30d,PM6 P6,Technical,880,2026-11-28 05:41,7000,2026-11-28 05:00,7000,Took Army FC,no pujado

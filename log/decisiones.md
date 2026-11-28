@@ -331,3 +331,4 @@ Ejecutado:
 - 28-nov: revisión de juveniles (derrota 7–1, tres jugadores señalados por el entrenador, 4 habilidades por revelar). El sistema de seguridad bloqueó los clics de 'reveal'; queda para Joan. Detalle en docs/cantera-plantilla.md.
 - 28-nov 20:47 HT: van Turenhout en 30,000 (Took Army FC, 10 pujas): autobid nuestro agotado en el tope; no se persigue. Autobid gratis libre de nuevo.
 - 28-nov 20:50 HT: Šegarić: nos había superado FC Bobruisk (2,000); puesto el autobid gratis hasta 25,000 (va en 3,000 nuestro).
+- 28-nov 20:55 HT: revisados los precios finales de 17 subastas seguidas (tabla en docs/base-de-precios.md).

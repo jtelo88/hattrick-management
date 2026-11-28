@@ -34,3 +34,27 @@ Antes de pujar, calcular el aporte del candidato con `tools/aporte.py` (ver `doc
 | PM8 + P6 | 246,000 | 99,000–650,000 | 128,000 · 180,000 |
 
 Comparación con defensa: PM7+D6 mediana 4,000; PM8+D6 mediana 102,990. **Pases 6 vale mucho más que defensa 6 en un jugador de jugadas.** Los de más de 100 días y sin especialidad caen a 4,000–5,000.
+
+## Precios finales reales de subastas seguidas (27–28 nov 2026) [juego, historial de cada jugador]
+
+| Jugador | Perfil | Edad | TSI | Precio final | ¿Pujamos? |
+|---|---|---|---|---|---|
+| Barbui | PM7 D5 | 78 d | 1,320 | 1,000 | no (controversial) |
+| Grezar | PM7 D5 P5 W5 SC5 | 67 d | 2,010 | 2,000 | no (controversial) |
+| Yashnov | PM6 P6 D5 | 27 d | 830 | 2,000 | no |
+| Granath | PM7 D6, Powerful | 68 d | 1,040 | 3,000 | no (controversial) |
+| Sturzenegger | PM7 D6 | 53 d | 1,140 | 4,000 | no (controversial) |
+| Umfahrer | PM7 D6, Powerful | 72 d | 1,050 | 4,000 | sí, no defendido |
+| Emonts | PM6 P7 W6 | 62 d | 2,070 | 5,000 | no |
+| Sinkić | PM6 P6 D5 | 35 d | 1,460 | 7,000 | no (controversial) |
+| Witt | PM6 P6, Technical | 30 d | 880 | 7,000 | no |
+| Heinen | PM6 P7 | 53 d | 1,570 | 11,000 | no |
+| Leisibach | PM7 D5, Unpredictable | 3 d | 660 | 15,000 | sí |
+| Bakkan | PM6 P7 | 26 d | 1,310 | 16,000 | no |
+| Vähäsoini | PM6 P6 D5 | 39 d | 1,360 | 22,000 | no |
+| Stanke | PM7 D6 | 2 d | 800 | 29,000 | sí, tope 16,500 |
+| Sinkovits | PM6 D7 | 60 d | 3,100 | 30,000 | sí, tope 21,000 |
+| van Turenhout | PM6 P6 D5 | 30 d | 1,290 | ≥ 30,000 | sí, tope 30,000 |
+| Kaplun | PM6 P7 D5 W5 SC5 | 67 d | 3,290 | 34,000 | no |
+
+Lectura: el precio lo decide cuántos pujan, no el perfil. Perfiles casi iguales cerraron entre 2,000 y 30,000 el mismo día. Con tope de 35,000 habríamos ganado todos los de esta tabla salvo quizá van Turenhout.
