@@ -39,22 +39,27 @@
 - [ ] Reservar amistoso juvenil a partir del 30-nov.
 - [ ] Revisión en la semana 6: calidad de prospectos y 2.º scout.
 
-## Pujas vigentes y topes (actualizado 28-nov 06:15 HT) — manda sobre cualquier recordatorio viejo
+## Pujas vigentes y topes (actualizado 28-nov 21:00 HT) — manda sobre cualquier recordatorio viejo
 
-**Regla de Joan: no comprar jugadores de más.** Máximo 6 compras nuevas además de MacDonald. Los respaldos solo entran si se pierde uno de la lista, nunca además.
+**Reglas aprobadas por Joan (28-nov):**
+- No comprar jugadores de más: máximo 6 compras nuevas además de MacDonald. Nunca más de 6 pujas vivas a la vez.
+- Puja de apertura de 1,000 en todo candidato que cumpla el perfil y no tenga postor; soltar los que se disparen.
+- **Tope 35,000** si tiene pases 6–7 o defensa 7 y **TSI ≥ 1,500**; **tope 15,000** si TSI < 1,500. Lang (PM7+D6) mantiene 30,000.
+- No se compra "controversial person" ni "nasty fellow".
+- Techo de gasto total: 150,000.
+- Host actual: www89. Autobid gratis: uno a la vez (ahora en Šegarić).
 
-| Jugador | ID | Perfil | Tope | Cierra (HT) | Estado |
-|---|---|---|---|---|---|
-| Sinkovits | 516709534 | PM6+D7 | 21,000 | 28-nov 19:55 | PERDIDO: pasó de 21,000 (24,000 de LIBINAKI) |
-| van Turenhout | 518299071 | PM6+P6 | 30,000 | 28-nov 21:06 | PERDIDO: Took Army FC llegó a 30,000 (nuestro tope) |
-| Šegarić | 516987223 | PM6+P6 | 25,000 | 29-nov 13:30 | autobid nuestro hasta 25,000 (va en 3,000; rival FC Bobruisk) |
-| Lang | 517853821 | PM7+D6 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
-| Salemi | 517263360 | PM6+D7 | 6,000 | 29-nov 18:28 | puja nuestra 1,000 |
-| Balakhnichev | 518266902 | PM6+D7 | 10,000 | 30-nov 06:14 | sin pujar; solo si a esa hora hay menos de 6 compras nuevas aseguradas o vivas |
-| Gil | 516351334 | PM8+D7 | autobid 25,000 | 28-nov 16:00 | vendido en 235,000 a otro equipo |
-| Quintanilla | 518312843 | extremo | no se defiende | 29-nov 00:31 | puja nuestra 5,000 (no se puede retirar) |
+| Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado |
+|---|---|---|---|---|---|---|
+| Bazaga | 517154040 | PM6+P7 | 1,130 | 15,000 | 28-nov 22:36 | puja nuestra 2,000 |
+| Šegarić | 516987223 | PM6+P6+D5+W6 | 2,200 | 35,000 | 29-nov 13:30 | autobid nuestro (va en 5,000). Su dueño lo compró en 86,000 el 18-oct |
+| Mikić | 518077629 | PM7+P6, Technical | 1,720 | 35,000 | 29-nov 17:22 | sin pujar (rival en 3,000); entrar cerca del cierre |
+| Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
+| Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000 |
+| Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | sin pujar (rival en 1,000); entrar cerca del cierre |
+| Quintanilla | 518312843 | extremo | — | no se defiende | 29-nov 00:31 | puja nuestra 5,000 (no se puede retirar) |
 
-Techo de gasto total en compras: 150,000. No se compra "controversial" ni "nasty".
+Perdidos: Sinkovits (30,000), van Turenhout (≥30,000), Gil (235,000). Descartados por personalidad: Pérez 518317360 (nasty), Nizovich, Gallice.
 
 ## Ideas a futuro (no aprobadas, solo anotadas)
 - **Reforzar delanteros con jugadores hechos (27–31 años)** [idea de Joan, 28-nov]. Hoy: Sanders SC7, Atwood SC7, Gilland SC6; ataque central 4.25 y laterales 3.50–3.75 en el amistoso del 25-nov. Mercado [juego, 28-nov]: anotación 9–10 por 1,000–22,000 y 1,100–1,700/semana de sueldo. Propuesta: 2 delanteros SC 9–10, forma ≥5, resistencia ≥6, tope 20,000 cada uno.

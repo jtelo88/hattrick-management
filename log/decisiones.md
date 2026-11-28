@@ -332,3 +332,4 @@ Ejecutado:
 - 28-nov 20:47 HT: van Turenhout en 30,000 (Took Army FC, 10 pujas): autobid nuestro agotado en el tope; no se persigue. Autobid gratis libre de nuevo.
 - 28-nov 20:50 HT: Šegarić: nos había superado FC Bobruisk (2,000); puesto el autobid gratis hasta 25,000 (va en 3,000 nuestro).
 - 28-nov 20:55 HT: revisados los precios finales de 17 subastas seguidas (tabla en docs/base-de-precios.md).
+- 28-nov 21:00 HT: Joan aprueba (1) pujas de apertura en todos los candidatos del perfil y (2) tope 35,000 con TSI ≥ 1,500 / 15,000 por debajo. Ejecutado: autobid de Šegarić subido a 35,000; puja de 2,000 en Bazaga (PM6+P7, pleasant). Nuevos candidatos: Mikić (PM7+P6 Technical) y Balakhnichev, a pujar cerca del cierre.
