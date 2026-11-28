@@ -47,7 +47,7 @@
 |---|---|---|---|---|---|
 | Sinkovits | 516709534 | PM6+D7 | 21,000 | 28-nov 19:55 | PERDIDO: pasó de 21,000 (24,000 de LIBINAKI) |
 | van Turenhout | 518299071 | PM6+P6 | 30,000 | 28-nov 21:06 | PERDIDO: Took Army FC llegó a 30,000 (nuestro tope) |
-| Šegarić | 516987223 | PM6+P6 | 25,000 | 29-nov 13:30 | puja nuestra 1,000 |
+| Šegarić | 516987223 | PM6+P6 | 25,000 | 29-nov 13:30 | autobid nuestro hasta 25,000 (va en 3,000; rival FC Bobruisk) |
 | Lang | 517853821 | PM7+D6 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
 | Salemi | 517263360 | PM6+D7 | 6,000 | 29-nov 18:28 | puja nuestra 1,000 |
 | Balakhnichev | 518266902 | PM6+D7 | 10,000 | 30-nov 06:14 | sin pujar; solo si a esa hora hay menos de 6 compras nuevas aseguradas o vivas |
