@@ -329,3 +329,4 @@ Ejecutado:
 - 28-nov 19:38 HT: Joan inició sesión; **el host ahora es www89** (leer siempre tabs_context). Gil se vendió en 235,000. Sinkovits: autobid nuestro hasta 21,000 superado (24,000 LIBINAKI) → fuera. van Turenhout: nos superó Took Army FC (2,000); puesto **autobid gratis hasta 30,000** (va en 3,000 nuestro). Juveniles: FC Mjuk Plast 7–1 Satoshian Academy.
 - Método de clic que funciona: navegar → captura de pantalla → clic por coordenadas de la captura. Para el monto: triple clic en el campo y escribir.
 - 28-nov: revisión de juveniles (derrota 7–1, tres jugadores señalados por el entrenador, 4 habilidades por revelar). El sistema de seguridad bloqueó los clics de 'reveal'; queda para Joan. Detalle en docs/cantera-plantilla.md.
+- 28-nov 20:47 HT: van Turenhout en 30,000 (Took Army FC, 10 pujas): autobid nuestro agotado en el tope; no se persigue. Autobid gratis libre de nuevo.
