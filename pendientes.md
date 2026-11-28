@@ -52,12 +52,12 @@
 | Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado |
 |---|---|---|---|---|---|---|
 | Bazaga | 517154040 | PM6+P7 | 1,130 | 15,000 | 28-nov 22:41 | PERDIDO: 16,000 (Moonshine Bandits), nuestro tope era 15,000 |
-| Šegarić | 516987223 | PM6+P6+D5+W6 | 2,200 | 35,000 | 29-nov 13:30 | autobid nuestro (va en 5,000). Su dueño lo compró en 86,000 el 18-oct |
+| Šegarić | 516987223 | PM6+P6+D5+W6 | 2,200 | 35,000 | 29-nov 13:30 | autobid nuestro (va en 11,000, 11 pujas). Su dueño lo compró en 86,000 el 18-oct |
 | Mikić | 518077629 | PM7+P6, Technical | 1,720 | 35,000 | 29-nov 17:22 | sin pujar (rival en 3,000); entrar cerca del cierre |
 | Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
 | Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000 |
 | Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | sin pujar (rival en 1,000); entrar cerca del cierre |
-| Quintanilla | 518312843 | extremo | — | no se defiende | 29-nov 00:31 | puja nuestra 5,000 (no se puede retirar) |
+| Quintanilla | 518312843 | extremo | — | no se defiende | 29-nov 00:31 | superados (6,000, Hanseatic Sales Villains 2); no se defiende: fuera |
 
 Perdidos: Sinkovits (30,000), van Turenhout (≥30,000), Gil (235,000). Descartados por personalidad: Pérez 518317360 (nasty), Nizovich, Gallice.
 
