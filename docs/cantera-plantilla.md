@@ -53,3 +53,17 @@ Todas las habilidades figuran como "unknown" hasta que jueguen y el entrenador l
 | Suplentes | Julian Mier (portero), Adán Chambón, Carl Friedrich Schönau, Trayvon Ponte | 16a |
 
 Tras el partido el entrenador revela habilidades de quien jugó al menos 44 minutos en un puesto entrenable: con eso se reordena la siguiente alineación.
+
+## Jornada 1 (28-nov-2026): FC Mjuk Plast 7–1 Satoshian Academy [juego]
+- Gol nuestro: D. Schaible (27').
+- Calificaciones (ellos / nosotros): mediocampo 4.75 / 3.00; defensa media 6.25 / 3.00; ataque medio 5.25 / 3.25; total 5.50 / ~3.
+- El entrenador juvenil (Shannon Lett) señala a **Jacob Turco, Harrison Henschel y Chase Banker**.
+- Habilidades listas para revelar (botón "reveal!", sin pulsar): Turco → jugadas; Henschel → jugadas y extremo; Banker → pases.
+- Facundo Ocaña tiene especialidad **Head**.
+- Experiencia de formación juvenil: 3-5-2 passable (6), 4-4-2 solid (7).
+- Próximos: 5-dic en casa vs New Kopist Young; 12-dic fuera y 19-dic en casa vs Verts et pas mûrs; 26-dic fuera vs New Kopist Young.
+
+## Conclusiones (validadas con fuentes de la comunidad)
+- El marcador no importa: la cantera no da ingresos ni premios; sirve para descubrir y entrenar.
+- El entrenador revela pocos datos por partido y solo de quien juega ≥ 44 min en puesto entrenable: conviene rotar a los desconocidos por los puestos de medio.
+- Cuesta 10,000/semana (160,000 por temporada). Punto de decisión: tras las 6 semanas mínimas (~6-ene-2027), seguir solo si hay 1–2 prospectos con potencial alto en jugadas o pases.
