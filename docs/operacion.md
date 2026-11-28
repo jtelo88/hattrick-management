@@ -35,3 +35,10 @@
 ## Fuentes de conocimiento
 - Reglamento y guía oficial de Hattrick.
 - hattrick-context-pack (https://github.com/rmagasi/hattrick-context-pack): útil pero no oficial; su tabla numérica de habilidades está desfasada en 1 respecto al juego y sus cifras están en €.
+
+## Mantener viva la sesión de Hattrick (desde 28-nov-2026)
+- La sesión del navegador integrado expira tras unas horas sin actividad (el 28-nov cayó entre las 10:08 y las 16:00 HT).
+- Hay un recordatorio encadenado "Hattrick: mantener sesión viva": cada 170–290 minutos visita 1–2 páginas del club, comprueba que la sesión sigue abierta y se reprograma a sí mismo con un intervalo distinto.
+- Si encuentra la sesión cerrada, avisa a Joan para que inicie sesión en el panel del navegador (Claude no escribe contraseñas).
+- Requisitos: la app de escritorio de Claude abierta y el equipo encendido y con red. Si el equipo duerme, la cadena se retrasa y la sesión puede expirar.
+- Leer siempre el host con tabs_context: cambió de www87 a www89 al volver a iniciar sesión.
