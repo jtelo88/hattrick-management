@@ -45,13 +45,13 @@
 
 | Jugador | ID | Perfil | Tope | Cierra (HT) | Estado |
 |---|---|---|---|---|---|
-| Sinkovits | 516709534 | PM6+D7 | 21,000 | 28-nov 19:55 | superados (6,000); defender cerca del cierre |
-| van Turenhout | 518299071 | PM6+P6 | 30,000 | 28-nov 21:06 | puja nuestra 1,000 |
+| Sinkovits | 516709534 | PM6+D7 | 21,000 | 28-nov 19:55 | PERDIDO: pasó de 21,000 (24,000 de LIBINAKI) |
+| van Turenhout | 518299071 | PM6+P6 | 30,000 | 28-nov 21:06 | autobid nuestro hasta 30,000 (va en 3,000) |
 | Šegarić | 516987223 | PM6+P6 | 25,000 | 29-nov 13:30 | puja nuestra 1,000 |
 | Lang | 517853821 | PM7+D6 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
 | Salemi | 517263360 | PM6+D7 | 6,000 | 29-nov 18:28 | puja nuestra 1,000 |
 | Balakhnichev | 518266902 | PM6+D7 | 10,000 | 30-nov 06:14 | sin pujar; solo si a esa hora hay menos de 6 compras nuevas aseguradas o vivas |
-| Gil | 516351334 | PM8+D7 | autobid 25,000 | 28-nov 16:00 | fuera de la cuenta de puestos; no perseguir |
+| Gil | 516351334 | PM8+D7 | autobid 25,000 | 28-nov 16:00 | vendido en 235,000 a otro equipo |
 | Quintanilla | 518312843 | extremo | no se defiende | 29-nov 00:31 | puja nuestra 5,000 (no se puede retirar) |
 
 Techo de gasto total en compras: 150,000. No se compra "controversial" ni "nasty".
