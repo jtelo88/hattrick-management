@@ -339,3 +339,6 @@ Ejecutado:
 - 29-nov 10:00 HT: aprobado por Joan. Pujas colocadas: Girolamo 19,000; Choi 1,000; Lin 1,000; Stanciu 1,000. Autobid gratis puesto en Lang hasta 30,000. Seis pujas vivas (máximo).
 - 29-nov 13:23 HT: Girolamo perdido por 1,000 (20,000 de Futebol Clube de Abrantes en el último minuto; solo estaba aprobada la salida de 19,000). Šegarić ya va en 62,000. Quedan 5 pujas vivas; Balakhnichev recupera cupo.
 - 29-nov 17:15 HT: Joan aprueba subir topes: Choi 60,000; Lang 50,000; Lin 40,000; Stanciu 20,000 (subida moderada); Salemi se queda en 15,000. Autobid de Lang actualizado a 50,000 (va en 11,000 con 11 pujas).
+- 29-nov 18:11 HT: **Lang Pingsheng GANADO por 11,000** (PM7+D6+SC6, 17a27d, TSI 1,580; autobid tope 50,000, 11 pujas). Primera compra nueva (1 de 6 máx).
+- 29-nov 18:14–18:23 HT: Salemi: autobid gratis puesto hasta 15,000; Kırıkhan Gençlik llegó a 15,000 (15 pujas) → tope alcanzado, no se persigue. Otra vez perdido justo en el tope.
+- 29-nov 18:24 HT: autobid gratis movido a **Choi hasta 60,000** (va en 1,000 nuestro). Pujas vivas: Choi, Lin (1,000), Stanciu (1,000).
