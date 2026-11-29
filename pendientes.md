@@ -46,17 +46,17 @@
 - Puja de apertura de 1,000 en todo candidato que cumpla el perfil y no tenga postor; soltar los que se disparen.
 - **Tope 35,000** si tiene pases 6–7 o defensa 7 y **TSI ≥ 1,500**; **tope 15,000** si TSI < 1,500. Lang (PM7+D6) mantiene 30,000.
 - No se compra "controversial person" ni "nasty fellow".
-- Techo de gasto total: 150,000.
+- Techo de gasto total: 200,000 (29-nov). Si Choi y Lang llegan cerca del tope, Balakhnichev queda fuera.
 - Host actual: www89. Autobid gratis: uno a la vez (ahora en Šegarić).
 
 | Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado (29-nov 10:00 HT) |
 |---|---|---|---|---|---|---|
 | Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | PERDIDO: nos superaron con 20,000 en el último minuto (Futebol Clube de Abrantes) |
-| Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | **autobid nuestro** (va en 1,000). Su dueño pagó 29,000 el 5-nov |
+| Lang | 517853821 | PM7+D6+SC6 | 1,580 | **50,000** | 29-nov 18:11 | **autobid nuestro** (va en 11,000, 11 pujas). Su dueño pagó 29,000 el 5-nov |
 | Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000; defender a mano |
-| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | 35,000 | 30-nov 10:00 | puja nuestra 1,000 |
-| Choi | 516944810 | PM7+D7 | 2,010 | 35,000 | 30-nov 11:04 | puja nuestra 1,000; pasar aquí el autobid cuando cierre Lang |
-| Stanciu | 517316972 | PM7+P6 | 1,400 | 15,000 | 30-nov 21:52 | puja nuestra 1,000 |
+| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **40,000** | 30-nov 10:00 | puja nuestra 1,000 |
+| Choi | 516944810 | PM7+D7 | 2,010 | **60,000** | 30-nov 11:04 | puja nuestra 1,000; pasar aquí el autobid cuando cierre Lang |
+| Stanciu | 517316972 | PM7+P6 | 1,400 | **20,000** | 30-nov 21:52 | puja nuestra 1,000 |
 | Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | vuelve a tener cupo (Girolamo perdido): entrar cerca del cierre hasta 35,000 |
 
 Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
