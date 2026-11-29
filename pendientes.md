@@ -51,13 +51,13 @@
 
 | Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado (29-nov 10:00 HT) |
 |---|---|---|---|---|---|---|
-| Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | puja nuestra 19,000; si nos superan, fuera |
+| Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | PERDIDO: nos superaron con 20,000 en el último minuto (Futebol Clube de Abrantes) |
 | Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | **autobid nuestro** (va en 1,000). Su dueño pagó 29,000 el 5-nov |
 | Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000; defender a mano |
 | Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | 35,000 | 30-nov 10:00 | puja nuestra 1,000 |
 | Choi | 516944810 | PM7+D7 | 2,010 | 35,000 | 30-nov 11:04 | puja nuestra 1,000; pasar aquí el autobid cuando cierre Lang |
 | Stanciu | 517316972 | PM7+P6 | 1,400 | 15,000 | 30-nov 21:52 | puja nuestra 1,000 |
-| Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | SOLO si queda cupo (ya hay 6 pujas vivas) |
+| Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | vuelve a tener cupo (Girolamo perdido): entrar cerca del cierre hasta 35,000 |
 
 Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
 Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić (36,000+), Gil (235,000). Descartado: Mikić (75,000).
