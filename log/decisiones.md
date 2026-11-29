@@ -336,3 +336,4 @@ Ejecutado:
 - 28-nov 22:41 HT: Bazaga perdido por 1,000: pujamos 4,000 → 6,000 → 10,000 → 15,000 (tope) y Moonshine Bandits respondió cada vez (autobid) hasta 16,000. Vale estimado por el juego: 8,486.
 - 29-nov 00:06 HT: Quintanilla superado (6,000 de otro equipo); no se defiende, quedamos libres de esa puja. Šegarić va en 11,000 con nuestro autobid (tope 35,000). Recordatorio viejo pedía tope 10,000 y despedir a Castañeda y Beasley: no aplicado.
 - 29-nov 10:00 HT: barrido completo del mercado (200 jugadores, 8 páginas). Lista de 13 candidatos en docs/candidatos.md. Šegarić superado (36,000) y Mikić en 75,000: fuera. Pujas nuevas NO colocadas: pendientes de aprobación de Joan.
+- 29-nov 10:00 HT: aprobado por Joan. Pujas colocadas: Girolamo 19,000; Choi 1,000; Lin 1,000; Stanciu 1,000. Autobid gratis puesto en Lang hasta 30,000. Seis pujas vivas (máximo).

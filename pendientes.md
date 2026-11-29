@@ -49,17 +49,18 @@
 - Techo de gasto total: 150,000.
 - Host actual: www89. Autobid gratis: uno a la vez (ahora en Šegarić).
 
-| Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado |
+| Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado (29-nov 10:00 HT) |
 |---|---|---|---|---|---|---|
-| Bazaga | 517154040 | PM6+P7 | 1,130 | 15,000 | 28-nov 22:41 | PERDIDO: 16,000 (Moonshine Bandits), nuestro tope era 15,000 |
-| Šegarić | 516987223 | PM6+P6+D5+W6 | 2,200 | 35,000 | 29-nov 13:30 | PERDIDO: 36,000 de otro equipo, por encima del tope 35,000. Su dueño lo compró en 86,000 el 18-oct |
-| Mikić | 518077629 | PM7+P6, Technical | 1,720 | 35,000 | 29-nov 17:22 | DESCARTADO: ya va en 75,000 con 35 pujas |
-| Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
-| Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000 |
-| Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | sin pujar (rival en 1,000); entrar cerca del cierre |
-| Quintanilla | 518312843 | extremo | — | no se defiende | 29-nov 00:31 | superados (6,000, Hanseatic Sales Villains 2); no se defiende: fuera |
+| Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | puja nuestra 19,000; si nos superan, fuera |
+| Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | **autobid nuestro** (va en 1,000). Su dueño pagó 29,000 el 5-nov |
+| Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000; defender a mano |
+| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | 35,000 | 30-nov 10:00 | puja nuestra 1,000 |
+| Choi | 516944810 | PM7+D7 | 2,010 | 35,000 | 30-nov 11:04 | puja nuestra 1,000; pasar aquí el autobid cuando cierre Lang |
+| Stanciu | 517316972 | PM7+P6 | 1,400 | 15,000 | 30-nov 21:52 | puja nuestra 1,000 |
+| Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | SOLO si queda cupo (ya hay 6 pujas vivas) |
 
-Perdidos: Sinkovits (30,000), van Turenhout (≥30,000), Gil (235,000). Descartados por personalidad: Pérez 518317360 (nasty), Nizovich, Gallice.
+Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
+Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić (36,000+), Gil (235,000). Descartado: Mikić (75,000).
 
 ## Ideas a futuro (no aprobadas, solo anotadas)
 - **Reforzar delanteros con jugadores hechos (27–31 años)** [idea de Joan, 28-nov]. Hoy: Sanders SC7, Atwood SC7, Gilland SC6; ataque central 4.25 y laterales 3.50–3.75 en el amistoso del 25-nov. Mercado [juego, 28-nov]: anotación 9–10 por 1,000–22,000 y 1,100–1,700/semana de sueldo. Propuesta: 2 delanteros SC 9–10, forma ≥5, resistencia ≥6, tope 20,000 cada uno.
