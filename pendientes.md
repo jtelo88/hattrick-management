@@ -96,4 +96,11 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 
 ## Reglas permanentes (29-nov, Joan)
 - **Nunca pujar ni poner topes en números redondos** (10,000 / 20,000 / 30,000…). Usar 13,000 / 23,000 / 33,000… Motivo: perdimos Salemi, Bazaga, Girolamo y van Turenhout en el tope exacto o por 1,000; los rivales paran en cifras redondas. Topes vigentes: Choi 63,000 · Lin 43,000 · Balakhnichev 36,000 · Stanciu 23,000. Los recordatorios programados viejos traen topes redondos: aplicar siempre estos.
-- **Proactividad con el entrenamiento:** todo jugador comprado entra en la alineación del siguiente partido (liga o amistoso) en puesto de entrenamiento sin esperar a que Joan lo pida. El mejor prospecto va a interior (100%); el desplazado baja a extremo (50%) o al banco. Se informa después.
+- **Asignación de puestos de entrenamiento:** ver `docs/regla-puestos-entrenamiento.md` (regla única; revisar antes de enviar cualquier alineación).
+
+## Cuadro de la semana de entrenamiento (actualización vie 4-dic 03:30 HT)
+| Puesto | Liga dom 29-nov | Amistoso mié 2-dic |
+|---|---|---|
+| Interior 100% | Heinloth, Yangki, Lang | MacDonald + los 2 mejores que lleguen (Choi, Lin, Stanciu); si no llegan: Vohidov y el que falte queda para un titular |
+| Extremo 50% | Bajer, Algeier | los prospectos restantes que aún no hayan jugado (Vohidov si no fue interior, compras de menor rango) |
+Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.

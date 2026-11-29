@@ -77,4 +77,4 @@ Mezcla de ascenso y construcción de activos: subir de división mientras se for
 
 ## Actualización 29-nov-2026: pujas no redondas y alineación proactiva
 - Pujas y topes nunca en decenas de mil exactas: terminar en 3,000 (13,000, 23,000, 33,000, 43,000, 63,000).
-- Cada compra entra al once del siguiente partido en puesto de entrenamiento, sin pedir aprobación previa; se reporta después.
+- Asignación de puestos: regla única en docs/regla-puestos-entrenamiento.md.
