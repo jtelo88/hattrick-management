@@ -1,0 +1,27 @@
+# Candidatos en el mercado (barrido completo del 29-nov-2026, 10:00 HT)
+
+Búsquedas: 17 años, 25–65 días, jugadas 6–7 con (a) pases 6–7 y (b) defensa ≥ 6. Se revisaron las 4 páginas de cada búsqueda (100 jugadores por búsqueda, el máximo que muestra el juego; cubre cierres hasta el 1-dic). Filtrados: precio actual ≤ 40,000 y personalidad "pleasant" o mejor.
+
+Señales de precio final (de docs/base-de-precios.md): 0–2 visitas y sin pujas → 1,000–7,000; ≥ 5 visitas o ≥ 3 pujas → 16,000–35,000 o más; dueño que pagó caro → sube mucho.
+
+| # | Jugador | ID | Perfil | Edad | TSI | Personalidad | Origen | Precio / visitas / pujas | Cierra (HT) | Tope por regla | Precio final esperado |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Skylar Choi | 516944810 | PM7 + D7, resistencia 6 | 56 d | 2,010 | sympathetic | canterano | 0 / 1 / 0 | 30-nov 11:04 | 35,000 | incierto: perfil de 82,000 de mediana; hoy nadie lo mira |
+| 2 | Lin Zhihong | 516860433 | PM6 + D7 + P5 | 53 d | 1,800 | sympathetic | comprado en 1,000 (12-oct) | 1,000 / 0 / 0 | 30-nov 10:00 | 35,000 | 1,000–10,000 |
+| 3 | Valentin Stanciu | 517316972 | PM7 + P6 | 33 d | 1,400 | pleasant | canterano | 0 / 1 / 0 | 30-nov 21:52 | 15,000 | 5,000–25,000 |
+| 4 | Edoardo Girolamo | 517121363 | PM7 + D6, resistencia 6 | 38 d | 1,710 | sympathetic | canterano | 19,000 de salida / 1 / 0 | 29-nov 13:22 | sin regla (Lang tiene 30,000) | 19,000 si pujamos |
+| 5 | Sigisberto Marto | 517228926 | PM6 + D7, resistencia 6 | 56 d | 1,520 | pleasant | canterano | 2,000 de salida / 1 / 0 | 30-nov 21:22 | 35,000 | 2,000–8,000 |
+| 6 | Davy van den Heuvel | 516960945 | PM7 + P7 + W7 | 48 d | 3,520 | pleasant | canterano | 100 / 1 / 0 | 1-dic 14:08 | 35,000 | probablemente > 35,000 |
+| 7 | Vasile Plămadă | 518351206 | PM6 + P7 + W7, Unpredictable | 29 d | 2,080 | pleasant | canterano | 2,000 / 5 / 2 | 1-dic 13:21 | 35,000 | 20,000–40,000 |
+| 8 | Erick Gabriel Pa… | 516633070 | PM7 + P6 + SC5, Powerful, resistencia 6 | 62 d | 2,080 | pleasant | canterano | 1,000 / 4 / 1 | 1-dic 18:54 | 35,000 | 10,000–30,000 |
+| 9 | Niraj Sigdel | 518244385 | PM7 + P6 + SC5 | 36 d | 1,350 | popular | comprado en 2,000 (25-nov) | 5,000 de salida / 0 / 0 | 1-dic 19:00 | 15,000 | 5,000–15,000 |
+| 10 | Georgiy Aksinin | 518246762 | PM6 + P7 | 50 d | 890 | popular | canterano | 0 / 2 / 0 | 29-nov 20:43 | 15,000 | 1,000–5,000 |
+| 11 | Ariel Damian Cab… | 517093817 | PM7 + P6 + W6 + D5 | 41 d | 2,600 | sympathetic | canterano | 0 / 7 / 0 | 30-nov 17:28 | 35,000 | probablemente > 35,000 |
+| 12 | Dino Jula | 516997988 | PM7 + P7 + W5 + SC5 | 44 d | 2,390 | pleasant | comprado en 32,000 (8-nov) | 29,999 / 4 / 1 | 30-nov 09:31 | 35,000 | > 35,000 |
+| 13 | Piotr Straszyński | 518323169 | PM7 + D6 | 26 d | 1,430 | sympathetic | canterano | 3,000 / 1 / 3 | 29-nov 18:21 | sin regla | 15,000–60,000 (muy joven) |
+
+Ya con puja nuestra: Lang 517853821 (1,000, tope 30,000, cierra 29-nov 18:11) y Salemi 517263360 (1,000, tope 15,000, cierra 29-nov 18:28). Balakhnichev 518266902 va en 5,000 con 4 pujas (tope 35,000, cierra 30-nov 06:14).
+
+Descartados por personalidad: W. Pérez, Hervieux, Sinibaldi, Gasperowicz, Ela, Hovila, Nizovich, Gallice ("controversial"); Háló ("nasty"). Descartado por precio: Sevo (su dueño pagó 677,000), Mikić (ya en 75,000), Šegarić (36,000, por encima del tope).
+
+Sin revisar a fondo: Mascort (PM7+P6, 25 d, salida 16,000), Blažić (PM7+P6, salida 25,000), Pekuygun, Eikosidios, Zañartu, Bauchier, Esbensen, Thielbeer, Yeung.

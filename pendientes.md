@@ -52,8 +52,8 @@
 | Jugador | ID | Perfil | TSI | Tope | Cierra (HT) | Estado |
 |---|---|---|---|---|---|---|
 | Bazaga | 517154040 | PM6+P7 | 1,130 | 15,000 | 28-nov 22:41 | PERDIDO: 16,000 (Moonshine Bandits), nuestro tope era 15,000 |
-| Šegarić | 516987223 | PM6+P6+D5+W6 | 2,200 | 35,000 | 29-nov 13:30 | autobid nuestro (va en 11,000, 11 pujas). Su dueño lo compró en 86,000 el 18-oct |
-| Mikić | 518077629 | PM7+P6, Technical | 1,720 | 35,000 | 29-nov 17:22 | sin pujar (rival en 3,000); entrar cerca del cierre |
+| Šegarić | 516987223 | PM6+P6+D5+W6 | 2,200 | 35,000 | 29-nov 13:30 | PERDIDO: 36,000 de otro equipo, por encima del tope 35,000. Su dueño lo compró en 86,000 el 18-oct |
+| Mikić | 518077629 | PM7+P6, Technical | 1,720 | 35,000 | 29-nov 17:22 | DESCARTADO: ya va en 75,000 con 35 pujas |
 | Lang | 517853821 | PM7+D6+SC6 | 1,580 | 30,000 | 29-nov 18:11 | puja nuestra 1,000 |
 | Salemi | 517263360 | PM6+D7 | 1,140 | 15,000 | 29-nov 18:28 | puja nuestra 1,000 |
 | Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | sin pujar (rival en 1,000); entrar cerca del cierre |
