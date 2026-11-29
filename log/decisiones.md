@@ -342,3 +342,5 @@ Ejecutado:
 - 29-nov 18:11 HT: **Lang Pingsheng GANADO por 11,000** (PM7+D6+SC6, 17a27d, TSI 1,580; autobid tope 50,000, 11 pujas). Primera compra nueva (1 de 6 máx).
 - 29-nov 18:14–18:23 HT: Salemi: autobid gratis puesto hasta 15,000; Kırıkhan Gençlik llegó a 15,000 (15 pujas) → tope alcanzado, no se persigue. Otra vez perdido justo en el tope.
 - 29-nov 18:24 HT: autobid gratis movido a **Choi hasta 60,000** (va en 1,000 nuestro). Pujas vivas: Choi, Lin (1,000), Stanciu (1,000).
+- 29-nov 18:29 HT: a pedido de Joan, **Lang entra al once de liga de hoy** (interior derecho, 100%); MacDonald pasa a extremo derecho Toward Middle (50%); Algeier sale del once. 'Orders have been saved'. Once: Nelson; Manning, Moak, Whitaker; Bajer, Heinloth, Yangki, Lang, MacDonald; Sanders, Atwood.
+- 29-nov 18:30 HT: **regla nueva de Joan: nunca pujas/topes redondos** (usar X3,000) y **alineación proactiva tras cada compra**. Topes: Choi 63,000 (autobid actualizado en el juego), Lin 43,000, Stanciu 23,000, Balakhnichev 36,000.

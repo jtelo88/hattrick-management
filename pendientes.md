@@ -54,10 +54,10 @@
 | Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | PERDIDO: nos superaron con 20,000 en el último minuto (Futebol Clube de Abrantes) |
 | ~~Lang~~ | 517853821 | PM7+D6+SC6 | 1,580 | — | cerrada | **GANADO por 11,000** (29-nov 18:11 HT). Compra nueva 1 de 6 |
 | ~~Salemi~~ | 517263360 | PM6+D7 | 1,140 | — | cerrada | perdido: rival llegó a 15,000 (nuestro tope) a las 18:23 HT; no se persigue |
-| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **40,000** | 30-nov 10:00 | puja nuestra 1,000 |
-| Choi | 516944810 | PM7+D7 | 2,010 | **60,000** | 30-nov 11:04 | **autobid nuestro hasta 60,000** (va en 1,000, 1 puja, 1 visita) |
-| Stanciu | 517316972 | PM7+P6 | 1,400 | **20,000** | 30-nov 21:52 | puja nuestra 1,000 |
-| Balakhnichev | 518266902 | PM6+D7 | 1,820 | 35,000 | 30-nov 06:14 | vuelve a tener cupo (Girolamo perdido): entrar cerca del cierre hasta 35,000 |
+| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **43,000** | 30-nov 10:00 | puja nuestra 1,000 |
+| Choi | 516944810 | PM7+D7 | 2,010 | **63,000** | 30-nov 11:04 | **autobid nuestro hasta 63,000** (va en 1,000, 1 puja, 1 visita) |
+| Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | puja nuestra 1,000 |
+| Balakhnichev | 518266902 | PM6+D7 | 1,820 | **36,000** | 30-nov 06:14 | vuelve a tener cupo (Girolamo perdido): entrar cerca del cierre hasta 35,000 |
 
 Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
 Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić (36,000+), Gil (235,000). Descartado: Mikić (75,000).
@@ -93,3 +93,7 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 - Tras cada partido: resultado, taquilla y lesiones.
 - Jueves (antes del viernes 03:30 HT): confirmar entrenamiento y minutos de los aprendices.
 - Tras la actualización económica: snapshot de finanzas y `docs/presupuesto.md`.
+
+## Reglas permanentes (29-nov, Joan)
+- **Nunca pujar ni poner topes en números redondos** (10,000 / 20,000 / 30,000…). Usar 13,000 / 23,000 / 33,000… Motivo: perdimos Salemi, Bazaga, Girolamo y van Turenhout en el tope exacto o por 1,000; los rivales paran en cifras redondas. Topes vigentes: Choi 63,000 · Lin 43,000 · Balakhnichev 36,000 · Stanciu 23,000. Los recordatorios programados viejos traen topes redondos: aplicar siempre estos.
+- **Proactividad con el entrenamiento:** todo jugador comprado entra en la alineación del siguiente partido (liga o amistoso) en puesto de entrenamiento sin esperar a que Joan lo pida. El mejor prospecto va a interior (100%); el desplazado baja a extremo (50%) o al banco. Se informa después.
