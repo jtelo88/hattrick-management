@@ -67,3 +67,22 @@ Tras el partido el entrenador revela habilidades de quien jugó al menos 44 minu
 - El marcador no importa: la cantera no da ingresos ni premios; sirve para descubrir y entrenar.
 - El entrenador revela pocos datos por partido y solo de quien juega ≥ 44 min en puesto entrenable: conviene rotar a los desconocidos por los puestos de medio.
 - Cuesta 10,000/semana (160,000 por temporada). Punto de decisión: tras las 6 semanas mínimas (~6-ene-2027), seguir solo si hay 1–2 prospectos con potencial alto en jugadas o pases.
+
+## Habilidades reveladas (29-nov-2026) [juego] — formato actual/potencial
+| Jugador | Edad | Habilidad | Actual | Potencial |
+|---|---|---|---|---|
+| Jacob Turco | 15a 23d | Jugadas | poor (3) | sin revelar |
+| Harrison Henschel | 15a 38d | Jugadas | poor (3) | poor (3): ya en su tope |
+| Harrison Henschel | 15a 38d | Extremo | sin revelar | weak (4) |
+| Chase Banker | 15a 21d | Pases | sin revelar | poor (3) |
+
+Lectura: Henschel no puede mejorar en jugadas y Banker tiene techo 3 en pases; ninguno sirve para nuestro entrenamiento. Turco es el único con potencial abierto en jugadas.
+
+## Prospecto del scout (29-nov-2026): Owen Ho
+- 15 años. Extremo actual wretched (2), potencial sin revelar. Anotación potencial inadequate (5). Valoración general: weak (4).
+- Joan ya lo seleccionó para reclutarlo. Plantilla juvenil pasa a 16 de 18.
+- Scout: Randy Green, 5,000/semana.
+
+## Alineación propuesta para el 5-dic (pendiente de aprobar)
+- Medios: Turco + dos desconocidos (rotar a Eaddy, Ocaña o Schaible) para revelar jugadas.
+- Henschel y Banker salen de los puestos de medio.
