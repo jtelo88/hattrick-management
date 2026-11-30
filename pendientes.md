@@ -59,8 +59,8 @@
 | ~~Vega~~ | 517321823 | PM7+P6 | 880 | — | 30-nov 17:39 | perdido: rival con autobid (Mount Burot Rwanders Altare) respondió a cada puja; llegamos al tope 13,000 y puso 14,000 |
 | ~~Lin~~ | 516860433 | PM6+D7+P5 | 1,800 | — | 30-nov 10:00 | fuera: 80,580 (70 pujas) con tope 13,000 |
 | ~~Choi~~ | 516944810 | PM7+D7 | 2,010 | — | cerrada | **GANADO por 54,060** (30-nov 11:04 HT; autobid tope 63,000; el rival no volvió). Compra nueva 3 de 6 |
-| Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **23,000** | 1-dic 19:00 | puja nuestra 5,000 (salida), 2 visitas; popular; 17a37d |
-| Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | **autobid nuestro hasta 23,000** (va en 1,000) |
+| Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **23,000** | 1-dic 19:00 | **autobid nuestro hasta 23,000** (va en 5,000), 2 visitas; popular; 17a37d |
+| ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
 Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
@@ -105,6 +105,6 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 ## Cuadro de la semana de entrenamiento (actualización vie 4-dic 03:30 HT)
 | Puesto | Liga dom 29-nov | Amistoso mié 2-dic |
 |---|---|---|
-| Interior 100% | Heinloth, Yangki, Lang | **Choi**, **Ferrán**, MacDonald + los 2 mejores que lleguen (Choi, Lin, Stanciu); si no llegan: Vohidov y el que falte queda para un titular |
-| Extremo 50% | Bajer, Algeier | los prospectos restantes que aún no hayan jugado (Vohidov si no fue interior, compras de menor rango) |
+| Interior 100% | Heinloth, Yangki, Lang | **Choi, Ferrán, MacDonald** (enviada 30-nov 22:00 HT). Si se gana Sigdel (1-dic 19:00 HT): Sigdel entra de interior y MacDonald baja a extremo derecho |
+| Extremo 50% | Bajer, Algeier | Vohidov (izq., Toward Middle); derecha Elsner (no prospecto) |
 Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.
