@@ -59,6 +59,7 @@
 | Vega | 517321823 | PM7+P6 | 880 | **13,000** | 30-nov 17:36 | puja nuestra 1,000; 67 días, margen justo |
 | ~~Lin~~ | 516860433 | PM6+D7+P5 | 1,800 | — | 30-nov 10:00 | fuera: 80,580 (70 pujas) con tope 13,000 |
 | ~~Choi~~ | 516944810 | PM7+D7 | 2,010 | — | cerrada | **GANADO por 54,060** (30-nov 11:04 HT; autobid tope 63,000; el rival no volvió). Compra nueva 3 de 6 |
+| Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **23,000** | 1-dic 19:00 | puja nuestra 5,000 (salida), 2 visitas; popular; 17a37d |
 | Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | **autobid nuestro hasta 23,000** (va en 1,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
