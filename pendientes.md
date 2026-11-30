@@ -54,6 +54,9 @@
 | Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | PERDIDO: nos superaron con 20,000 en el último minuto (Futebol Clube de Abrantes) |
 | ~~Lang~~ | 517853821 | PM7+D6+SC6 | 1,580 | — | cerrada | **GANADO por 11,000** (29-nov 18:11 HT). Compra nueva 1 de 6 |
 | ~~Salemi~~ | 517263360 | PM6+D7 | 1,140 | — | cerrada | perdido: rival llegó a 15,000 (nuestro tope) a las 18:23 HT; no se persigue |
+| Ferrán | 516605353 | PM7+D6 Technical | 1,240 | **13,000** | 30-nov 07:13 | puja nuestra 11,000 (30-nov 04:45 HT), 7 visitas |
+| Jula | 516997988 | PM7+P7 | 2,390 | **43,000** | 30-nov 09:31 | puja nuestra 31,000; rival Schweinis eleven tenía 29,999 |
+| Vega | 517321823 | PM7+P6 | 880 | **13,000** | 30-nov 17:36 | puja nuestra 1,000; 67 días, margen justo |
 | Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **43,000** | 30-nov 10:00 | nos superó A.C. Idolandia (4,000); repujado **5,000 nuestro** (30-nov 00:16 HT). Defender a mano hasta 43,000 |
 | Choi | 516944810 | PM7+D7 | 2,010 | **63,000** | 30-nov 11:04 | **autobid nuestro hasta 63,000**: va en **54,060** (53 pujas, 2 visitas) al 30-nov 00:15 HT; un rival pelea contra el autobid. Si pasa de 63,000 no se persigue |
 | Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | puja nuestra 1,000 |
