@@ -54,7 +54,7 @@
 | Girolamo | 517121363 | PM7+D6 | 1,710 | 19,000 (solo la salida) | 29-nov 13:22 | PERDIDO: nos superaron con 20,000 en el último minuto (Futebol Clube de Abrantes) |
 | ~~Lang~~ | 517853821 | PM7+D6+SC6 | 1,580 | — | cerrada | **GANADO por 11,000** (29-nov 18:11 HT). Compra nueva 1 de 6 |
 | ~~Salemi~~ | 517263360 | PM6+D7 | 1,140 | — | cerrada | perdido: rival llegó a 15,000 (nuestro tope) a las 18:23 HT; no se persigue |
-| Ferrán | 516605353 | PM7+D6 Technical | 1,240 | **13,000** | 30-nov 07:13 | puja nuestra 11,000 (30-nov 04:45 HT), 7 visitas |
+| ~~Ferrán~~ | 516605353 | PM7+D6 Technical | 1,240 | — | cerrada | **GANADO por 11,000** (30-nov 07:13 HT). Compra nueva 2 de 6 |
 | Jula | 516997988 | PM7+P7 | 2,390 | **43,000** | 30-nov 09:31 | puja nuestra 31,000; rival Schweinis eleven tenía 29,999 |
 | Vega | 517321823 | PM7+P6 | 880 | **13,000** | 30-nov 17:36 | puja nuestra 1,000; 67 días, margen justo |
 | Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **43,000** | 30-nov 10:00 | nos superó A.C. Idolandia (4,000); repujado **5,000 nuestro** (30-nov 00:16 HT). Defender a mano hasta 43,000 |
@@ -104,6 +104,6 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 ## Cuadro de la semana de entrenamiento (actualización vie 4-dic 03:30 HT)
 | Puesto | Liga dom 29-nov | Amistoso mié 2-dic |
 |---|---|---|
-| Interior 100% | Heinloth, Yangki, Lang | MacDonald + los 2 mejores que lleguen (Choi, Lin, Stanciu); si no llegan: Vohidov y el que falte queda para un titular |
+| Interior 100% | Heinloth, Yangki, Lang | MacDonald, **Ferrán** + los 2 mejores que lleguen (Choi, Lin, Stanciu); si no llegan: Vohidov y el que falte queda para un titular |
 | Extremo 50% | Bajer, Algeier | los prospectos restantes que aún no hayan jugado (Vohidov si no fue interior, compras de menor rango) |
 Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.
