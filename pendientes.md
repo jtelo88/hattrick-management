@@ -58,8 +58,8 @@
 | ~~Jula~~ | 516997988 | PM7+P7 | 2,390 | — | cerrando | perdido: pujamos 33,000 → 37,000 → 43,000 (tope); Cspro FC entró con 44,000 en el último minuto y Schweinis eleven siguió a 48,000+ (3 postores) |
 | Vega | 517321823 | PM7+P6 | 880 | **13,000** | 30-nov 17:36 | puja nuestra 1,000; 67 días, margen justo |
 | ~~Lin~~ | 516860433 | PM6+D7+P5 | 1,800 | — | 30-nov 10:00 | fuera: 80,580 (70 pujas) con tope 13,000 |
-| Choi | 516944810 | PM7+D7 | 2,010 | **63,000** | 30-nov 11:04 | **autobid nuestro hasta 63,000**: va en **54,060** (53 pujas, 2 visitas) al 30-nov 00:15 HT; un rival pelea contra el autobid. Si pasa de 63,000 no se persigue |
-| Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | puja nuestra 1,000 |
+| ~~Choi~~ | 516944810 | PM7+D7 | 2,010 | — | cerrada | **GANADO por 54,060** (30-nov 11:04 HT; autobid tope 63,000; el rival no volvió). Compra nueva 3 de 6 |
+| Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | **autobid nuestro hasta 23,000** (va en 1,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
 Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
@@ -104,6 +104,6 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 ## Cuadro de la semana de entrenamiento (actualización vie 4-dic 03:30 HT)
 | Puesto | Liga dom 29-nov | Amistoso mié 2-dic |
 |---|---|---|
-| Interior 100% | Heinloth, Yangki, Lang | MacDonald, **Ferrán** + los 2 mejores que lleguen (Choi, Lin, Stanciu); si no llegan: Vohidov y el que falte queda para un titular |
+| Interior 100% | Heinloth, Yangki, Lang | **Choi**, **Ferrán**, MacDonald + los 2 mejores que lleguen (Choi, Lin, Stanciu); si no llegan: Vohidov y el que falte queda para un titular |
 | Extremo 50% | Bajer, Algeier | los prospectos restantes que aún no hayan jugado (Vohidov si no fue interior, compras de menor rango) |
 Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.
