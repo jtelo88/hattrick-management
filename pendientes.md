@@ -57,7 +57,7 @@
 | ~~Ferrán~~ | 516605353 | PM7+D6 Technical | 1,240 | — | cerrada | **GANADO por 11,000** (30-nov 07:13 HT). Compra nueva 2 de 6 |
 | Jula | 516997988 | PM7+P7 | 2,390 | **43,000** | 30-nov 09:31 | puja nuestra 31,000; rival Schweinis eleven tenía 29,999 |
 | Vega | 517321823 | PM7+P6 | 880 | **13,000** | 30-nov 17:36 | puja nuestra 1,000; 67 días, margen justo |
-| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **43,000** | 30-nov 10:00 | nos superó A.C. Idolandia (4,000); repujado **5,000 nuestro** (30-nov 00:16 HT). Defender a mano hasta 43,000 |
+| Lin Zhihong | 516860433 | PM6+D7+P5 | 1,800 | **13,000** (bajado de 43,000 por Joan, 30-nov) | 30-nov 10:00 | nos superó RC Deportivo Almohaja (7,000, 7 pujas). Repujar cerca del cierre sin pasar de 13,000. El recordatorio programado dice 43,000: NO aplicar |
 | Choi | 516944810 | PM7+D7 | 2,010 | **63,000** | 30-nov 11:04 | **autobid nuestro hasta 63,000**: va en **54,060** (53 pujas, 2 visitas) al 30-nov 00:15 HT; un rival pelea contra el autobid. Si pasa de 63,000 no se persigue |
 | Stanciu | 517316972 | PM7+P6 | 1,400 | **23,000** | 30-nov 21:52 | puja nuestra 1,000 |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
