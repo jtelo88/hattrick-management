@@ -56,7 +56,7 @@
 | ~~Salemi~~ | 517263360 | PM6+D7 | 1,140 | — | cerrada | perdido: rival llegó a 15,000 (nuestro tope) a las 18:23 HT; no se persigue |
 | ~~Ferrán~~ | 516605353 | PM7+D6 Technical | 1,240 | — | cerrada | **GANADO por 11,000** (30-nov 07:13 HT). Compra nueva 2 de 6 |
 | ~~Jula~~ | 516997988 | PM7+P7 | 2,390 | — | cerrando | perdido: pujamos 33,000 → 37,000 → 43,000 (tope); Cspro FC entró con 44,000 en el último minuto y Schweinis eleven siguió a 48,000+ (3 postores) |
-| Vega | 517321823 | PM7+P6 | 880 | **13,000** | 30-nov 17:36 | puja nuestra 1,000; 67 días, margen justo |
+| ~~Vega~~ | 517321823 | PM7+P6 | 880 | — | 30-nov 17:39 | perdido: rival con autobid (Mount Burot Rwanders Altare) respondió a cada puja; llegamos al tope 13,000 y puso 14,000 |
 | ~~Lin~~ | 516860433 | PM6+D7+P5 | 1,800 | — | 30-nov 10:00 | fuera: 80,580 (70 pujas) con tope 13,000 |
 | ~~Choi~~ | 516944810 | PM7+D7 | 2,010 | — | cerrada | **GANADO por 54,060** (30-nov 11:04 HT; autobid tope 63,000; el rival no volvió). Compra nueva 3 de 6 |
 | Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **23,000** | 1-dic 19:00 | puja nuestra 5,000 (salida), 2 visitas; popular; 17a37d |
