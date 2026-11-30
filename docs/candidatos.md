@@ -25,3 +25,21 @@ Ya con puja nuestra: Lang 517853821 (1,000, tope 30,000, cierra 29-nov 18:11) y 
 Descartados por personalidad: W. Pérez, Hervieux, Sinibaldi, Gasperowicz, Ela, Hovila, Nizovich, Gallice ("controversial"); Háló ("nasty"). Descartado por precio: Sevo (su dueño pagó 677,000), Mikić (ya en 75,000), Šegarić (36,000, por encima del tope).
 
 Sin revisar a fondo: Mascort (PM7+P6, 25 d, salida 16,000), Blažić (PM7+P6, salida 25,000), Pekuygun, Eikosidios, Zañartu, Bauchier, Esbensen, Thielbeer, Yeung.
+
+## Actualización 30-nov 02:40 HT (búsquedas PM7–8 + D≥6 y PM7–8 + P≥6, 17 años 25–68 días, primera página = cierres hasta 1-dic mediodía)
+
+| Jugador | ID | Perfil | Edad | TSI | Personalidad | Estado | Cierra (HT) | Precio final esperado |
+|---|---|---|---|---|---|---|---|---|
+| David Ferrán | 516605353 | PM7 + D6, Technical | 64 d | 1,240 | sympathetic | salida 10,000, sin pujas | 30-nov 07:13 | 10,000–13,000 |
+| Dino Jula | 516997988 | PM7 + P7 + W5 + SC5 | 45 d | 2,390 | pleasant | 29,999 (Schweinis eleven), 7 visitas | 30-nov 09:31 | 31,000–45,000 |
+| Adriano Ritschard | 516879288 | PM7 + P7 + W5 | 52 d | 2,090 | sympathetic | 50,000 (Schweinis eleven) | 30-nov 16:02 | 51,000+ |
+| Jairo Vega | 517321823 | PM7 + P6 | 67 d | 880 | pleasant | salida 0, sin pujas | 30-nov 17:36 | 1,000–7,000 (edad justa: 11 días de margen) |
+| Ariel D. Cabrera | 517093817 | PM7 + P6 + W6 + D5 | 42 d | 2,600 | sympathetic | 2,000, 9 visitas | 30-nov 17:28 | 40,000–80,000 |
+| Sigisberto Marto | 517228926 | PM6 + D7 | 57 d | 1,520 | pleasant | salida 2,000, sin pujas | 30-nov 21:22 | 2,000–8,000 |
+| Niraj Sigdel | 518244385 | PM7 + P6 + SC5 | 37 d | 1,350 | popular | salida 5,000, sin pujas | 1-dic 19:00 | 5,000–15,000 |
+| Erick Gabriel | 516633070 | PM7 + P6 Powerful | 63 d | 2,080 | pleasant | 1,000, 6 visitas | 1-dic 18:54 | 15,000–40,000 |
+| Plămadă | 518351206 | PM6 + P7 + W7 | 30 d | 2,080 | pleasant | 6,000, 6 pujas, 9 visitas | 1-dic 13:21 | 25,000–50,000 |
+| van den Heuvel | 516960945 | PM7 + P7 + W7 | 49 d | 3,520 | pleasant | 2,000, 2 hotlists | 1-dic 14:08 | > 50,000 |
+
+Descartados por personalidad (controversial): Gautherot (PM7+D6+P6, 56,000), Buchenland (PM7+D6, 33,333). Fuera de precio: Herve, Siedlaczek, Caymaz, Szőnyegi, Sandoval, Greenberg, Montefiori y todos los PM8.
+Transfer Compare de Choi (17a ≥25d, PM7+D7, W4–6): mediana 198,940; sin especialidad 29,000 / 33,000 / 200,000.
