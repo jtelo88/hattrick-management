@@ -59,7 +59,11 @@
 | ~~Vega~~ | 517321823 | PM7+P6 | 880 | — | 30-nov 17:39 | perdido: rival con autobid (Mount Burot Rwanders Altare) respondió a cada puja; llegamos al tope 13,000 y puso 14,000 |
 | ~~Lin~~ | 516860433 | PM6+D7+P5 | 1,800 | — | 30-nov 10:00 | fuera: 80,580 (70 pujas) con tope 13,000 |
 | ~~Choi~~ | 516944810 | PM7+D7 | 2,010 | — | cerrada | **GANADO por 54,060** (30-nov 11:04 HT; autobid tope 63,000; el rival no volvió). Compra nueva 3 de 6 |
-| Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **23,000** | 1-dic 19:00 | **autobid nuestro hasta 23,000** (va en 5,000), 2 visitas; popular; 17a37d |
+| Petri | 517914203 | PM7+P6 | 1,330 | **25,000** | 1-dic 11:14 | puja nuestra 1,000 (1-dic 05:35 HT), 3 visitas; pleasant; 17a26d |
+| Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **28,000** | 1-dic 19:00 | **autobid nuestro hasta 28,000** (va en 5,000) |
+| Mascort | 518365491 | PM7+P6+SC5 | 1,880 | **38,000** | 1-dic 19:23 | puja nuestra 17,000 (rival VEB Myanmar tenía 16,000); sympathetic; 17a27d |
+| Gierlach | 518399983 | PM7+D7 Quick | 1,640 | **45,000** | 3-dic 12:21 | sin puja nuestra todavía (2,000 de un rival); pujar solo si quedan cupos |
+| Reserva B | — | Gerols 23,000 · Lamarche, Kijanowski, Leão, Votava, Carmi 13,000 | — | — | ver docs/candidatos.md | solo si compras + pujas vivas < 6 |
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
