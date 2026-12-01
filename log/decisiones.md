@@ -361,3 +361,4 @@ Ejecutado:
 - 1-dic 06:15 HT: Joan aprueba comprar **2 jugadores baratos para puestos de 50%** (PM7, ≤ 40 días), tope **12,000** cada uno, y subir el límite a **8 compras nuevas**. Pujas: Lamarche 2,000, Kijanowski 1,000. Cinco pujas vivas: Petri, Sigdel, Mascort, Lamarche, Kijanowski.
 - 1-dic 11:14 HT: **Find Petri GANADO por 1,000** (PM7+P6, 17a26d, TSI 1,330; única puja). Compra 4 de 8. Aún no aparece en la lista de alineación; cambio del amistoso pendiente (Petri interior, MacDonald extremo derecho).
 - 1-dic 11:55 HT: alineación del amistoso actualizada ('Orders have been saved'): interiores **Choi, Ferrán, Petri**; extremos Vohidov y **MacDonald** (Toward Middle); Elsner sale. Los 10 puestos de la semana quedan con prospectos.
+- 1-dic 15:19 HT: **sesión de Hattrick cerrada otra vez** (última acción nuestra 11:55 HT). Avisado Joan. En riesgo: Mascort (19:23 HT, defensa manual) y Lamarche (22:18 HT). Sigdel cubierto por autobid 28,000.
