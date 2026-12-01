@@ -62,3 +62,20 @@ Filtro: precio actual ≤ 25,000, defensa ≥ 6 o pases ≥ 6, personalidad dent
 | B | Luís Willian Leão | 518389780 | PM7 + P6 + D5 + W5 | 60 d | 1,500 | pleasant | 1,000 (1 puja) | 2-dic 18:57 | 1,000–12,000 | 13,000 |
 
 Descartados por personalidad (controversial): Siewiera (PM7+P7 Quick, 7,000), Nikolov (PM7+P7+D6, 24,000), Mroivili (PM7+D6), Gasperowicz. Por edad (≥ 65 d): Pinot (PM7+D7, 68 d), Charon, Smola. Por precio: Zhang 40,000, Antoñanzas 45,000, Montefiori 67,000, Nanlohy 76,580, Kertodikromo 80,000, Zsirai 54,060. Sin revisar personalidad: Oravčík, Esna, Kirchmair, Sylvestre, Bryłka, Torchy, Slier, Baran, Gonzaga, Erick Gabriel (64 d).
+
+## Barrido 1-dic 19:50 HT (17 años, 25–50 días, PM7, sin filtro de secundaria; 4 páginas, 100 jugadores, cierres hasta 4-dic 03:36 HT) + Transfer Compare
+
+Medianas de Transfer Compare (17a ≥25d, PM7): **+D7: 142,500** (ventas 48,000–204,000 salvo una de 1,000) · +P6 (D4): 19,000 · +P5+D5: 7,003 · +P5+SC5: 5,500 · +D6: 4,500 · +D5: 1,750. El promedio es siempre mucho mayor que la mediana (lo inflan 1–2 ventas).
+
+| Para | Jugador | ID | Perfil | Edad | TSI | Personalidad | Estado | Cierra (HT) | Mediana TC | Tope propuesto |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 100% | Gustaw Gierlach | 518399983 | PM7 + D7, Quick | 28 d | 1,640 | popular | 6,000, 6 pujas, 10 visitas | 3-dic 12:21 | 142,500 | 73,000 (aprobado 45,000) |
+| 100% / 50% | David Carmi | 518408983 | PM7 + P6 + D4 | 34 d | 1,020 | sympathetic | salida 5,000, 1 visita | 3-dic 19:50 | 19,000 | 23,000 (aprobado 12,000) |
+| 50% | Rudolf Kijanowski | 518378129 | PM7 + D6 + W5 | 36 d | 1,110 | pleasant | 3,000 nuestro | 2-dic 18:08 | ~4,500 | 12,000 (aprobado) |
+| 50% | Tinga Sylvestre | 518411361 | PM7 + D6, Technical | 30 d | 1,050 | pleasant | sin pujas, 0 visitas | 3-dic 21:56 | 4,500 | 12,000 |
+| 50% | Grzegorz Baran | 518246993 | PM7 + D5 + P5 + SC5 | 26 d | 1,440 | pleasant | 1,000 (1 puja) | 2-dic 10:49 | 7,003 | 12,000 |
+| 50% | Nicholas Odgaard | 518389510 | PM7 + P5 + SC5, Head | 30 d | 1,800 | pleasant | 3,000, 8 visitas | 2-dic 19:00 | 5,500 | 12,000 |
+| 50% | Felix S. Kockisch | 518358647 | PM7 + P5 + SC5, Powerful | 29 d | 1,300 | pleasant | 3,000 | 2-dic 17:52 | 5,500 | 9,000 |
+| 50% | Ebou Fofana | 518375240 | PM7 + D5 + SC5 | 40 d | 1,440 | pleasant | sin pujas, 0 visitas | 2-dic 21:00 | 1,750 | 5,000 |
+
+Lamarche: superado (13,000 de gueget_team con 13 pujas; autobid nuestro tope 12,000): fuera, su perfil tiene mediana 4,500. Descartados por personalidad: Núñez (PM7+W7+P5, USA), Carpentier, Siewiera (ya en 26,000). Valtsev en 30,000.
