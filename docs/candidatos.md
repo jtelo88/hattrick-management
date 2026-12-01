@@ -43,3 +43,22 @@ Sin revisar a fondo: Mascort (PM7+P6, 25 d, salida 16,000), Blažić (PM7+P6, sa
 
 Descartados por personalidad (controversial): Gautherot (PM7+D6+P6, 56,000), Buchenland (PM7+D6, 33,333). Fuera de precio: Herve, Siedlaczek, Caymaz, Szőnyegi, Sandoval, Greenberg, Montefiori y todos los PM8.
 Transfer Compare de Choi (17a ≥25d, PM7+D7, W4–6): mediana 198,940; sin especialidad 29,000 / 33,000 / 200,000.
+
+## Barrido completo 1-dic 05:30 HT (17 años, 25–68 días, PM7; búsqueda A: defensa 5–8, 3 páginas, 74 jugadores; búsqueda B: pases 6–8, 2 páginas, 32 jugadores; cierres hasta 4-dic 00:22 HT)
+
+Filtro: precio actual ≤ 25,000, defensa ≥ 6 o pases ≥ 6, personalidad dentro de la regla.
+
+| Prioridad | Jugador | ID | Perfil | Edad | TSI | Personalidad | Estado | Cierra (HT) | Final esperado | Tope propuesto |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A | Gustaw Gierlach | 518399983 | PM7 + D7, Quick | 28 d | 1,640 | popular | 2,000, 2 pujas, 5 visitas | 3-dic 12:21 | 20,000–60,000 | 43,000 |
+| A | Joan Mascort | 518365491 | PM7 + P6 + SC5 | 27 d | 1,880 | sympathetic | 16,000 (1 puja), 2 visitas | 1-dic 19:23 | 17,000–35,000 | 33,000 |
+| A | Find Petri | 517914203 | PM7 + P6 | 26 d | 1,330 | pleasant | sin pujas, 2 visitas | 1-dic 11:14 | 1,000–15,000 | 23,000 |
+| A | Niraj Sigdel (ya pujado) | 518244385 | PM7 + P6 + SC5 | 38 d | 1,350 | popular | 5,000 nuestro | 1-dic 19:00 | 5,000–25,000 | 23,000 |
+| B | Klaus-Stephan Gerols | 518366299 | PM7 + D6 + P5 + SC5 | 37 d | 1,830 | sympathetic | 1,000, 3 visitas, 1 hotlist | 1-dic 19:59 | 5,000–25,000 | 23,000 |
+| B | David Carmi | 518408983 | PM7 + P6 + D4 | 34 d | 1,020 | sympathetic | salida 5,000, 0 visitas | 3-dic 19:50 | 5,000–12,000 | 13,000 |
+| B | Ladislav Votava | 516956921 | PM7 + D6, Technical | 53 d | 1,540 | sympathetic | 2,500 (1 puja) | 3-dic 08:06 | 3,000–15,000 | 13,000 |
+| B | Gabin Lamarche | 518350761 | PM7 + D6 | 31 d | 980 | pleasant | 1,000 (1 puja) | 1-dic 22:18 | 1,000–8,000 | 13,000 |
+| B | Rudolf Kijanowski | 518378129 | PM7 + D6 + W5 | 36 d | 1,110 | pleasant | sin pujas, 0 visitas | 2-dic 18:08 | 1,000–8,000 | 13,000 |
+| B | Luís Willian Leão | 518389780 | PM7 + P6 + D5 + W5 | 60 d | 1,500 | pleasant | 1,000 (1 puja) | 2-dic 18:57 | 1,000–12,000 | 13,000 |
+
+Descartados por personalidad (controversial): Siewiera (PM7+P7 Quick, 7,000), Nikolov (PM7+P7+D6, 24,000), Mroivili (PM7+D6), Gasperowicz. Por edad (≥ 65 d): Pinot (PM7+D7, 68 d), Charon, Smola. Por precio: Zhang 40,000, Antoñanzas 45,000, Montefiori 67,000, Nanlohy 76,580, Kertodikromo 80,000, Zsirai 54,060. Sin revisar personalidad: Oravčík, Esna, Kirchmair, Sylvestre, Bryłka, Torchy, Slier, Baran, Gonzaga, Erick Gabriel (64 d).
