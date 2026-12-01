@@ -59,7 +59,7 @@
 | ~~Vega~~ | 517321823 | PM7+P6 | 880 | — | 30-nov 17:39 | perdido: rival con autobid (Mount Burot Rwanders Altare) respondió a cada puja; llegamos al tope 13,000 y puso 14,000 |
 | ~~Lin~~ | 516860433 | PM6+D7+P5 | 1,800 | — | 30-nov 10:00 | fuera: 80,580 (70 pujas) con tope 13,000 |
 | ~~Choi~~ | 516944810 | PM7+D7 | 2,010 | — | cerrada | **GANADO por 54,060** (30-nov 11:04 HT; autobid tope 63,000; el rival no volvió). Compra nueva 3 de 6 |
-| ~~Petri~~ | 517914203 | PM7+P6 | 1,330 | — | cerrada | **GANADO por 1,000** (1-dic 11:14 HT; única puja, 5 visitas). Compra 4 de 8 (4.ª para 100%). PENDIENTE: ponerlo de interior en el amistoso del 2-dic en lugar de MacDonald (MacDonald → extremo derecho por Elsner); a las 11:16 HT aún no aparecía en la lista de la alineación |
+| ~~Petri~~ | 517914203 | PM7+P6 | 1,330 | — | cerrada | **GANADO por 1,000** (1-dic 11:14 HT; única puja, 5 visitas). Compra 4 de 8 (4.ª para 100%). Ya está de interior en el amistoso del 2-dic |
 | Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **28,000** | 1-dic 19:00 | **autobid nuestro hasta 28,000** (va en 5,000) |
 | Mascort | 518365491 | PM7+P6+SC5 | 1,880 | **38,000** | 1-dic 19:23 | puja nuestra 17,000 (rival VEB Myanmar tenía 16,000); sympathetic; 17a27d |
 | Gierlach | 518399983 | PM7+D7 Quick | 1,640 | **45,000** | 3-dic 12:21 | sin puja nuestra todavía (2,000 de un rival); pujar solo si quedan cupos |
@@ -111,6 +111,6 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 ## Cuadro de la semana de entrenamiento (actualización vie 4-dic 03:30 HT)
 | Puesto | Liga dom 29-nov | Amistoso mié 2-dic |
 |---|---|---|
-| Interior 100% | Heinloth, Yangki, Lang | **Choi, Ferrán, MacDonald** (enviada 30-nov 22:00 HT). Si se gana Sigdel (1-dic 19:00 HT): Sigdel entra de interior y MacDonald baja a extremo derecho |
-| Extremo 50% | Bajer, Algeier | Vohidov (izq., Toward Middle); derecha Elsner (no prospecto) |
+| Interior 100% | Heinloth, Yangki, Lang | **Choi, Ferrán, Petri** (enviada 1-dic 11:55 HT). Si entra Sigdel o Mascort hoy: NO hay más puestos de interior esta semana → van de extremo solo si no desplazan a MacDonald/Vohidov… ver regla: el recién llegado de mayor ranking entra de interior y desplaza al de menor ranking del amistoso (Petri) a extremo |
+| Extremo 50% | Bajer, Algeier | Vohidov (izq.), MacDonald (der.), ambos Toward Middle |
 Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.
