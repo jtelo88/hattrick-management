@@ -42,7 +42,7 @@
 ## Pujas vigentes y topes (actualizado 28-nov 21:00 HT) — manda sobre cualquier recordatorio viejo
 
 **Reglas aprobadas por Joan (28-nov):**
-- No comprar jugadores de más: **máximo 8 compras nuevas** (6 para puestos de 100% + 2 baratos para 50%, tope 12,000 cada uno; aprobado por Joan el 1-dic) además de MacDonald. Nunca más de 6 pujas vivas a la vez.
+- **Dejar un cupo libre (Joan, 1-dic):** no abrir pujas si compras + pujas vivas ≥ 8; objetivo 7–8. No comprar jugadores de más: **máximo 8 compras nuevas** (6 para puestos de 100% + 2 baratos para 50%, tope 12,000 cada uno; aprobado por Joan el 1-dic) además de MacDonald. Nunca más de 6 pujas vivas a la vez.
 - Puja de apertura de 1,000 en todo candidato que cumpla el perfil y no tenga postor; soltar los que se disparen.
 - **Tope 35,000** si tiene pases 6–7 o defensa 7 y **TSI ≥ 1,500**; **tope 15,000** si TSI < 1,500. Lang (PM7+D6) mantiene 30,000.
 - No se compra "controversial person" ni "nasty fellow".
@@ -62,10 +62,11 @@
 | ~~Petri~~ | 517914203 | PM7+P6 | 1,330 | — | cerrada | **GANADO por 1,000** (1-dic 11:14 HT; única puja, 5 visitas). Compra 4 de 8 (4.ª para 100%). Ya está de interior en el amistoso del 2-dic |
 | ~~Sigdel~~ | 518244385 | PM7+P6+SC5 | 1,350 | — | cerrada | perdido: 28,000 de KP Wicher Rabowice (igualó nuestro autobid de 28,000 antes; sesión cerrada, no se pudo ver) |
 | ~~Mascort~~ | 518365491 | PM7+P6+SC5 | 1,880 | — | cerrada | **GANADO por 42,000** (1-dic 19:24 HT, 19 pujas). Autobid nuestro llegaba a 38,000; la puja de 42,000 la puso Joan a mano. Compra 5 de 8 |
-| Gierlach | 518399983 | PM7+D7 Quick | 1,640 | **45,000** | 3-dic 12:21 | sin puja nuestra todavía (2,000 de un rival); pujar solo si quedan cupos |
+| Gierlach | 518399983 | PM7+D7 Quick (100%) | 1,640 | **63,000** | 3-dic 12:21 | sin puja nuestra aún (6,000 de un rival, 10 visitas); autobid cuando cierre Kijanowski |
+| Carmi | 518408983 | PM7+P6 (100%) | 1,020 | **33,000** | 3-dic 19:50 | puja nuestra 5,000 (salida), 1 visita; autobid cuando cierre Gierlach |
+| Sylvestre (reserva 50%) | 518411361 | PM7+D6 Technical | 1,050 | 12,000 | 3-dic 21:56 | solo si falla alguno y queda un cupo libre |
 | ~~Lamarche~~ | 518350761 | PM7+D6 | 980 | — | 1-dic 22:18 | superado: 13,000 de gueget_team (autobid nuestro tope 12,000 agotado). No se persigue; autobid libre |
-| Kijanowski | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | **12,000** | 2-dic 18:08 | puja nuestra 3,000 (rival había puesto 2,000); pleasant; 17a36d |
-| Reserva B | — | Gerols 23,000 · Lamarche, Kijanowski, Leão, Votava, Carmi 13,000 | — | — | ver docs/candidatos.md | solo si compras + pujas vivas < 6 |
+| Kijanowski | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | **15,000** | 2-dic 18:08 | **autobid nuestro hasta 15,000** (va en 3,000) |
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
