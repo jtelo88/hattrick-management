@@ -42,7 +42,7 @@
 ## Pujas vigentes y topes (actualizado 28-nov 21:00 HT) — manda sobre cualquier recordatorio viejo
 
 **Reglas aprobadas por Joan (28-nov):**
-- No comprar jugadores de más: máximo 6 compras nuevas además de MacDonald. Nunca más de 6 pujas vivas a la vez.
+- No comprar jugadores de más: **máximo 8 compras nuevas** (6 para puestos de 100% + 2 baratos para 50%, tope 12,000 cada uno; aprobado por Joan el 1-dic) además de MacDonald. Nunca más de 6 pujas vivas a la vez.
 - Puja de apertura de 1,000 en todo candidato que cumpla el perfil y no tenga postor; soltar los que se disparen.
 - **Tope 35,000** si tiene pases 6–7 o defensa 7 y **TSI ≥ 1,500**; **tope 15,000** si TSI < 1,500. Lang (PM7+D6) mantiene 30,000.
 - No se compra "controversial person" ni "nasty fellow".
@@ -63,6 +63,8 @@
 | Sigdel | 518244385 | PM7+P6+SC5 | 1,350 | **28,000** | 1-dic 19:00 | **autobid nuestro hasta 28,000** (va en 5,000) |
 | Mascort | 518365491 | PM7+P6+SC5 | 1,880 | **38,000** | 1-dic 19:23 | puja nuestra 17,000 (rival VEB Myanmar tenía 16,000); sympathetic; 17a27d |
 | Gierlach | 518399983 | PM7+D7 Quick | 1,640 | **45,000** | 3-dic 12:21 | sin puja nuestra todavía (2,000 de un rival); pujar solo si quedan cupos |
+| Lamarche | 518350761 | PM7+D6 (para 50%) | 980 | **12,000** | 1-dic 22:18 | puja nuestra 2,000; pleasant; 17a31d |
+| Kijanowski | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | **12,000** | 2-dic 18:08 | puja nuestra 1,000; pleasant; 17a36d |
 | Reserva B | — | Gerols 23,000 · Lamarche, Kijanowski, Leão, Votava, Carmi 13,000 | — | — | ver docs/candidatos.md | solo si compras + pujas vivas < 6 |
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |

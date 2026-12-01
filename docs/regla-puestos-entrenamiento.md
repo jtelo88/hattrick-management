@@ -29,3 +29,6 @@ Solo aplica a los **prospectos de entrenamiento** (jugadores comprados para entr
 
 ## Error que originó la regla (29-nov)
 Al comprar a Lang se le puso de interior en la liga (correcto), pero MacDonald se bajó a extremo ese mismo día aunque le toca interior en el amistoso: habría gastado un puesto de 50% que era de Algeier. Corregido antes del partido: extremos de liga Bajer y Algeier; MacDonald juega solo el miércoles de interior.
+
+## Nota 1-dic: el puesto de 50% también produce
+Al 50% un PM7 tarda ~9.6 semanas (67 días) en llegar a PM8. Sirve para jugadores de **17 años y ≤ 40 días** comprados baratos (tope 12,000). No poner PM6 en puestos de 50%: tardan ~8.4 semanas solo en llegar a PM7. Plantilla objetivo: 6 al 100% + 4 al 50% (Heinloth, MacDonald y dos compras baratas); Yangki, Bajer, Algeier y Vohidov quedan a la venta o baja (requiere aprobación).
