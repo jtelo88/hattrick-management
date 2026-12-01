@@ -115,3 +115,10 @@ Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić
 | Interior 100% | Heinloth, Yangki, Lang | **Choi, Ferrán, Mascort** (enviada 1-dic 19:26 HT) |
 | Extremo 50% | Bajer, Algeier | **Petri** (izq.), MacDonald (der.), ambos Toward Middle. Vohidov fuera |
 Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.
+
+## Semana siguiente (actualización vie 11-dic): liga dom 6-dic + amistoso mié 9-dic
+| Puesto | Liga dom 6-dic (enviada 1-dic, provisional) | Amistoso mié 9-dic |
+|---|---|---|
+| Interior 100% | Choi, Mascort, Lang | Petri, Ferrán + sexto (Gierlach / Carmi / Heinloth) |
+| Extremo 50% | Heinloth, MacDonald | Kijanowski + cuarto (Lang si entran Gierlach y Carmi → reordenar; si no Sylvestre/Yangki) |
+Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los cierres: si Heinloth pasa a interior (100%), sale de extremo del domingo.
