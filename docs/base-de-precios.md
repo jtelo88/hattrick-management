@@ -58,3 +58,17 @@ Comparación con defensa: PM7+D6 mediana 4,000; PM8+D6 mediana 102,990. **Pases 
 | Kaplun | PM6 P7 D5 W5 SC5 | 67 d | 3,290 | 34,000 | no |
 
 Lectura: el precio lo decide cuántos pujan, no el perfil. Perfiles casi iguales cerraron entre 2,000 y 30,000 el mismo día. Con tope de 35,000 habríamos ganado todos los de esta tabla salvo quizá van Turenhout.
+
+## Transfer Compare 1-dic-2026 19:55 HT (17 años, ≥25 días; 10 ventas por perfil)
+
+| Perfil | Como PM7: mediana | Como PM8: mediana | PM8 sin especialidad (mediana aprox.) | Ventas PM8 (días/TSI/especialidad/precio) |
+|---|---|---|---|---|
+| + D7 | 142,500 | 280,000 | 254,000 | 95/2640/Unp/112,200 · 104/3450/Pow/350,000 · 77/2370/-/235,000 · 44/3150/Quick/1,190,000 · 109/4480/Unp/357,000 · 73/2420/-/153,000 · 36/3350/-/462,060 · 87/2230/-/260,000 · 84/2230/-/300,000 · 62/2180/-/248,000 |
+| + P6 | 19,000 | 189,500 | 179,000 | 93/2090/Tech/46,000 · 42/1780/-/107,000 · 44/1980/-/204,000 · 52/2130/Head/249,900 · 59/1650/Tech/200,000 · 95/2360/-/200,000 · 51/1730/-/247,500 · 67/2410/-/179,000 · 72/2490/-/100,000 · 67/2300/-/111,000 |
+| + D6 | 4,500 | 99,500 | 73,500 | 66/2130/Res/164,000 · 91/2350/Head/94,000 · 41/1760/Pow/300,000 · 79/1670/Tech/510,000 · 79/2340/-/77,000 · 93/2580/-/69,000 · 104/2120/-/70,000 · 73/1560/Quick/25,000 · 93/2400/-/105,000 · 62/2570/Pow/333,000 |
+| + D6 + W5–6 | ~4,500 | 102,510 | 100,000 | incluye una de 2,162,400 (26 d, Quick) |
+| + D5 | 1,750 | 67,500 | 60,000 | 13,000–225,000 |
+| + P5 + SC4–6 | 5,500 | 59,000 | 46,000 | 16,000–326,000 |
+| + D5 + P5 | 7,003 | sin muestra | — | — |
+
+Regla de precio máximo de compra (1-dic): 100% → hasta ~35–40% de la reventa PM8 sin especialidad; 50% → hasta ~15–20% (doble de semanas, más riesgo de edad).
