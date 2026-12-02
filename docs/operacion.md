@@ -10,8 +10,8 @@
 
 ## Acceso
 - Navegador integrado de la app de escritorio de Claude, con la sesión iniciada por Joan. Claude no escribe contraseñas.
-- La sesión caduca sola tras unas horas y al volver a entrar puede cambiar de servidor (www87 el 25-nov; www84 el 26-nov). Antes de navegar, leer el host de la pestaña activa.
-- La sesión vive en un servidor concreto (`www87.hattrick.org` el 25-nov). Navegar a otro `wwwNN` la cierra: usar siempre el host de la sesión activa.
+- La sesión caduca sola tras unas horas y al volver a entrar puede cambiar de servidor (www88 el 25-nov; www84 el 26-nov). Antes de navegar, leer el host de la pestaña activa.
+- La sesión vive en un servidor concreto (`www88.hattrick.org` el 25-nov). Navegar a otro `wwwNN` la cierra: usar siempre el host de la sesión activa.
 - Para alineaciones, la versión simple (`/Club/Matches/MatchOrder/Simple.aspx?MatchID=…`) usa menús desplegables y es la más fiable.
 - Ritmo humano: pocas páginas, sin scraping masivo.
 
@@ -41,4 +41,4 @@
 - Hay un recordatorio encadenado "Hattrick: mantener sesión viva": cada 170–290 minutos visita 1–2 páginas del club, comprueba que la sesión sigue abierta y se reprograma a sí mismo con un intervalo distinto.
 - Si encuentra la sesión cerrada, avisa a Joan para que inicie sesión en el panel del navegador (Claude no escribe contraseñas).
 - Requisitos: la app de escritorio de Claude abierta y el equipo encendido y con red. Si el equipo duerme, la cadena se retrasa y la sesión puede expirar.
-- Leer siempre el host con tabs_context: cambió de www87 a www87 al volver a iniciar sesión.
+- Leer siempre el host con tabs_context: cambió de www88 a www88 al volver a iniciar sesión.
