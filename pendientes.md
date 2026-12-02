@@ -66,7 +66,7 @@
 | Carmi | 518408983 | PM7+P6 (100%) | 1,020 | **33,000** | 3-dic 19:50 | puja nuestra 5,000 (salida), 1 visita; autobid cuando cierre Gierlach |
 | Sylvestre (reserva 50%) | 518411361 | PM7+D6 Technical | 1,050 | 12,000 | 3-dic 21:56 | solo si falla alguno y queda un cupo libre |
 | ~~Lamarche~~ | 518350761 | PM7+D6 | 980 | — | 1-dic 22:18 | perdido: cerró en 13,000 (gueget_team); tope 12,000 |
-| Kijanowski | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | **15,000** | 2-dic 18:08 | **autobid nuestro hasta 15,000** (va en 3,000) |
+| ~~Kijanowski~~ | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | — | cerrada | **GANADO** (2-dic 18:08 HT; dueño Satoshian FC según vista pública; precio por confirmar, autobid tope 15,000). Compra 6 de 8 |
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 

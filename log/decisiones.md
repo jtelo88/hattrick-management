@@ -376,3 +376,4 @@ Ejecutado:
 - 2-dic 07:21 HT: Joan inició sesión; **host ahora www88**. Sin cambios en pujas: Kijanowski 3,000 nuestro (autobid 15,000), Carmi 5,000 nuestro, Gierlach 6,000 de un rival (sin puja nuestra; autobid cuando cierre Kijanowski a las 18:08 HT).
 - 2-dic 13:21 HT: **sesión cerrada otra vez** (entre 09:36 y 13:21 HT; panel abierto en www88). Avisado Joan. Pendiente con sesión: autobid en Gierlach (63,000) tras el cierre de Kijanowski (18:08 HT).
 - 2-dic 18:09 HT: Kijanowski cerró (autobid 15,000) sin sesión nuestra; resultado por confirmar (la vista pública aún muestra al dueño anterior, el traspaso tarda unos minutos). Gierlach sigue sin puja nuestra: necesita sesión antes del 3-dic 12:21 HT.
+- 2-dic 19:26 HT: **Kijanowski GANADO** (la ficha pública ya muestra dueño Satoshian FC). Compra 6 de 8; precio por confirmar al recuperar la sesión. Sesión aún cerrada: Gierlach sin puja.
