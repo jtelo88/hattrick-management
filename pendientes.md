@@ -62,11 +62,11 @@
 | ~~Petri~~ | 517914203 | PM7+P6 | 1,330 | — | cerrada | **GANADO por 1,000** (1-dic 11:14 HT; única puja, 5 visitas). Compra 4 de 8 (4.ª para 100%). Ya está de interior en el amistoso del 2-dic |
 | ~~Sigdel~~ | 518244385 | PM7+P6+SC5 | 1,350 | — | cerrada | perdido: 28,000 de KP Wicher Rabowice (igualó nuestro autobid de 28,000 antes; sesión cerrada, no se pudo ver) |
 | ~~Mascort~~ | 518365491 | PM7+P6+SC5 | 1,880 | — | cerrada | **GANADO por 42,000** (1-dic 19:24 HT, 19 pujas). Autobid nuestro llegaba a 38,000; la puja de 42,000 la puso Joan a mano. Compra 5 de 8 |
-| Gierlach | 518399983 | PM7+D7 Quick (100%) | 1,640 | **63,000** | 3-dic 12:21 | sin puja nuestra aún (6,000 de un rival, 10 visitas); autobid cuando cierre Kijanowski |
-| Carmi | 518408983 | PM7+P6 (100%) | 1,020 | **33,000** | 3-dic 19:50 | puja nuestra 5,000 (salida), 1 visita; autobid cuando cierre Gierlach |
+| ~~Gierlach~~ | 518399983 | PM7+D7 Quick | 1,640 | — | 3-dic 12:21 | fuera: ya va en 139,000 (32 pujas, 16 visitas) con tope 63,000; nunca llegamos a pujar |
+| Carmi | 518408983 | PM7+P6 (100%) | 1,020 | **33,000** | 3-dic 19:50 | **autobid nuestro hasta 33,000** (va en 5,000, 2 visitas) |
 | Sylvestre (reserva 50%) | 518411361 | PM7+D6 Technical | 1,050 | 12,000 | 3-dic 21:56 | solo si falla alguno y queda un cupo libre |
 | ~~Lamarche~~ | 518350761 | PM7+D6 | 980 | — | 1-dic 22:18 | perdido: cerró en 13,000 (gueget_team); tope 12,000 |
-| ~~Kijanowski~~ | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | — | cerrada | **GANADO** (2-dic 18:08 HT; dueño Satoshian FC según vista pública; precio por confirmar, autobid tope 15,000). Compra 6 de 8 |
+| ~~Kijanowski~~ | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | — | cerrada | **GANADO por 7,000** (2-dic 18:10 HT). Compra 6 de 8 |
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
