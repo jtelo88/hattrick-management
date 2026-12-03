@@ -386,3 +386,4 @@ Ejecutado:
 - 2026-12-03 22:01 HT — Sylvestre perdido (Asterion Athletic, >=13,000; tope 12,000). Carmi a KP Wicher Rabowice. Sin pujas vivas; topes del barrido 3-dic pendientes de aprobación.
 - 2026-12-03 23:05 HT — Joan: no dejar espacio libre (8 compras utilizables); Ferrán baja del 100% al 50%. Falta 1 jugador de 100%; 50% completo.
 - 2026-12-03 23:30 HT — Joan aprueba topes del barrido con +20%: Savinen 53,000 (autobid puesto), P6 jóvenes 41,000, Avduievskyi 37,000. Parar en 2 compras.
+- 2026-12-03 23:32 HT — Ferrán (516605353) puesto en venta, salida 1,000, cierre 6-dic 23:32 HT (aprobado por Joan).
