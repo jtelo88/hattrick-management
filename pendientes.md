@@ -135,3 +135,17 @@ Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los ci
 - Semana próxima: liga dom 6-dic IM Choi, Mascort, Lang; extremos Kijanowski, MacDonald (sin cambios). Amistoso mié 9-dic IM Petri, Heinloth + compra nueva de 100% (si no hay, no entrenable); extremos Yangki, Ferrán.
 - Topes del barrido 3-dic siguen PENDIENTES de aprobación.
 - 3-dic 23:40 HT: barrido completo y topes nuevos PROPUESTOS (docs/candidatos.md): Savinen 43,000; Avduievskyi/Insch/Badea/Sandbo 33,000; 50%: Cociorvă 7,000, Leduc 7,000, Bereziartu 6,000. PENDIENTE aprobación de Joan. Aviso: Ferrán tiene 17a67d; al 50% no llega a PM8 con 17.
+
+## 3-dic 23:30 HT — TOPES APROBADOS POR JOAN (+20% donde tiene sentido) — FUENTE DE VERDAD
+Regla: comprar hasta 2 para el 100% y parar. Un solo autobid gratis a la vez.
+| Jugador | ID | Cierre HT | Tope aprobado | Estado |
+|---|---|---|---|---|
+| Savinen (PM7 P7) | 516839756 | 4-dic 18:58 | 53,000 | AUTOBID puesto 53,000; líderes en 11,000 |
+| Avduievskyi (PM7 D6) | 518415498 | 4-dic 17:59 | 37,000 (+12%; reventa PM8+D6 ~99,500 no da para +20%) | pujar manual desde ~17:25 HT |
+| Insch (PM7 P6) | 518369730 | 4-dic 23:05 | 41,000 | autobid cuando cierre Savinen |
+| Badea (PM7 P6) | 518433495 | 5-dic 07:40 | 41,000 | pendiente |
+| Sandbo (PM7 P6) | 518249626 | 5-dic 10:41 | 41,000 | pendiente |
+| Hutniczak (PM7 P6 W6) | 518429111 | 5-dic 17:00 | 41,000 | pendiente |
+| Vanden Ecker (PM7 D5 P6) | 518448080 | 6-dic 07:14 | 41,000 | pendiente |
+50% (solo si queda una compra libre): Cociorvă 7,000; Leduc 7,000; Bereziartu 6,000.
+Compras: 6 de 8. Parar al llegar a 8.
