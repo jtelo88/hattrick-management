@@ -134,3 +134,4 @@ Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los ci
 - Cuenta: 100% = Choi, Mascort, Lang, Petri, Heinloth (5 de 6, FALTA 1). 50% = Kijanowski, MacDonald, Yangki, Ferrán (4 de 4).
 - Semana próxima: liga dom 6-dic IM Choi, Mascort, Lang; extremos Kijanowski, MacDonald (sin cambios). Amistoso mié 9-dic IM Petri, Heinloth + compra nueva de 100% (si no hay, no entrenable); extremos Yangki, Ferrán.
 - Topes del barrido 3-dic siguen PENDIENTES de aprobación.
+- 3-dic 23:40 HT: barrido completo y topes nuevos PROPUESTOS (docs/candidatos.md): Savinen 43,000; Avduievskyi/Insch/Badea/Sandbo 33,000; 50%: Cociorvă 7,000, Leduc 7,000, Bereziartu 6,000. PENDIENTE aprobación de Joan. Aviso: Ferrán tiene 17a67d; al 50% no llega a PM8 con 17.

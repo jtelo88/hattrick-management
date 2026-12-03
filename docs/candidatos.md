@@ -95,3 +95,44 @@ Alcance: 17y 0–24d (100 resultados, tope del buscador; solo cubre cierres hast
 
 Descartados por carácter: Neme (nasty), Boglione (nasty), Baccino (controversial), Berker (controversial). Montini: sin entrada (decisión de Joan).
 Sylvestre: nos superaron a 13,000 (Asterion Athletic), tope aprobado 12,000; no se persigue.
+
+## Barrido 3-dic 23:30 HT — completo (PM7 17a 0–75d con D≥6: 86 resultados, todo el mercado hasta 6-dic 22:48; con P≥6: 75+ hasta 6-dic 08:04)
+
+Edades plantilla (3-dic): Ferrán 17a67d (TSI 1240), Choi 17a60d, Kijanowski 38d, MacDonald 36d, Lang 31d, Mascort 29d, Yangki 29d, Petri 28d, Heinloth 11d (TSI 690). Ferrán al 50% llegaría a PM8 con ~18a22d.
+
+### Comparables Transfer Compare (10 últimas ventas, 3-dic) [juego]
+| Perfil | Ventas (edad días/TSI/precio) | Mediana |
+|---|---|---|
+| PM7+D6 ≤24d | 50,000 · 166,260 · 667,000 · 492,660 · 45,000 · 25,000 · 47,000 · 12,000 · 600,000 · 567,120 | 108,130 |
+| PM7+D6+W ≤24d | 50,000 · 166,260 · 47,000 · 12,000 · 567,120 · 520,000 · 143,000 · 246,000 · 306,000 · 651,000 | 206,130 |
+| PM7+D7 ≤24d | 273,000 – 1,587,000 | 480,500 |
+| PM7+D7+W ≤24d | 245,820 – 3,177,000 | 1,030,500 |
+| PM7+P6 ≤24d | 126,000 · 6,000 · 81,000 · 64,260 · 234,600 · 56,100 · 8,000 (TSI 920) · 14,000 (TSI 1000) · 236,000 · 295,000 | 72,630 |
+| PM7+P7+D ≤24d | 234,000 – 9,824,000 | 1,162,500 |
+| PM7+W7+P ≤24d | 287,000 – 1,801,320 | 674,500 |
+| PM7+D6 ≥25d | 2,500,000 · 3,000 · 13,000 · 19,000 · 5,000 · 2,000 · 1,000 · 1,000 · 4,000 · 3,000 | 3,500 |
+| PM7+P6 ≥25d | 11,000 · 99,000 · 5,000 · 1,000 · 3,000 · 1,000 · 1,000 · 50,000 · 25,000 · 24,000 | 4,000–8,000 |
+| PM7+P7 ≥25d | 76,000 · 100,001 · 4,000 · 267,000 · 62,000 · 169,320 · 89,000 · 108,000 · 87,000 · 50,000 | 88,000 |
+
+Lectura: la prima está en los días de edad (≤24d) y en pases. Pagar la prima de "≤24d" no se recupera entrenando (PM8+D6 ≥25d se vende ~99,500). Mejor retorno: pases 6/7 comprado barato.
+
+### Candidatos (carácter verificado)
+| Jugador | ID | Edad | Skills | TSI | Carácter | Puja | Cierre HT | Uso | Tope propuesto |
+|---|---|---|---|---|---|---|---|---|---|
+| Olli Savinen | 516839756 | 62d | PM7 P7 W5 | 1920 | pleasant | 10,000 (10 pujas) | 4-dic 18:58 | 100% | 43,000 |
+| Maksym Avduievskyi | 518415498 | 2d | PM7 D6 W5 Sc5 | 2380 | pleasant | 4,000 | 4-dic 17:59 | 100% | 33,000 |
+| Harry Insch | 518369730 | 22d | PM7 P6 Powerful | 970 | pleasant | 4,000 | 4-dic 23:05 | 100% | 33,000 |
+| Bebe Badea | 518433495 | 1d | PM7 P6 | 1420 | pleasant | 1,000 | 5-dic 07:40 | 100% | 33,000 |
+| Ingmar Sandbo | 518249626 | 14d | PM7 P6 | 1240 | sympathetic | 1,000 | 5-dic 10:41 | 100% | 33,000 |
+| Lesław Hutniczak | 518429111 | 1d | PM7 P6 W6 | 1700 | sympathetic | sin pujas | 5-dic 17:00 | 100% | 33,000 |
+| Doriano Gregorius | 518438648 | 1d | PM7 P6 Quick | 800 | sympathetic | 4,000 | 5-dic 18:27 | 100% | 23,000 |
+| F. P. D'An… | 518248753 | 11d | PM7 P6 Sc5 Powerful | 1250 | pleasant | 3,000 | 5-dic 18:59 | 100% | 23,000 |
+| Andrej Vanden Ecker | 518448080 | 0d | PM7 D5 P6 | 1210 | pleasant | sin pujas | 6-dic 07:14 | 100% | 33,000 |
+| Mădălin Cociorvă | 518217232 | 26d | PM7 D6 | 1380 | pleasant | sin pujas | 5-dic 19:37 | 50% | 7,000 |
+| Alban Leduc | 518132453 | 35d | PM7 D5 P5 | 1660 | sympathetic | salida 5,000 | 4-dic 20:51 | 50% | 7,000 |
+| Elordi Bereziartu | 518384225 | 28d | PM7 P5 Sc6 | 1730 | sympathetic | 2,000 | 5-dic 17:27 | 50% | 6,000 |
+| Oleksii Burynskyi | 518418328 | 2d | PM7 D6 W6 Sc5 | 1760 | pleasant | 3,000 | 4-dic 20:13 | 50% | 13,000 |
+| Dan Coşer | 518445158 | 24d | PM7 D6 W5 Sc5 | 1490 | popular | 1,000 | 6-dic 08:30 | 50% | 8,000 |
+
+Fuera de alcance (comparables 250k+): Grządkowski (D7 0d), Šykovas (D7 W6 8d), Kabeláč (W7 P6), Csendes (P7 D5 TSI 3080).
+Descartados por carácter: Tiron, Vytlačil, Ciccardini, Harrold, Feichtner, Renard, Cortazzo (controversial); Cutrone, Neme, Boglione (nasty). Gemello: salida 30,000 vs mediana 4,000–8,000, caro.
