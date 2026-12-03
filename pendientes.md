@@ -127,3 +127,10 @@ Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los ci
 - Sylvestre: superados a 13,000 (tope 12,000). No se persigue. Compras siguen en 6 de 8.
 - Barrido nuevo en docs/candidatos.md; topes propuestos PENDIENTES de aprobación de Joan (Avduievskyi 23,000 para 100%; uno solo de Leduc 7,000 / Bereziartu 6,000 / Cociorvă 7,000 para 50%).
 - 3-dic 22:01 HT: Sylvestre PERDIDO (dueño Asterion Athletic, >=13,000). Carmi lo compró KP Wicher Rabowice (>=34,000). Sin pujas vivas. Compras: 6 de 8. Falta 1 jugador de 50%.
+
+## 3-dic 23:05 HT — decisión de Joan
+- YA NO se deja un espacio libre: se pueden usar las 8 compras (llevamos 6, quedan 2).
+- Ferrán pasa del 100% al 50%.
+- Cuenta: 100% = Choi, Mascort, Lang, Petri, Heinloth (5 de 6, FALTA 1). 50% = Kijanowski, MacDonald, Yangki, Ferrán (4 de 4).
+- Semana próxima: liga dom 6-dic IM Choi, Mascort, Lang; extremos Kijanowski, MacDonald (sin cambios). Amistoso mié 9-dic IM Petri, Heinloth + compra nueva de 100% (si no hay, no entrenable); extremos Yangki, Ferrán.
+- Topes del barrido 3-dic siguen PENDIENTES de aprobación.
