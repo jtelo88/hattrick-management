@@ -151,3 +151,4 @@ Regla: comprar hasta 2 para el 100% y parar. Un solo autobid gratis a la vez.
 Compras: 6 de 8. Parar al llegar a 8.
 - 3-dic 23:32 HT: FERRÁN EN VENTA (aprobado por Joan), salida 1,000, cierra 6-dic 23:32 HT. El club retiene 85.41% del precio. Sale del plan de entrenamiento: el 4.º puesto de 50% del amistoso 9-dic queda libre.
 - Necesidad ahora: 1 de 100% + 1 de 50% (2 compras). Si se ganan dos de 100%, Heinloth baja al 50%. Si se gana solo uno de 100%, la otra compra es un 50% barato (Leduc 7,000 cierra 4-dic 20:51 HT; Bereziartu 6,000; Cociorvă 7,000).
+- 3-dic 23:50 HT: defensa gratis elegido: Kev Coppock (518459801, 28a, Defensa 9, Quick). Alineación liga 6-dic guardada: Carey; Manning, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood (cap). Suplentes Nelson, Parker, Watson, Elsner, Gilland, Moak (extra). Coppock solo partidos oficiales.
