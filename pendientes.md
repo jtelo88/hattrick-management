@@ -126,3 +126,4 @@ Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los ci
 ## 3-dic 20:20 HT — estado
 - Sylvestre: superados a 13,000 (tope 12,000). No se persigue. Compras siguen en 6 de 8.
 - Barrido nuevo en docs/candidatos.md; topes propuestos PENDIENTES de aprobación de Joan (Avduievskyi 23,000 para 100%; uno solo de Leduc 7,000 / Bereziartu 6,000 / Cociorvă 7,000 para 50%).
+- 3-dic 22:01 HT: Sylvestre PERDIDO (dueño Asterion Athletic, >=13,000). Carmi lo compró KP Wicher Rabowice (>=34,000). Sin pujas vivas. Compras: 6 de 8. Falta 1 jugador de 50%.

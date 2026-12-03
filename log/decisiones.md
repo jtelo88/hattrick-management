@@ -383,3 +383,4 @@ Ejecutado:
 - 3-dic 12:10 HT: Gierlach (PM7+D7 Quick, 28 d) va en **207,060** con 51 pujas a 11 minutos del cierre: referencia de lo que vale el perfil de Choi. Carmi 5,000 nuestro (3 visitas). Calleja 10,000 (12 visitas), Montini 5,000 (8 visitas): no entramos.
 - 3-dic 14:32 HT: **Carmi superado**: 34,000 de KP Wicher Rabowice tras 30 pujas contra nuestro autobid (tope 33,000). No se persigue. Con Carmi fallido se aplicó lo aprobado: **autobid en Sylvestre hasta 12,000** (va en 1,000 nuestro). El sexto del 100% pasa a ser **Heinloth**.
 - 3-dic 14:33 HT: alineación de liga del domingo corregida ('Orders have been saved'): extremo izquierdo **Kijanowski** en lugar de Heinloth (Heinloth será interior en el amistoso del 9-dic; así no repite).
+- 2026-12-03 22:01 HT — Sylvestre perdido (Asterion Athletic, >=13,000; tope 12,000). Carmi a KP Wicher Rabowice. Sin pujas vivas; topes del barrido 3-dic pendientes de aprobación.
