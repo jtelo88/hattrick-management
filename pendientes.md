@@ -122,3 +122,7 @@ Nadie repite. Si sobra un puesto, lo ocupa un titular no aprendiz.
 | Interior 100% | Choi, Mascort, Lang | Petri, Ferrán, **Heinloth** (sexto del 100% al fallar Gierlach y Carmi) |
 | Extremo 50% | **Kijanowski**, MacDonald (reenviada 3-dic 14:33 HT) | Yangki + Sylvestre si entra (si no, un titular) |
 Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los cierres: si Heinloth pasa a interior (100%), sale de extremo del domingo.
+
+## 3-dic 20:20 HT — estado
+- Sylvestre: superados a 13,000 (tope 12,000). No se persigue. Compras siguen en 6 de 8.
+- Barrido nuevo en docs/candidatos.md; topes propuestos PENDIENTES de aprobación de Joan (Avduievskyi 23,000 para 100%; uno solo de Leduc 7,000 / Bereziartu 6,000 / Cociorvă 7,000 para 50%).

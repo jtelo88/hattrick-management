@@ -79,3 +79,19 @@ Medianas de Transfer Compare (17a ≥25d, PM7): **+D7: 142,500** (ventas 48,000�
 | 50% | Ebou Fofana | 518375240 | PM7 + D5 + SC5 | 40 d | 1,440 | pleasant | sin pujas, 0 visitas | 2-dic 21:00 | 1,750 | 5,000 |
 
 Lamarche: superado (13,000 de gueget_team con 13 pujas; autobid nuestro tope 12,000): fuera, su perfil tiene mediana 4,500. Descartados por personalidad: Núñez (PM7+W7+P5, USA), Carpentier, Siewiera (ya en 26,000). Valtsev en 30,000.
+
+## Barrido 3-dic (20:20 HT) — PM7, 17 años
+
+Alcance: 17y 0–24d (100 resultados, tope del buscador; solo cubre cierres hasta 4-dic 18:05 HT) y 17y 25–50d (100 resultados, cierres hasta 6-dic 10:46 HT). Repetir barrido el 4-dic para ver cierres posteriores de los 0–24d.
+
+| Jugador | ID | Edad | Skills | TSI | Carácter | Puja actual | Cierre (HT) | Uso | Tope propuesto |
+|---|---|---|---|---|---|---|---|---|---|
+| Maksym Avduievskyi | 518415498 | 17y2d | PM7 D6 W5 Sc5 | 2380 | pleasant, honest | 4,000 (4 pujas, 9 vistas) | 4-dic 17:59 | 100% | 23,000 |
+| Adam Chromiński | 518417701 | 17y2d | PM7 D6 (Unpredictable) | 1490 | sympathetic | 8,000 (8 pujas, 11 vistas) | 4-dic 17:00 | plan B | 13,000 |
+| Alban Leduc | 518132453 | 17y35d | PM7 D5 P5 | 1660 | sympathetic | sin pujas, salida 5,000 | 4-dic 20:51 | 50% | 7,000 |
+| Elordi Bereziartu | 518384225 | 17y28d | PM7 P5 Sc6 | 1730 | sympathetic | 2,000 | 5-dic 17:27 | 50% | 6,000 |
+| Mădălin Cociorvă | 518217232 | 17y26d | PM7 D6 | 1380 | pleasant, dishonest | sin pujas, salida 0 | 5-dic 19:37 | 50% | 7,000 |
+| Rayan Divry | 518320498 | 17y15d | PM7 W6 Sc5 Technical | 1850 | pleasant, temperamental | 2,000 | 4-dic 17:47 | 50% reserva | 5,000 |
+
+Descartados por carácter: Neme (nasty), Boglione (nasty), Baccino (controversial), Berker (controversial). Montini: sin entrada (decisión de Joan).
+Sylvestre: nos superaron a 13,000 (Asterion Athletic), tope aprobado 12,000; no se persigue.
