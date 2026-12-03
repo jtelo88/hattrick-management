@@ -64,7 +64,7 @@
 | ~~Mascort~~ | 518365491 | PM7+P6+SC5 | 1,880 | — | cerrada | **GANADO por 42,000** (1-dic 19:24 HT, 19 pujas). Autobid nuestro llegaba a 38,000; la puja de 42,000 la puso Joan a mano. Compra 5 de 8 |
 | ~~Gierlach~~ | 518399983 | PM7+D7 Quick | 1,640 | — | 3-dic 12:21 | fuera: ya va en 139,000 (32 pujas, 16 visitas) con tope 63,000; nunca llegamos a pujar |
 | Carmi | 518408983 | PM7+P6 (100%) | 1,020 | **33,000** | 3-dic 19:50 | **autobid nuestro hasta 33,000** (va en 5,000, 2 visitas) |
-| Sylvestre (reserva 50%) | 518411361 | PM7+D6 Technical | 1,050 | 12,000 | 3-dic 21:56 | solo si falla alguno y queda un cupo libre |
+| Sylvestre (reserva 50%) | 518411361 | PM7+D6 Technical | 1,050 | **12,000** (aprobado por Joan 2-dic) | 3-dic 21:56 | pujar SOLO si Carmi falla (cierra 19:50 HT) |
 | ~~Lamarche~~ | 518350761 | PM7+D6 | 980 | — | 1-dic 22:18 | perdido: cerró en 13,000 (gueget_team); tope 12,000 |
 | ~~Kijanowski~~ | 518378129 | PM7+D6+W5 (para 50%) | 1,110 | — | cerrada | **GANADO por 7,000** (2-dic 18:10 HT). Compra 6 de 8 |
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
