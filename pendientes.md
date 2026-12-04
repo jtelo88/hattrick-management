@@ -166,3 +166,9 @@ Compras: 6 de 8. Parar al llegar a 8.
 - Con Leduc (si se gana) quedaría 1 sola compra (8 de 8): un P6 para el 6.º puesto de 100%.
 - PROPUESTOS, SIN APROBAR: Gemello 43,000 (4-dic 22:56 HT, va 31,000); Turner 516962865 63,000 (6-dic 21:08); Speranti 518417806 63,000 (6-dic 16:08); Seco 517180698 33,000 (7-dic 05:00); Șurlea 517359416 33,000 (7-dic 07:16); Martodikromo 518186312 63,000 (7-dic 09:05); Rahali 518463648 63,000 (7-dic 18:15); Ștefan 517108504 13,000 (6-dic 22:42).
 - MASCORT: recomendación entrenar a PM9 y vender ≤17a100d (pendiente decisión de Joan).
+
+## 4-dic 20:00 HT — DECISIONES DE JOAN (fuente de verdad, sustituye lo anterior)
+- MASCORT se queda entrenando hasta PM9; vender antes de 17a100d.
+- Topes aprobados ("puedes subirlos un poco más"): jóvenes con pases → 73,000: Sandbo (5-dic 10:41 HT), Hutniczak (5-dic 17:00), Vanden Ecker (6-dic 07:14), Speranti 518417806 (6-dic 16:08), Turner 516962865 (6-dic 21:08), Martodikromo 518186312 (7-dic 09:05), Rahali 518463648 (7-dic 18:15). Mayores de 25d: Seco 517180698 33,000 (7-dic 05:00), Șurlea 517359416 33,000 (7-dic 07:16).
+- GEMELLO: aprobado solo "si es la mejor opción" → NO se puja: solo queda 1 compra y Sandbo/Turner tienen más retorno (llegan a PM9 / pases 7).
+- Parar en la PRIMERA compra de 100% ganada (sería la 8 de 8 si Leduc entra).
