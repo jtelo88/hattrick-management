@@ -154,3 +154,9 @@ Compras: 6 de 8. Parar al llegar a 8.
 - 3-dic 23:50 HT: defensa gratis elegido: Kev Coppock (518459801, 28a, Defensa 9, Quick). Alineación liga 6-dic guardada: Carey; Manning, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood (cap). Suplentes Nelson, Parker, Watson, Elsner, Gilland, Moak (extra). Coppock solo partidos oficiales.
 - 4-dic 17:22 HT: SIN SESIÓN desde 03:41 HT (Joan avisado 2 veces). No se pudo pujar por Avduievskyi (cierra 17:59 HT). Autobid Savinen 53,000 sigue activo en el servidor. Entrenamiento del 4-dic sin leer.
 - 4-dic 19:02 HT (sin sesión, leído en páginas públicas): SAVINEN PERDIDO → CS U Craiova (precio final >53,000, sin confirmar). AVDUIEVSKYI → VEB Myanmar (no pujado, sin sesión). Compras: 6 de 8. Ferrán TSI 1,240 → 1,540 tras el entrenamiento. Siguiente: Insch 41,000 (cierra 23:05 HT) — requiere sesión.
+
+## 4-dic 19:35 HT — sesión recuperada (host www83)
+- ENTRENAMIENTO 4-dic: MASCORT sube a PM8 (P6; TSI 2,100) y FERRÁN sube a PM8 (D6 Technical; TSI 1,540; ya en venta, cierra 6-dic 23:32 HT, sin pujas aún). Resto sigue PM7: Choi TSI 2,220, Lang 1,830, Petri 1,540, Kijanowski 1,100, Yangki 940, Heinloth 810, MacDonald 620.
+- Insch va en 51,000 y Badea en 122,400: fuera de tope (41,000). No se puja.
+- LEDUC (518132453, PM7 D5 P5 W5, 17a36d): AUTOBID nuestro 7,000, líderes en 5,000; cierra 4-dic 20:51 HT. Sería compra 7.
+- Siguiente autobid al cerrar Leduc: Sandbo 41,000 (5-dic 10:41 HT, va en 2,000). Luego Hutniczak 41,000 (5-dic 17:00, va en 4,000), Vanden Ecker 41,000 (6-dic 07:14).
