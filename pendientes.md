@@ -188,3 +188,4 @@ Parar en la PRIMERA compra de 100% ganada. Un autobid a la vez (pasarlo al sigui
 | 7 | Martodikromo | 518186312 | 7-dic 09:05 | 109,000 |
 | 8 | Rahali | 518463648 | 7-dic 18:15 | 109,000 |
 Mascort: entrenar a PM9. Gemello: no pujar.
+- 4-dic 19:55 HT: LEDUC superado a 8,000 (Varzim s. c.), tope 7,000 → no se persigue. AUTOBID SANDBO 83,000 PUESTO (líderes en 3,000). 50% sigue faltando 1: Bereziartu 6,000 (5-dic 17:27 HT) / Cociorvă 7,000 (5-dic 19:37 HT), aprobados; pujar manual o con autobid cuando esté libre.
