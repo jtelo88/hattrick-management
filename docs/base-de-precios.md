@@ -72,3 +72,16 @@ Lectura: el precio lo decide cuántos pujan, no el perfil. Perfiles casi iguales
 | + D5 + P5 | 7,003 | sin muestra | — | — |
 
 Regla de precio máximo de compra (1-dic): 100% → hasta ~35–40% de la reventa PM8 sin especialidad; 50% → hasta ~15–20% (doble de semanas, más riesgo de edad).
+
+## PM8 vs PM9 con pases 6 (4-dic-2026) [juego, Transfer Compare, 10 ventas]
+| Perfil | Ventas | Mediana |
+|---|---|---|
+| PM8+P6(+Sc4-6) 17a ≥25d (perfil Mascort) | 100,000 · 157,000 · 225,420 · 209,000 · 43,000 · 179,000 · 420,000 · 100,000 · 111,000 · 195,000 | 168,000 |
+| PM9+P6(+Sc) 17a ≥25d | 350,000 · 387,000 · 500,000 · 1,372,000 · 350,000 · 255,000 · 430,440 · 693,600 · 400,000 · 292,740 | 393,500 |
+| PM9+P6 17a ≥25d (sin Sc) | 209,000 – 693,600 | 368,500 |
+| PM9+P6 18a | 26,000 – 146,000 | 66,000 |
+| PM7+P6 ≤24d (4-dic) | 51,000 · 44,000 · 126,000 · 6,000 · 81,000 · 64,260 · 234,600 · 56,100 · 8,000 · 14,000 | 53,550 |
+| PM7+P6+W6 ≤24d | 50,000 – 1,020,000 | 428,000 |
+| PM7+P6+D5 ≤24d | 8,000 – 316,000 | 192,300 |
+
+Lectura: el salto PM8→PM9 con 17 años vale ~+225,000; al cumplir 18 el mismo PM9 cae a ~66,000. Vender siempre antes de ~17a100d.

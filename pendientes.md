@@ -160,3 +160,9 @@ Compras: 6 de 8. Parar al llegar a 8.
 - Insch va en 51,000 y Badea en 122,400: fuera de tope (41,000). No se puja.
 - LEDUC (518132453, PM7 D5 P5 W5, 17a36d): AUTOBID nuestro 7,000, líderes en 5,000; cierra 4-dic 20:51 HT. Sería compra 7.
 - Siguiente autobid al cerrar Leduc: Sandbo 41,000 (5-dic 10:41 HT, va en 2,000). Luego Hutniczak 41,000 (5-dic 17:00, va en 4,000), Vanden Ecker 41,000 (6-dic 07:14).
+
+## 4-dic 19:50 HT — ACTUALIZACIÓN DE TOPES (fuente de verdad; sustituye 41,000 para estos dos)
+- Joan aprobó subir a 63,000: SANDBO (518249626, 5-dic 10:41 HT) y HUTNICZAK (518429111, 5-dic 17:00 HT). Vanden Ecker sigue en 41,000 hasta nueva aprobación.
+- Con Leduc (si se gana) quedaría 1 sola compra (8 de 8): un P6 para el 6.º puesto de 100%.
+- PROPUESTOS, SIN APROBAR: Gemello 43,000 (4-dic 22:56 HT, va 31,000); Turner 516962865 63,000 (6-dic 21:08); Speranti 518417806 63,000 (6-dic 16:08); Seco 517180698 33,000 (7-dic 05:00); Șurlea 517359416 33,000 (7-dic 07:16); Martodikromo 518186312 63,000 (7-dic 09:05); Rahali 518463648 63,000 (7-dic 18:15); Ștefan 517108504 13,000 (6-dic 22:42).
+- MASCORT: recomendación entrenar a PM9 y vender ≤17a100d (pendiente decisión de Joan).
