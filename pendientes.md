@@ -199,3 +199,4 @@ Parar en el PRIMER jugador de 50% ganado. Bereziartu: NO pujar.
 | 3 | Coşer PM7 D6 W5 Sc5 25d | 518445158 | 6-dic 08:30 | 23,000 |
 | 4 | Muhawenayo PM7 P6 W5 10d | 518283632 | 6-dic 13:51 | 53,000 |
 Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:00) → D'An (18:59) → Cociorvă (19:37) → Vanden Ecker/Coşer según qué falte.
+- 4-dic 20:54 HT: Leduc va en 17,000 (Oriolik vs Varzim), fuera. SANDBO: un rival con autobid nos subió hasta 47,000; seguimos líderes (tope 83,000), 47 pujas; cierra 5-dic 10:41 HT.
