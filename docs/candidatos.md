@@ -136,3 +136,16 @@ Lectura: la prima está en los días de edad (≤24d) y en pases. Pagar la prima
 
 Fuera de alcance (comparables 250k+): Grządkowski (D7 0d), Šykovas (D7 W6 8d), Kabeláč (W7 P6), Csendes (P7 D5 TSI 3080).
 Descartados por carácter: Tiron, Vytlačil, Ciccardini, Harrold, Feichtner, Renard, Cortazzo (controversial); Cutrone, Neme, Boglione (nasty). Gemello: salida 30,000 vs mediana 4,000–8,000, caro.
+
+## Barrido 50% — 4-dic 20:10 HT (PM7 17a 5–20d y 21–42d, 100 resultados c/u, cierres hasta 6-dic)
+Vendidos de referencia: Leduc (D5 P5, TSI 1660) superó 8,000; Kiziński D6 14d etc.
+| Jugador | ID | Edad | Skills | TSI | Puja | Cierre HT | Nota |
+|---|---|---|---|---|---|---|---|
+| F. P. D'An… | 518248753 | 12d | P6 Sc5 Powerful | 1360 | 8,000 (8 pujas) | 5-dic 18:59 | pleasant; reventa PM8+P6 ~168k |
+| Mădălin Cociorvă | 518217232 | 27d | D6 (forma 7) | 1380 | sin pujas | 5-dic 19:37 | pleasant; PM8+D6 ~99.5k |
+| Dan Coşer | 518445158 | 25d | D6 W5 Sc5 | 1490 | 1,000 | 6-dic 08:30 | popular |
+| Yves Muhawenayo | 518283632 | 10d | P6 W5 | 1290 | sin pujas | 6-dic 13:51 | sympathetic |
+| Elordi Bereziartu | 518384225 | 29d | P5 Sc6 | 1730 | 2,000 | 5-dic 17:27 | sympathetic; PM8+P5+Sc ~59k |
+| Harbert Hoeksema | 518442535 | 25d | D5 P5 Head | 950 | 2,000 | 5-dic 20:47 | sin verificar carácter |
+| Bruno Pastonchi | 518387380 | 8d | W7 P5 | 1870 | 2,000 | 5-dic 18:04 | sin verificar carácter |
+Propuesta (pendiente de aprobación): D'An 33,000 → Cociorvă 13,000 → Coşer 13,000 → Muhawenayo 33,000; parar en la primera.
