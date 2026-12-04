@@ -172,3 +172,19 @@ Compras: 6 de 8. Parar al llegar a 8.
 - Topes aprobados ("puedes subirlos un poco más"): jóvenes con pases → 73,000: Sandbo (5-dic 10:41 HT), Hutniczak (5-dic 17:00), Vanden Ecker (6-dic 07:14), Speranti 518417806 (6-dic 16:08), Turner 516962865 (6-dic 21:08), Martodikromo 518186312 (7-dic 09:05), Rahali 518463648 (7-dic 18:15). Mayores de 25d: Seco 517180698 33,000 (7-dic 05:00), Șurlea 517359416 33,000 (7-dic 07:16).
 - GEMELLO: aprobado solo "si es la mejor opción" → NO se puja: solo queda 1 compra y Sandbo/Turner tienen más retorno (llegan a PM9 / pases 7).
 - Parar en la PRIMERA compra de 100% ganada (sería la 8 de 8 si Leduc entra).
+
+## 4-dic ~20:20 HT — TOPES FINALES APROBADOS POR JOAN (FUENTE DE VERDAD, sustituye todo lo anterior)
+Parar en la PRIMERA compra de 100% ganada. Un autobid a la vez (pasarlo al siguiente cuando cierre el anterior).
+| Orden | Jugador | ID | Cierre HT | Tope |
+|---|---|---|---|---|
+| 0 | Leduc (50%) | 518132453 | 4-dic 20:51 | 7,000 (autobid puesto) |
+| 1 | Sandbo | 518249626 | 5-dic 10:41 | 83,000 |
+| 2 | Hutniczak | 518429111 | 5-dic 17:00 | 73,000 |
+| 3 | Vanden Ecker | 518448080 | 6-dic 07:14 | 73,000 |
+| 4 | Speranti | 518417806 | 6-dic 16:08 | 73,000 |
+| 5 | Turner | 516962865 | 6-dic 21:08 | 83,000 |
+| 6 | Seco | 517180698 | 7-dic 05:00 | 33,000 |
+| 6 | Șurlea | 517359416 | 7-dic 07:16 | 33,000 |
+| 7 | Martodikromo | 518186312 | 7-dic 09:05 | 109,000 |
+| 8 | Rahali | 518463648 | 7-dic 18:15 | 109,000 |
+Mascort: entrenar a PM9. Gemello: no pujar.
