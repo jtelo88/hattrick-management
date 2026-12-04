@@ -189,3 +189,13 @@ Parar en la PRIMERA compra de 100% ganada. Un autobid a la vez (pasarlo al sigui
 | 8 | Rahali | 518463648 | 7-dic 18:15 | 109,000 |
 Mascort: entrenar a PM9. Gemello: no pujar.
 - 4-dic 19:55 HT: LEDUC superado a 8,000 (Varzim s. c.), tope 7,000 → no se persigue. AUTOBID SANDBO 83,000 PUESTO (líderes en 3,000). 50% sigue faltando 1: Bereziartu 6,000 (5-dic 17:27 HT) / Cociorvă 7,000 (5-dic 19:37 HT), aprobados; pujar manual o con autobid cuando esté libre.
+
+## 4-dic ~20:30 HT — PLAN 50% APROBADO POR JOAN con precios subidos (FUENTE DE VERDAD para el 50%; sustituye Bereziartu/Cociorvă 6,000/7,000)
+Parar en el PRIMER jugador de 50% ganado. Bereziartu: NO pujar.
+| Orden | Jugador | ID | Cierre HT | Tope |
+|---|---|---|---|---|
+| 1 | D'An(gelo) PM7 P6 Sc5 12d | 518248753 | 5-dic 18:59 | 53,000 |
+| 2 | Cociorvă PM7 D6 27d | 518217232 | 5-dic 19:37 | 23,000 |
+| 3 | Coşer PM7 D6 W5 Sc5 25d | 518445158 | 6-dic 08:30 | 23,000 |
+| 4 | Muhawenayo PM7 P6 W5 10d | 518283632 | 6-dic 13:51 | 53,000 |
+Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:00) → D'An (18:59) → Cociorvă (19:37) → Vanden Ecker/Coşer según qué falte.
