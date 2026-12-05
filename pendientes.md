@@ -216,3 +216,4 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - COCIORVĂ: AUTOBID 23,000 puesto, líderes en 1,000 (única puja); cierra 5-dic 19:37 HT. Si se gana: compra 8 de 8, FIN de compras.
 - Si se pierde: Coşer 23,000 (6-dic 08:30 HT) → Muhawenayo 53,000 (6-dic 13:51 HT).
 - Ferrán: sin pujas (cierra 6-dic 23:32 HT).
+- Amistoso mié 9-dic: Riprush - Satoshian FC (visitante), MatchID 776352419. Liga dom 13-dic: Satoshian FC - Michigan Samurais, MatchID 775625014.
