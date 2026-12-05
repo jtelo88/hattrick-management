@@ -217,3 +217,4 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - Si se pierde: Coşer 23,000 (6-dic 08:30 HT) → Muhawenayo 53,000 (6-dic 13:51 HT).
 - Ferrán: sin pujas (cierra 6-dic 23:32 HT).
 - Amistoso mié 9-dic: Riprush - Satoshian FC (visitante), MatchID 776352419. Liga dom 13-dic: Satoshian FC - Michigan Samurais, MatchID 775625014.
+- 5-dic: lateral gratis elegido: Shayne Peterson (518495890, 28a, Defensa 9, W6). Liga 6-dic guardada: Carey; Peterson, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood. Suplentes Nelson, Manning, Watson, Elsner, Gilland, Moak. Peterson solo oficiales.
