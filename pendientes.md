@@ -209,3 +209,10 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - 100% COMPLETO: Choi, Mascort (PM8), Lang, Petri, Heinloth, Sandbo. NO pujar más por jugadores de 100% (Hutniczak, Vanden Ecker, Speranti, Turner, Seco, Șurlea, Martodikromo, Rahali: CANCELADOS).
 - Falta 1 de 50% (compra 8): D'An 53,000 (5-dic 18:59 HT) → Cociorvă 23,000 (19:37) → Coşer 23,000 (6-dic 08:30) → Muhawenayo 53,000 (6-dic 13:51). Autobid libre.
 - Pendiente con sesión: confirmar precio; alineación amistoso mié 9-dic: IM Petri, Heinloth, Sandbo; extremos Yangki + compra de 50%. Liga dom 6-dic sin cambios (Choi, Mascort, Lang).
+
+## 5-dic 14:15 HT — sesión recuperada (host www88)
+- Caja 164,369 (Sandbo ≈ 47,000 confirmado por diferencia de caja).
+- D'ANGELO: nuestro autobid 53,000 igualó el autobid previo de Rasperboy (53,000, gana el primero) → PERDIDO en tope. No perseguir.
+- COCIORVĂ: AUTOBID 23,000 puesto, líderes en 1,000 (única puja); cierra 5-dic 19:37 HT. Si se gana: compra 8 de 8, FIN de compras.
+- Si se pierde: Coşer 23,000 (6-dic 08:30 HT) → Muhawenayo 53,000 (6-dic 13:51 HT).
+- Ferrán: sin pujas (cierra 6-dic 23:32 HT).
