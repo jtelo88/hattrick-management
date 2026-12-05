@@ -389,3 +389,4 @@ Ejecutado:
 - 2026-12-03 23:32 HT — Ferrán (516605353) puesto en venta, salida 1,000, cierre 6-dic 23:32 HT (aprobado por Joan).
 - 2026-12-03 23:50 HT — Joan toma a Coppock (defensa 9) en vez de Robinson; entra de central titular el 6-dic, Moak al banquillo.
 - 2026-12-04 — Entrenamiento: Mascort y Ferrán suben a PM8. Insch (51,000) y Badea (122,400) fuera de tope. Autobid Leduc 7,000.
+- 2026-12-05 10:41 HT — COMPRA 7: Sandbo (PM7 P6, 17a15d) ganado; 100% completo.

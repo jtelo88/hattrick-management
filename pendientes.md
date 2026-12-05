@@ -203,3 +203,9 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - 5-dic 02:26 HT: SESIÓN CAÍDA otra vez (panel cerrado → sin sesión, host www83). Joan avisado 1 vez. Autobid Sandbo 83,000 sigue en servidor.
 - 5-dic 02:32 HT: sesión recuperada, host www87. Sandbo 47,000 nuestro (tope 83,000). Ferrán sin pujas. D'An 9,000; Hutniczak 6,000; Cociorvă sin pujas. Dato: Sylvestre cerró en 24,000.
 - 5-dic 06:50 HT: SESIÓN CAÍDA (host www87, panel abierto; 1 h tras la última visita → posible login de Joan en otro dispositivo). Joan avisado 1 vez.
+
+## 5-dic 11:05 HT — SANDBO GANADO (compra 7 de 8)
+- Ingmar Sandbo (518249626), PM7 P6, 17a15d: dueño Satoshian FC (ficha pública). Precio final por confirmar con sesión (última puja vista 47,000; tope 83,000).
+- 100% COMPLETO: Choi, Mascort (PM8), Lang, Petri, Heinloth, Sandbo. NO pujar más por jugadores de 100% (Hutniczak, Vanden Ecker, Speranti, Turner, Seco, Șurlea, Martodikromo, Rahali: CANCELADOS).
+- Falta 1 de 50% (compra 8): D'An 53,000 (5-dic 18:59 HT) → Cociorvă 23,000 (19:37) → Coşer 23,000 (6-dic 08:30) → Muhawenayo 53,000 (6-dic 13:51). Autobid libre.
+- Pendiente con sesión: confirmar precio; alineación amistoso mié 9-dic: IM Petri, Heinloth, Sandbo; extremos Yangki + compra de 50%. Liga dom 6-dic sin cambios (Choi, Mascort, Lang).
