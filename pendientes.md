@@ -202,3 +202,4 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - 4-dic 20:54 HT: Leduc va en 17,000 (Oriolik vs Varzim), fuera. SANDBO: un rival con autobid nos subió hasta 47,000; seguimos líderes (tope 83,000), 47 pujas; cierra 5-dic 10:41 HT.
 - 5-dic 02:26 HT: SESIÓN CAÍDA otra vez (panel cerrado → sin sesión, host www83). Joan avisado 1 vez. Autobid Sandbo 83,000 sigue en servidor.
 - 5-dic 02:32 HT: sesión recuperada, host www87. Sandbo 47,000 nuestro (tope 83,000). Ferrán sin pujas. D'An 9,000; Hutniczak 6,000; Cociorvă sin pujas. Dato: Sylvestre cerró en 24,000.
+- 5-dic 06:50 HT: SESIÓN CAÍDA (host www87, panel abierto; 1 h tras la última visita → posible login de Joan en otro dispositivo). Joan avisado 1 vez.
