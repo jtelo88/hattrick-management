@@ -218,3 +218,10 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - Ferrán: sin pujas (cierra 6-dic 23:32 HT).
 - Amistoso mié 9-dic: Riprush - Satoshian FC (visitante), MatchID 776352419. Liga dom 13-dic: Satoshian FC - Michigan Samurais, MatchID 775625014.
 - 5-dic: lateral gratis elegido: Shayne Peterson (518495890, 28a, Defensa 9, W6). Liga 6-dic guardada: Carey; Peterson, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood. Suplentes Nelson, Manning, Watson, Elsner, Gilland, Moak. Peterson solo oficiales.
+
+## 5-dic 19:45 HT — COCIORVĂ GANADO por 1,000 (compra 8 de 8) — MERCADO CERRADO
+- No abrir más pujas sin instrucción de Joan. Coşer/Muhawenayo cancelados.
+- Entrenamiento: 100% = Choi, Mascort (PM8→PM9), Lang, Petri, Heinloth, Sandbo. 50% = Kijanowski, MacDonald, Yangki, Cociorvă.
+- Amistoso mié 9-dic (MatchID 776352419) GUARDADO: Nelson; Simes, Parker, Manning; Yangki (TM), Petri, Sandbo, Heinloth, Cociorvă (TM); Gilland, Hausmann. Suplentes McArdle, Moak, Watson, Elsner, Freeman. (Ojo: el primer clic en "Send Orders" no guardó; verificar siempre "Orders have been saved".)
+- Ferrán en venta hasta 6-dic 23:32 HT (sin pujas).
+- Total compras: Lang 11,000; Ferrán 11,000; Choi 54,060; Petri 1,000; Mascort 42,000; Kijanowski 7,000; Sandbo 47,000; Cociorvă 1,000 = 174,060.
