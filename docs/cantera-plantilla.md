@@ -86,3 +86,23 @@ Lectura: Henschel no puede mejorar en jugadas y Banker tiene techo 3 en pases; n
 ## Alineación propuesta para el 5-dic (pendiente de aprobar)
 - Medios: Turco + dos desconocidos (rotar a Eaddy, Ocaña o Schaible) para revelar jugadas.
 - Henschel y Banker salen de los puestos de medio.
+
+## Estado 6-dic-2026 (tras jornada 2) [juego] — formato actual/potencial
+16 juveniles. Todos los "reveal!" pulsados el 6-dic.
+| Jugador | Edad | Revelado | Último puesto |
+|---|---|---|---|
+| Jacob Turco | 15a30d | Jugadas 3/? | IM |
+| Chase Banker | 15a28d | Jugadas 3/?, Pases ?/3 | IM |
+| Facundo Ocaña (Head) | 15a55d | Jugadas 4/?, Pases 3/3 | extremo |
+| Harrison Henschel | 15a45d | Jugadas 3/3, Extremo ?/4, Pases ?/2 | IM |
+| Marc Eaddy | 15a52d | nada | extremo |
+| Owen Ho (scout 29-nov) | 15a88d | Extremo 2/?, Anotación ?/5 | sin jugar |
+| Dominic Schaible | 15a109d | Pases ?/5 | delantero |
+| Hasan Shirley | 16a15d | Defensa ?/5 | delantero |
+| Corey Barker | 16a43d | Defensa ?/4 | central |
+| Michael Kalantzis | 16a50d | Pases 2/2 | portero |
+| Castro, Updike | 16a | nada | centrales |
+| Chambón, Schönau, Mier, Ponte | 16a | nada (sin jugar) | — |
+
+Mecánica confirmada [comunidad: hattrick-youthclub.org, comentarios del entrenador; coincide con nuestros datos]: por informe, como máximo un mensaje por categoría. Entrenamiento PRINCIPAL → nivel ACTUAL de un jugador (≥44 min en puesto de entrenamiento, nivel aún desconocido). Entrenamiento SECUNDARIO → POTENCIAL de un jugador en esa habilidad (mismas condiciones). Si principal = secundario no hay informe del secundario. El scout, al presentar un prospecto, dice un nivel actual y un potencial.
+Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT fuera vs Verts et pas mûrs.
