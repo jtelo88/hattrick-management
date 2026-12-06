@@ -226,3 +226,10 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - Ferrán en venta hasta 6-dic 23:32 HT (sin pujas).
 - Total compras: Lang 11,000; Ferrán 11,000; Choi 54,060; Petri 1,000; Mascort 42,000; Kijanowski 7,000; Sandbo 47,000; Cociorvă 1,000 = 174,060.
 - 6-dic 02:23 HT: sesión caída (www88). Joan avisado 1 vez, sin urgencia (mercado cerrado, alineaciones guardadas).
+
+## 6-dic 20:30 HT — sesión recuperada (www88). Estado y propuesta (PENDIENTE de aprobación; mercado sigue cerrado)
+- Ferrán: puja 47,000 (Super-Heroes, 47 pujas); cierra 23:32 HT. Caja 157,689. Sueldos 16,316/sem (antes 9,138); semana visitante: pérdida prevista -5,116.
+- Plantilla 33. Skills aprendices: Choi D7 PM7 (63d); Mascort PM8 P6 Sc5 (32d); Lang D6 PM7 Sc6 (34d); Petri PM7 P6 (31d); Sandbo PM7 P6 (17d); Heinloth D6 PM7 Technical (14d, TSI 810); Kijanowski D6 PM7 W5 (41d); Cociorvă D6 PM7 (29d); Yangki PM7 Sc5 Technical (32d, TSI 940); MacDonald D5 PM7 forma 4 (39d, TSI 620).
+- PROPUESTA: (1) comprar 1 premium para 100% (tope 109,000) y bajar Heinloth al 50%; (2) comprar 1 P6 joven barato para 50% (tope 43,000); vender MacDonald y Yangki; (3) vender/despedir sobrantes: Algeier, Bajer, Vohidov, Aguilera, Beasley, McArdle.
+- Candidatos (carácter OK): premium Christie 518478083 (D6 W6 P6, 2d, TSI 2620; 8-dic 03:59 HT; va 14,000), Saturno 518202653 (P7 W7 D5, 16d; 8-dic 17:52; 7,000), Perrotta 518476912 (W7 P6 Sc5, 1d; 8-dic 14:00; 4,000), Frostenlund 518522663 (P7 W5, 2d; 9-dic 20:19; sin pujas). Baratos P6: Kočević 518462666 (2d; 7-dic 20:19; 5,000), Servitá 518306145 (16d; 7-dic 20:43; 2,000), Bokach 518475112 (1d; 8-dic 16:05), de Ron 518130815 (21d; 8-dic 20:00), Firmino 518508188 (1d; 9-dic 08:46), Camacho 518503229 (0d; 9-dic 12:00), Meazza 518509294 (1d; 9-dic 12:27).
+- Descartados por carácter: Arenas, Irujo, Sacconi, Shraga, Larocque (controversial); Larsson (nasty).
