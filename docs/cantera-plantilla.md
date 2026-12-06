@@ -106,3 +106,10 @@ Lectura: Henschel no puede mejorar en jugadas y Banker tiene techo 3 en pases; n
 
 Mecánica confirmada [comunidad: hattrick-youthclub.org, comentarios del entrenador; coincide con nuestros datos]: por informe, como máximo un mensaje por categoría. Entrenamiento PRINCIPAL → nivel ACTUAL de un jugador (≥44 min en puesto de entrenamiento, nivel aún desconocido). Entrenamiento SECUNDARIO → POTENCIAL de un jugador en esa habilidad (mismas condiciones). Si principal = secundario no hay informe del secundario. El scout, al presentar un prospecto, dice un nivel actual y un potencial.
 Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT fuera vs Verts et pas mûrs.
+
+## Cambios 6-dic-2026 (aprobados por Joan)
+- Entrenamiento juvenil: PRINCIPAL Pases, SECUNDARIO Jugadas (antes al revés), para que el entrenador revele potencial de jugadas.
+- Scout llamado 6-dic: prospecto **Cody Rossi**, 16 años, Jugadas 5/?, Extremo ?/5, overall weak (4). Queda seleccionado por defecto para entrar (se puede declinar con "Decline all prospects"). Próxima llamada ~13-dic.
+- Amistoso juvenil: ya se jugó uno hoy 6-dic 10:21 HT; el siguiente se puede reservar desde 21-dic.
+- Alineación 12-dic (MatchID 147572932, fuera vs Verts et pas mûrs) GUARDADA: Mier; Chambón, Castro, Schönau; Eaddy, Banker, Turco, Ho, Ocaña; Schaible, Ponte. Suplentes Kalantzis, Barker, Henschel, Shirley, Updike. Criterio: en medio/extremo solo jugadores sin potencial de jugadas revelado; el resto, los que nunca habían jugado.
+- Siguiente: cuando entre Rossi, ponerlo de IM (potencial de jugadas desconocido). Decisión de continuidad de la cantera ~6-ene.
