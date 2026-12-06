@@ -225,3 +225,4 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - Amistoso mié 9-dic (MatchID 776352419) GUARDADO: Nelson; Simes, Parker, Manning; Yangki (TM), Petri, Sandbo, Heinloth, Cociorvă (TM); Gilland, Hausmann. Suplentes McArdle, Moak, Watson, Elsner, Freeman. (Ojo: el primer clic en "Send Orders" no guardó; verificar siempre "Orders have been saved".)
 - Ferrán en venta hasta 6-dic 23:32 HT (sin pujas).
 - Total compras: Lang 11,000; Ferrán 11,000; Choi 54,060; Petri 1,000; Mascort 42,000; Kijanowski 7,000; Sandbo 47,000; Cociorvă 1,000 = 174,060.
+- 6-dic 02:23 HT: sesión caída (www88). Joan avisado 1 vez, sin urgencia (mercado cerrado, alineaciones guardadas).
