@@ -392,3 +392,5 @@ Ejecutado:
 - 2026-12-05 10:41 HT — COMPRA 7: Sandbo (PM7 P6, 17a15d) ganado; 100% completo.
 - 2026-12-05 19:37 HT — COMPRA 8: Cociorvă (PM7 D6, 17a28d) por 1,000. Mercado cerrado: 8 de 8. Alineación del amistoso 9-dic guardada.
 - 2026-12-06 21:00 HT — Joan aprueba 2 compras más y limpieza. Autobid Kočević 67,000. Despedidos Vohidov, Bajer, Beasley, McArdle. Algeier en venta (tarifa de listado 1,000). Aguilera se conserva (prospecto de entrenador).
+- 2026-12-07 00:55 HT — Auditoría del repo contra el juego (pedido de Joan): plantilla regenerada (`docs/plantilla.md`, `data/plantilla.csv`), `pendientes.md` reescrito (historial movido a `docs/historico/`), reglas consolidadas en `docs/reglas.md` con la nueva regla de ventas en horas de tráfico alto, `data/trafico.csv` iniciado, registro de compras/ventas actualizado.
+- 2026-12-07 — Cantera: entrenamiento a Pases+Jugadas, scout llamado (Rossi), alineación 12-dic. Amistoso 9-dic: Cociorvă al 100%, Heinloth al 50%.

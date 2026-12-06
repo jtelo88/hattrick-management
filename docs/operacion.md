@@ -42,3 +42,15 @@
 - Si encuentra la sesión cerrada, avisa a Joan para que inicie sesión en el panel del navegador (Claude no escribe contraseñas).
 - Requisitos: la app de escritorio de Claude abierta y el equipo encendido y con red. Si el equipo duerme, la cadena se retrasa y la sesión puede expirar.
 - Leer siempre el host con tabs_context: cambió de www84 a www84 al volver a iniciar sesión.
+
+## Aprendizajes operativos 3–7 dic 2026
+- Hosts de sesión vistos: www84 → www83 → www87 → www88. Leer siempre con tabs_context.
+- La sesión se cayó con el panel cerrado y también con el panel abierto tras ~1 h (probable inicio de sesión de Joan en otro dispositivo). Avisar una vez por caída.
+- Trabajar en pestaña de fondo propia (tabs_create) para no chocar con la navegación de Joan.
+- Páginas con datos fiables: `/Club/Players/` (tabla oculta `#playersTable` con todas las columnas), `/Club/Transfers/` (pujas vivas y cerradas con precio), `/Club/Finances/`, `/Club/Specialists/?teamId=` (staff), `/Club/Training/` (app que tarda ~4 s en cargar), `/Club/Players/YouthPlayers.aspx?YouthTeamID=` (tabla con actual/potencial), `/Club/Transfers/TransferCompare.aspx?playerId=` (10 últimas ventas del perfil).
+- Buscador de transferencias: máximo 100 resultados (4 páginas) ordenados por cierre; usar un segundo filtro de habilidad para no perder cierres lejanos.
+- Botones "Send Orders" / "Change Training" / "Call scouts": localizar por captura y comprobar el texto de confirmación; el primer clic a veces no entra.
+- "reveal!" de juveniles son enlaces GET (`actiontype=unlock`), solo muestran información.
+- Tarifa por listar jugador: 1,000. Cancelación posible solo 10 minutos.
+- Hattrick puede devolver 503 unos minutos; reintentar a los 20 min.
+- La cabecera muestra "N online"; registrarlo en `data/trafico.csv` en cada visita.

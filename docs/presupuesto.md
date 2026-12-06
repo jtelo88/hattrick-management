@@ -42,3 +42,9 @@ Desde el 26-nov Joan aprobó invertir en aprendices (hasta 3 × 15 000 y un prem
 - Cantera: 10 000 US$/sem. Estadio: 7 100 US$/sem.
 - **Gasto recurrente: ≈ 40 800 US$/sem**, frente a 37 000 de sponsor fijo (43 500 con incentivo). Margen sin taquilla: entre −3 800 y +2 700.
 - Variará con los fichajes en curso (hasta 5 jugadores, ~1 700 US$/sem) y los dos despidos pendientes (−630).
+
+## Foto financiera 7-dic-2026 [juego]
+- Caja 156,689 (+≈54,000 al liquidarse Ferrán).
+- Semana visitante (sin taquilla): ingresos 43,500 (patrocinio 37,000 + incentivo 6,500); gastos ≈46,700 tras despidos (sueldos ≈14,440; staff 15,200; estadio 7,100; cantera 10,000). Resultado ≈ −3,200.
+- Semana en casa: +≈81,500 de taquilla (dato del 29-nov).
+- Gasto en fichajes desde el 29-nov: 174,060. Ingreso por ventas: 63,240 brutos (Ferrán).
