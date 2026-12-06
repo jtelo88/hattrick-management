@@ -233,3 +233,21 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - PROPUESTA: (1) comprar 1 premium para 100% (tope 109,000) y bajar Heinloth al 50%; (2) comprar 1 P6 joven barato para 50% (tope 43,000); vender MacDonald y Yangki; (3) vender/despedir sobrantes: Algeier, Bajer, Vohidov, Aguilera, Beasley, McArdle.
 - Candidatos (carácter OK): premium Christie 518478083 (D6 W6 P6, 2d, TSI 2620; 8-dic 03:59 HT; va 14,000), Saturno 518202653 (P7 W7 D5, 16d; 8-dic 17:52; 7,000), Perrotta 518476912 (W7 P6 Sc5, 1d; 8-dic 14:00; 4,000), Frostenlund 518522663 (P7 W5, 2d; 9-dic 20:19; sin pujas). Baratos P6: Kočević 518462666 (2d; 7-dic 20:19; 5,000), Servitá 518306145 (16d; 7-dic 20:43; 2,000), Bokach 518475112 (1d; 8-dic 16:05), de Ron 518130815 (21d; 8-dic 20:00), Firmino 518508188 (1d; 9-dic 08:46), Camacho 518503229 (0d; 9-dic 12:00), Meazza 518509294 (1d; 9-dic 12:27).
 - Descartados por carácter: Arenas, Irujo, Sacconi, Shraga, Larocque (controversial); Larsson (nasty).
+
+## 6-dic 21:00 HT — APROBADO POR JOAN: 2 compras más + limpieza (FUENTE DE VERDAD)
+- Topes revisados contra mercado (Joan delegó la evaluación): premium (P7 / D6+W6+P6 ≤20d) cierran 200k–1M (mínimos 79k–131k) → casi fuera de alcance; intento manual ≤109,000 solo si al final siguen por debajo. PM7+P6 simple ≤24d: mediana 58,500 (25k,29k,44k,47k,51k,66k,91k,126k,180k,345k) → tope 67,000.
+- PLAN: comprar hasta 2 PM7+P6 muy jóvenes. El mejor va al 100% (Heinloth baja al 50%, sale MacDonald); el segundo al 50% (sale Yangki). Parar en 2.
+| Jugador | ID | Cierre HT | Tope | Estado |
+|---|---|---|---|---|
+| Kočević (2d, TSI 1060) | 518462666 | 7-dic 20:19 | 67,000 | AUTOBID puesto, líderes 6,000 |
+| Bokach (1d, Head) | 518475112 | 8-dic 16:05 | 67,000 | siguiente autobid |
+| Firmino (1d, TSI 1370) | 518508188 | 9-dic 08:46 | 67,000 | |
+| Camacho (0d, TSI 790) | 518503229 | 9-dic 12:00 | 43,000 | |
+| Meazza (1d, TSI 1000) | 518509294 | 9-dic 12:27 | 67,000 | |
+| Servitá (16d, forma 4) | 518306145 | 7-dic 20:43 | 43,000 | solo si se pierde Kočević |
+| Premium manual ≤109,000: Christie 518478083 (8-dic 03:59), Perrotta 518476912 (8-dic 14:00; tope 83,000), Saturno 518202653 (8-dic 17:52), Frostenlund 518522663 (9-dic 20:19) |
+- DESPEDIDOS (aprobado: valor de mercado ~1,000): Vohidov, Bajer, Beasley, McArdle. Plantilla 29.
+- NO despedir a AGUILERA: es el prospecto de entrenador (convertible ~20-mar-2027). Error mío haberlo propuesto.
+- Algeier EN VENTA salida 1,000, cierra 9-dic 20:42 HT. OJO: listar cuesta 1,000 de tarifa (caja 157,689 → 156,689): no listar jugadores que valgan ~1,000; despedirlos.
+- MacDonald (mediana 2,500) y Yangki (mediana 1,000): al entrar sus reemplazos → MacDonald vender solo si hay señal >2,000, si no despedir; Yangki despedir. (Confirmar con Joan antes de despedir aprendices.)
+- Ferrán: 47,000 (cierra 23:32 HT).

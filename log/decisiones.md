@@ -391,3 +391,4 @@ Ejecutado:
 - 2026-12-04 — Entrenamiento: Mascort y Ferrán suben a PM8. Insch (51,000) y Badea (122,400) fuera de tope. Autobid Leduc 7,000.
 - 2026-12-05 10:41 HT — COMPRA 7: Sandbo (PM7 P6, 17a15d) ganado; 100% completo.
 - 2026-12-05 19:37 HT — COMPRA 8: Cociorvă (PM7 D6, 17a28d) por 1,000. Mercado cerrado: 8 de 8. Alineación del amistoso 9-dic guardada.
+- 2026-12-06 21:00 HT — Joan aprueba 2 compras más y limpieza. Autobid Kočević 67,000. Despedidos Vohidov, Bajer, Beasley, McArdle. Algeier en venta (tarifa de listado 1,000). Aguilera se conserva (prospecto de entrenador).
