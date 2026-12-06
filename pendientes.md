@@ -31,7 +31,7 @@ Parar en 2 compras. Premium manual ≤109,000 solo si siguen baratos al final (C
 - Algeier (518133665): en venta, salida 1,000, cierra 9-dic 20:42 HT. Sin pujas.
 
 ## Partidos
-- Liga 6-dic, _Barbarians_ – Satoshian (MatchID 775625011): en juego; 3–0 abajo al min 51. Alineación: Carey; Peterson, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood. PENDIENTE: resultado final, lesiones, minutos.
+- Liga 6-dic, _Barbarians_ – Satoshian (MatchID 775625011): en juego; 8–0 abajo al min 73 (la afición esperaba derrota: "We will lose"). Alineación: Carey; Peterson, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood. PENDIENTE: resultado final, lesiones, minutos.
 - Amistoso mié 9-dic 23:20 HT, Riprush – Satoshian (MatchID 776352419), GUARDADO: Nelson; Simes, Parker, Manning; Yangki (TM), Petri, Sandbo, Cociorvă, Heinloth (TM); Gilland, Hausmann. Suplentes Moak, Watson, Elsner, Freeman (sin portero suplente desde el despido de McArdle).
 - Liga dom 13-dic 23:20 HT, Satoshian – Michigan Samurais (MatchID 775625014): alineación por definir (IM de liga: Mascort, Choi, Lang salvo cambios; extremos Kijanowski + el 4.º de 50%).
 
