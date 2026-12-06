@@ -251,3 +251,10 @@ Autobid: Sandbo (hasta 5-dic 10:41) → Hutniczak si Sandbo se pierde (hasta 17:
 - Algeier EN VENTA salida 1,000, cierra 9-dic 20:42 HT. OJO: listar cuesta 1,000 de tarifa (caja 157,689 → 156,689): no listar jugadores que valgan ~1,000; despedirlos.
 - MacDonald (mediana 2,500) y Yangki (mediana 1,000): al entrar sus reemplazos → MacDonald vender solo si hay señal >2,000, si no despedir; Yangki despedir. (Confirmar con Joan antes de despedir aprendices.)
 - Ferrán: 47,000 (cierra 23:32 HT).
+
+## 7-dic 00:50 HT — tras análisis Ferrán (PROPUESTA pendiente de aprobación; no pujar aún)
+- Ferrán: última puja 63,240 (Super-Heroes); pendiente de liquidar.
+- Liga en vivo min 51: _Barbarians_ 3–0 Satoshian.
+- Amistoso 9-dic CAMBIADO (regla de puestos): Cociorvă (PM7 D6, TSI 1,620: posible "Ferrán") pasa a IM 100%; Heinloth (TSI 810) a extremo 50%. IM: Petri, Sandbo, Cociorvă. Extremos: Yangki, Heinloth. Guardado OK.
+- Top 3 "tipo Ferrán" propuestos: Turbaiievs 517092727 (PM7 P8 D5 W6, 54d, TSI 4,060, pleasant; va 28,000; cierra 8-dic 12:40 HT; comps mediana 149,000; tope propuesto 109,000) · Bjelkåsen 518507478 (PM7 P7, 58d, TSI 1,880, sympathetic; sin pujas; 9-dic 08:11; comps mediana 39,500; tope 43,000) · Hera 518494117 (PM7 P6 Sc5, 40d, TSI 1,700, pleasant, Unpredictable; va 1,000; 8-dic 19:52; comps mediana 35,000; tope 43,000).
+- Descartados: Gourad, Korkeala (controversial), Fada Sock (nasty), Stanovský (PM7 P9, comps 357,000: fuera de caja).

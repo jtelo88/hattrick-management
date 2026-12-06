@@ -78,3 +78,15 @@ Mezcla de ascenso y construcción de activos: subir de división mientras se for
 ## Actualización 29-nov-2026: pujas no redondas y alineación proactiva
 - Pujas y topes nunca en decenas de mil exactas: terminar en 3,000 (13,000, 23,000, 33,000, 43,000, 63,000).
 - Asignación de puestos: regla única en docs/regla-puestos-entrenamiento.md.
+
+## Lección Ferrán (6-dic-2026): la jugada "a punto de subir"
+Compra 30-nov: 11,000 (PM7 D6 Technical, 17a61d, TSI 1,240 con forma 5). Subió a PM8 en el primer entrenamiento (4-dic) y se vendió el 6-dic en 63,240 (59 pujas). Neto ~54,000 (85.41%): +43,000 en 7 días.
+Factores (por orden de peso):
+1. Salto de nivel visible: el mercado valora por nivel mostrado. PM7+D6 ≥25d mediana 3,500; PM8+D6 mediana 99,500. Todo el margen está en cruzar el escalón.
+2. Subnivel alto comprado barato: TSI alto PARA SU PERFIL Y FORMA (1,240 con forma 5 y secundarias en 3; un PM7+D6 recién subido ronda 700–1,000: Heinloth 690, Zillner 920, Kiziński 980). Mascort igual: PM7 P6 Sc5 con TSI 1,880 subió en la 1.ª semana.
+3. Franja de edad despreciada: los 17a con >25 días valen muy poco como PM7 (los compradores pagan la prima de "días" solo a los muy jóvenes), pero como PM8 a los 17a70d siguen pagando bien.
+4. Puesto de 100% inmediato: entró de interior el mismo día.
+5. Especialidad (Technical) y secundaria 6.
+6. Formato de venta: salida 1,000 (atrae pujas tempranas y hotlists), cierre domingo ~23:30 HT (hora punta, coincide con partidos de liga), 3 días de exposición ya como PM8.
+Regla derivada: priorizar PM7 de 17a (25–75d) con pases/defensa 6+ y TSI alto para su perfil; ponerlos al 100% primero (liberan el puesto en 1–3 semanas); listar el mismo día que suben con cierre en domingo noche HT.
+Referencias TSI PM7+P6 simple: fresco 790–1,000 (Camacho, Persson, Gabea, Bogliolo); alto ≥1,700 (Hera 1,700; Mascort 1,880 al comprar).
