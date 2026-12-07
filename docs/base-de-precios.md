@@ -85,3 +85,17 @@ Regla de precio máximo de compra (1-dic): 100% → hasta ~35–40% de la revent
 | PM7+P6+D5 ≤24d | 8,000 – 316,000 | 192,300 |
 
 Lectura: el salto PM8→PM9 con 17 años vale ~+225,000; al cumplir 18 el mismo PM9 cae a ~66,000. Vender siempre antes de ~17a100d.
+
+## PM7 vs PM8 con pases 7–8, 17 años ≥25 días (7-dic-2026) [juego, Transfer Compare, 10 ventas]
+| Perfil | Ventas (edad/TSI/fecha/precio) | Mediana |
+|---|---|---|
+| PM7+P7 simple | 125,000 · 5,000 · 3,000 · 39,000 · 75,000 · 40,000 · 128,520 · 25,000 · 4,000 · 267,000 | 39,500 |
+| PM7+P8 (+D/W) | 60,000 · 555,000 · 99,000 · 275,000 · 76,000 · 250,000 · 420,000 · 89,000 · 87,000 · 199,000 | 149,000 |
+| PM7+P9 | 132,000 – 1,008,000 | 357,240 |
+| **PM8+P7 simple** | 59d 745,000 · 44d 300,000 · 111d 495,000 · 80d 320,000 · 73d 225,000 · 107d 167,280 · 55d 743,000 · 83d 169,000 · 68d 185,000 · 28d 306,000 | **303,000** |
+| PM8+P7–9 | igual, más 111d 399,000 | 310,000 |
+| PM7+P6 (+Sc) ≥25d | 27,000 · 32,000 · 38,000 · 255,000 · 11,000 · 40,000 · 20,000 · 42,000 · 28,000 · 100,000 | 35,000 |
+| PM8+P6 (+Sc) ≥25d (4-dic) | 43,000 – 420,000 | 168,000 |
+
+Lectura: el escalón PM7→PM8 con pases 7 vale ~260,000 (39,500 → 303,000) y se paga incluso con 107–111 días de edad (167,280–495,000). Es el mejor margen visto. Con pases 6 el escalón vale ~130,000.
+Venta propia: Ferrán PM8+D6 Technical 17a70d → 63,240 (6-dic; mediana del perfil 99,500).

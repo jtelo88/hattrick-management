@@ -4,7 +4,7 @@ Historial anterior: `docs/historico/pendientes-25nov-6dic.md`. Reglas vigentes: 
 
 ## Datos del club [juego, 7-dic 00:50 HT]
 - Satoshian FC, TeamID 3524617, serie VI.78 (LeagueLevelUnitID 27414), semana 5 de la temporada. Usuario 14802891. Host de sesión actual: www88.
-- Caja 156,689. Sueldos tras despidos ≈14,440/sem. Staff 15,200/sem (entrenador Drew Cady 5,000; asistentes Casey y Perryman 4,080 c/u; médico Jones 2,040; contratos hasta 17/18-mar-2027). Estadio 7,100. Cantera 10,000. Patrocinio 43,500/sem.
+- Caja 210,885 (tras liquidar Ferrán). Sueldos tras despidos ≈14,440/sem. Staff 15,200/sem (entrenador Drew Cady 5,000; asistentes Casey y Perryman 4,080 c/u; médico Jones 2,040; contratos hasta 17/18-mar-2027). Estadio 7,100. Cantera 10,000. Patrocinio 43,500/sem.
 - Estadio Satoshian Nakatamoto: 12,000 (8,000 gradas, 3,000 básicos, 1,000 techo). Taquilla última en casa: 81,565 (9,136 espectadores).
 - Ánimo: Excited. Afición 542 socios, humor "uncertain", expectativa "luchar por no descender".
 - Entrenamiento: Jugadas 90% / resistencia 10%, intensidad 100%. Actualización: viernes 03:30 HT.
@@ -19,19 +19,19 @@ Historial anterior: `docs/historico/pendientes-25nov-6dic.md`. Reglas vigentes: 
 | Meazza | 518509294 | PM7 P6, 1d, TSI 1,000 | 9-dic 12:27 | 67,000 | |
 Parar en 2 compras. Premium manual ≤109,000 solo si siguen baratos al final (Christie 518478083, 8-dic 03:59; Saturno 518202653, 8-dic 17:52; Frostenlund 518522663, 9-dic 20:19; Perrotta 518476912 ≤83,000, 8-dic 14:00).
 
-### Propuesta "tipo Ferrán" PENDIENTE de aprobación (no pujar hasta que Joan responda)
-| Jugador | ID | Perfil | Cierre HT | Tope propuesto |
+### "Tipo Ferrán" — APROBADOS por Joan el 7-dic (topes vigentes; parar en 2 compras contando a Kočević)
+| Jugador | ID | Perfil | Cierre HT | Tope aprobado |
 |---|---|---|---|---|
 | Turbaiievs | 517092727 | PM7 P8 D5 W6, 54d, TSI 4,060, pleasant | 8-dic 12:40 | 109,000 |
 | Hera | 518494117 | PM7 P6 Sc5, 40d, TSI 1,700, pleasant, Unpredictable | 8-dic 19:52 | 43,000 |
 | Bjelkåsen | 518507478 | PM7 P7, 58d, TSI 1,880, sympathetic | 9-dic 08:11 | 43,000 |
 
 ## Mercado — ventas
-- Ferrán (516605353): puja final 63,240 de Super-Heroes (59 pujas; cierre 6-dic 23:32 HT). Liquidación pendiente al terminar la liga. Neto esperado ≈54,000 (85.41%).
+- Ferrán (516605353): VENDIDO a Super-Heroes en 63,240 (59 pujas; cierre 6-dic 23:32 HT). Liquidado: caja 156,689 → 210,885 (+54,196).
 - Algeier (518133665): en venta, salida 1,000, cierra 9-dic 20:42 HT. Sin pujas.
 
 ## Partidos
-- Liga 6-dic, _Barbarians_ – Satoshian (MatchID 775625011): en juego; 8–0 abajo al min 73 (la afición esperaba derrota: "We will lose"). Alineación: Carey; Peterson, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood. PENDIENTE: resultado final, lesiones, minutos.
+- Liga 6-dic, _Barbarians_ – Satoshian (MatchID 775625011): FINAL 8–0 en contra (la afición esperaba derrota). Sin lesiones ni cambios nuestros: los 5 aprendices jugaron 90'. Alineación: Carey; Peterson, Coppock, Whitaker; Kijanowski, Choi, Mascort, Lang, MacDonald; Sanders, Atwood.
 - Amistoso mié 9-dic 23:20 HT, Riprush – Satoshian (MatchID 776352419), GUARDADO: Nelson; Simes, Parker, Manning; Yangki (TM), Petri, Sandbo, Cociorvă, Heinloth (TM); Gilland, Hausmann. Suplentes Moak, Watson, Elsner, Freeman (sin portero suplente desde el despido de McArdle).
 - Liga dom 13-dic 23:20 HT, Satoshian – Michigan Samurais (MatchID 775625014): alineación por definir (IM de liga: Mascort, Choi, Lang salvo cambios; extremos Kijanowski + el 4.º de 50%).
 
@@ -44,7 +44,7 @@ Parar en 2 compras. Premium manual ≤109,000 solo si siguen baratos al final (C
 - Partido 12-dic 10:00 HT (MatchID 147572932) guardado. Próxima llamada al scout: 13-dic. Amistoso reservable desde 21-dic.
 
 ## Decisiones abiertas de Joan
-1. Aprobar o no los tres "tipo Ferrán" (Turbaiievs 109,000; Hera 43,000; Bjelkåsen 43,000).
+1. (Resuelto 7-dic: aprobados.) NUEVO: ¿subir tope de Bjelkåsen de 43,000 a 83,000 y permitir una 3.ª compra? PM8+P7 se vende en 303,000 de mediana (mínimo 167,280).
 2. Confirmar el cambio Cociorvă→100% / Heinloth→50% (va contra su preferencia del 27-nov de no mover entre 100% y 50%).
 3. Rossi: aceptar (por defecto) o declinar.
 4. MacDonald y Yangki: despedir/vender cuando entren reemplazos.
@@ -55,3 +55,6 @@ Parar en 2 compras. Premium manual ≤109,000 solo si siguen baratos al final (C
 - Keep-alive encadenado cada 170–290 min (registrar hora y conectados en data/trafico.csv).
 - 7-dic 01:25 HT: resultado liga + liquidación Ferrán. 7-dic 20:22 HT: resultado Kočević y siguiente autobid.
 - Vie 11-dic tras 03:30 HT: leer subidas de nivel; listar a quien suba en la franja 19:00–23:30 HT.
+
+## Orden de autobid (un solo autobid) — 7-dic
+Kočević (hasta 7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) → Hera 43,000 (8-dic 19:52) → Bjelkåsen 43,000 (9-dic 08:11). Parar al llegar a 2 compras. Bokach/Firmino/Camacho/Meazza quedan como reserva solo si no se gana ningún "tipo Ferrán".
