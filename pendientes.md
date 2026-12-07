@@ -24,7 +24,8 @@ Parar en 2 compras. Premium manual ≤109,000 solo si siguen baratos al final (C
 |---|---|---|---|---|
 | Turbaiievs | 517092727 | PM7 P8 D5 W6, 54d, TSI 4,060, pleasant | 8-dic 12:40 | 109,000 |
 | Hera | 518494117 | PM7 P6 Sc5, 40d, TSI 1,700, pleasant, Unpredictable | 8-dic 19:52 | 43,000 |
-| Bjelkåsen | 518507478 | PM7 P7, 58d, TSI 1,880, sympathetic | 9-dic 08:11 | 43,000 |
+| Bjelkåsen | 518507478 | PM7 P7, 58d, TSI 1,880, sympathetic | 9-dic 08:11 | **83,000** (subido por Joan 7-dic) |
+| Orman (respaldo de Bjelkåsen) | 518523003 | PM7 P7, 70d, TSI 2,020, popular | 9-dic 20:30 | 83,000 |
 
 ## Mercado — ventas
 - Ferrán (516605353): VENDIDO a Super-Heroes en 63,240 (59 pujas; cierre 6-dic 23:32 HT). Liquidado: caja 156,689 → 210,885 (+54,196).
@@ -63,3 +64,13 @@ Kočević (hasta 7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) → Hera 43,0
 - Cada compra nueva: abrir ficha en docs/tesis-de-compras.md + fila en data/tesis.csv el mismo día.
 - Cada venta/baja: completar resultado, acierto y aprendizaje. PENDIENTE de cierre: Mascort, Choi, Sandbo, Petri, Lang, Cociorvă, Heinloth, Kijanowski, Yangki, MacDonald, Algeier (cierra 9-dic 20:42 HT).
 - Si se gana Kočević, Turbaiievs, Hera o Bjelkåsen: escribir su tesis con los comparables del 6–7 dic.
+
+## Decisiones de Joan 7-dic 02:30 HT (FUENTE DE VERDAD; sustituye lo anterior donde choque)
+1. Bjelkåsen: tope 83,000; Orman de respaldo al mismo tope.
+2. Se permite una 3.ª compra SOLO si tras pagarla quedan ≥30,000 en caja. Si no alcanza: saltar Hera y guardar el cupo para Bjelkåsen.
+3. Cociorvă/Heinloth: si entra una compra de subida rápida antes del amistoso del 9-dic → revertir (nuevo al 100%, Heinloth al 50%, Cociorvă al 50%, sale MacDonald del entrenamiento). Si no entra nadie → dejar Cociorvă al 100% y Heinloth al 50%.
+4. Rossi (cantera): aceptado.
+5. MacDonald y Yangki: esperar; despedir solo cuando entre su reemplazo (MacDonald primero).
+6. No reforzar la liga con Moak: no se busca el ascenso; entrenamiento primero.
+7. Buzón revisado el 7-dic: solo avisos del sistema; sin correo de otros mánagers.
+Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) → Hera 43,000 (8-dic 19:52; se salta si compromete el cupo/caja de Bjelkåsen) → Bjelkåsen 83,000 (9-dic 08:11) → Orman 83,000 (9-dic 20:30).
