@@ -87,3 +87,11 @@ Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) �
 - **Autobid activo: Hera 43,000** (lidera en 4,000; cierra 8-dic 19:52 HT). Verificado "Update max bid" + "(43 000) by Satoshian FC".
 - Siguiente: Bjelkåsen 83,000 (9-dic 08:11 HT) en cuanto cierre Hera → Orman 83,000 (9-dic 20:30 HT). Sin compras aún (0/2). Si no cae ningún tipo-Ferrán: reservas Bokach/Firmino/Meazza 67,000, Camacho 43,000.
 - Pendiente anotar precio final de Kočević y Turbaiievs en data/subastas-seguidas.csv tras sus cierres.
+
+## Novedades 7-dic 20:22 HT
+
+- **Kočević cerró en 182,580** (Hemulen och Filifjonkan); nuestro tope era 67,000.
+- **Turbaiievs ya va en 205,020** (Varzim s. c.), 16 h antes del cierre → la propuesta de subir a 143,000 queda **descartada** (no hace falta respuesta de Joan). No perseguir.
+- Autobid sigue en **Hera 43,000** (lideramos en 4,000; cierra 8-dic 19:52 HT). Luego Bjelkåsen 83,000 → Orman 83,000.
+- El disparador viejo del plan del 6-dic (Servitá/Bokach tras Kočević) NO se ejecutó: lo sustituye el orden del 7-dic 02:30 HT.
+- **Alerta de calibración:** los dos objetivos tipo-Ferrán se fueron a 2.7x y ~1.9x+ de nuestros topes. Revisar topes de Bjelkåsen/Orman contra Transfer Compare antes de sus cierres y proponer a Joan.
