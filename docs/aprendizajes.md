@@ -73,3 +73,7 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - Presentar el cambio Cociorvă/Heinloth como ventaja clara cuando era casi neutro (C3).
 - Topes iniciales demasiado bajos frente a comparables (A12).
 - Dar por buena la estimación de valor del juego para MacDonald/Yangki (20,850 y 25,182) cuando las ventas reales del perfil son 2,500 y 1,000.
+
+### Notas 7-dic (pendiente clasificar)
+- **A14 (hipótesis):** poner el autobid tarde nos hace perder empates: en Turbaiievs nuestro tope (109,000) igualó el de un autobid más antiguo y quedó él. Si un objetivo es prioritario, conviene tener el autobid puesto pronto; el límite de un autobid a la vez obliga a elegir cuál.
+- **A15 (dato):** Kočević (PM7, cierre lun 20:19 HT) ya estaba en 68,000 seis horas antes del cierre: los topes de otros se revelan antes de la hora pico, no solo en el último minuto.

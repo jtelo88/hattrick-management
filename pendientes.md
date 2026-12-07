@@ -79,3 +79,11 @@ Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) �
 - Cada aprendizaje nuevo → docs/aprendizajes.md el mismo día (con evidencia y estado).
 - Cada cierre de subasta seguida → hora de cierre, precio final y, si se conoce, mediana del perfil en data/subastas-seguidas.csv (para probar A13 y B2).
 - Cada visita → hora y conectados en data/trafico.csv.
+
+## Novedades 7-dic 14:30 HT (relevo de autobid)
+
+- **Kočević: superados.** FC Ice puso 68,000 (> tope 67,000) antes de las 14:28 HT, 6 h antes del cierre (20:19 HT). No se persigue.
+- **Turbaiievs: fuera.** Al poner el autobid de 109,000, Les Anguilles ya tenía un autobid más antiguo ≥109,000 → queda él en 109,000 (el empate lo gana el autobid más viejo). No se persigue. Cierra 8-dic 12:40 HT.
+- **Autobid activo: Hera 43,000** (lidera en 4,000; cierra 8-dic 19:52 HT). Verificado "Update max bid" + "(43 000) by Satoshian FC".
+- Siguiente: Bjelkåsen 83,000 (9-dic 08:11 HT) en cuanto cierre Hera → Orman 83,000 (9-dic 20:30 HT). Sin compras aún (0/2). Si no cae ningún tipo-Ferrán: reservas Bokach/Firmino/Meazza 67,000, Camacho 43,000.
+- Pendiente anotar precio final de Kočević y Turbaiievs en data/subastas-seguidas.csv tras sus cierres.
