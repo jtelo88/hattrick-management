@@ -16,6 +16,12 @@ Control y documentación de **Satoshian FC** (Hattrick.org, TeamID 3524617, seri
 | `docs/base-de-precios.md` + `data/` | Base de precios de transferencias: ventas cerradas (`data/ventas.csv`) y subastas seguidas (`data/subastas-seguidas.csv`). |
 | `docs/historico/` | Documentos de trabajo del 25–26 nov; ya no son referencia. |
 | `docs/cantera-plantilla.md` | Plantilla de la cantera. |
+| `docs/reglas.md` | **Reglas vigentes** (compras, ventas, entrenamiento, cantera, operación), cada una con su origen. Manda sobre apuntes viejos. |
+| `docs/aprendizajes.md` | **Registro único de aprendizajes e hipótesis** con evidencia y estado (hipótesis → en prueba → confirmado/refutado). Lo confirmado pasa a `docs/reglas.md`. |
+| `docs/tesis-de-compras.md` + `data/tesis.csv` | Por cada compra: por qué creemos que da dinero, expectativa y, al vender, resultado y aprendizaje. |
+| `docs/evaluacion-compras.md` | Registro de compras, ventas y subastas perdidas. |
+| `data/trafico.csv` | Usuarios conectados por día y hora (para elegir horas de cierre de venta y de puja). |
+| `data/plantilla.csv` | Plantilla cruda leída del juego (habilidades, TSI, sueldos). |
 | `docs/operacion.md` | Reglas de operación: aprobaciones, acceso, límites y riesgos. |
 | `log/decisiones.md` | Bitácora cronológica de decisiones y cambios ejecutados en el juego. |
 | `pendientes.md` | Lo que falta verificar o decidir. |

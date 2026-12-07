@@ -1,6 +1,6 @@
 # Pendientes — estado vivo (reescrito 7-dic-2026 00:55 HT; validado contra el juego)
 
-Historial anterior: `docs/historico/pendientes-25nov-6dic.md`. Reglas vigentes: `docs/reglas.md`. Plantilla: `docs/plantilla.md`.
+Historial anterior: `docs/historico/pendientes-25nov-6dic.md`. Reglas vigentes: `docs/reglas.md`. Aprendizajes e hipótesis: `docs/aprendizajes.md`. Tesis por compra: `docs/tesis-de-compras.md`. Plantilla: `docs/plantilla.md`.
 
 ## Datos del club [juego, 7-dic 00:50 HT]
 - Satoshian FC, TeamID 3524617, serie VI.78 (LeagueLevelUnitID 27414), semana 5 de la temporada. Usuario 14802891. Host de sesión actual: www88.
@@ -74,3 +74,8 @@ Kočević (hasta 7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) → Hera 43,0
 6. No reforzar la liga con Moak: no se busca el ascenso; entrenamiento primero.
 7. Buzón revisado el 7-dic: solo avisos del sistema; sin correo de otros mánagers.
 Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) → Hera 43,000 (8-dic 19:52; se salta si compromete el cupo/caja de Bjelkåsen) → Bjelkåsen 83,000 (9-dic 08:11) → Orman 83,000 (9-dic 20:30).
+
+## Rutina de registro
+- Cada aprendizaje nuevo → docs/aprendizajes.md el mismo día (con evidencia y estado).
+- Cada cierre de subasta seguida → hora de cierre, precio final y, si se conoce, mediana del perfil en data/subastas-seguidas.csv (para probar A13 y B2).
+- Cada visita → hora y conectados en data/trafico.csv.

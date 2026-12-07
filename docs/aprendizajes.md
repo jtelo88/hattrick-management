@@ -1,0 +1,75 @@
+# Aprendizajes — registro único
+
+Aquí se anota **todo** lo que vamos aprendiendo del juego: hipótesis, conclusiones y errores. Es el paso previo a las reglas.
+- Cada entrada tiene: fecha, qué creemos, evidencia, **estado** y dónde se aplica.
+- Estados: **hipótesis** (idea por probar) · **en prueba** (se están juntando datos) · **confirmado** (pasa a `docs/reglas.md`) · **refutado** (se deja escrito para no repetirlo).
+- Flujo: aprendizaje nuevo → se anota aquí el mismo día → si se confirma con datos, se convierte en regla y se cita la sección → si falla, se marca refutado.
+- Aprendizajes de un jugador concreto: `docs/tesis-de-compras.md` (y se resumen aquí si son generales).
+- Datos de apoyo: `data/subastas-seguidas.csv` (cierres y precios), `data/trafico.csv` (conectados por hora), `data/tesis.csv`, `docs/base-de-precios.md` (comparables).
+
+## A. Mercado — comprar
+
+| ID | Fecha | Aprendizaje | Evidencia | Estado | Se aplica en |
+|---|---|---|---|---|---|
+| A1 | 26-nov | El precio lo decide cuántos pujan, no el perfil: perfiles casi iguales cierran entre 2,000 y 30,000 el mismo día. | 17 subastas del 27–28 nov | confirmado | reglas §2.4 |
+| A2 | 26-nov | Pelear contra el autobid de un rival solo sube el precio y revela su techo. | Stas (26-nov), Vega (30-nov) | confirmado | reglas §2.3 |
+| A3 | 29-nov | Las subastas se pierden en cifras redondas: usar X3,000 / X7,000. | percepción de Joan; Salemi 15,000, Girolamo 20,000 | en prueba | reglas §2.2 |
+| A4 | 1-dic | Con empate de autobids gana el más antiguo: poner el tope pronto. | Sigdel 28,000; D'Angelo 53,000 | confirmado | reglas §2.3 |
+| A5 | 3-dic | La puja visible horas antes no dice nada del cierre. | Sylvestre 1,000 → 24,000; D'Angelo 8,000 → 309,060; Kiziński | confirmado | reglas §2.4 |
+| A6 | 3-dic | Los 17 años con <25 días se pagan con una prima enorme que se pierde al entrenar; la franja 25–75 días es la barata. | PM7+D6: ≤24d mediana 108,130 vs ≥25d 3,500 | confirmado | reglas §2.7 |
+| A7 | 4-dic | Precipicio de los 18: PM9+P6 vale ~393,500 con 17 y ~66,000 con 18. | Transfer Compare 4-dic | confirmado | reglas §2.8 |
+| A8 | 4-dic | Pases paga mucho más que defensa como secundaria. | PM8+P6 168,000 vs PM8+D6 99,500 | confirmado | reglas §2.6 |
+| A9 | 7-dic | El mejor escalón visto: PM7+P7 (mediana 39,500) → PM8+P7 (mediana 303,000; mínimo 167,280 incluso con 107 días). | Transfer Compare 7-dic | en prueba (falta una operación propia) | topes de Bjelkåsen/Orman |
+| A10 | 6-dic | TSI alto **para el perfil y la forma** anticipa subida de nivel. | Ferrán (1,240, forma 5) y Mascort (1,880) subieron en 1 semana; contraejemplo Petri (1,330) | en prueba | reglas §4 |
+| A11 | 6-dic | No comprar PM6 ni PM7 sin secundaria 6: no tienen reventa. | Algeier, Bajer, Vohidov, Yangki, MacDonald (medianas 1,000–2,500) | confirmado | tesis; reglas §6.1 |
+| A12 | 6-dic | Con topes bajos no se gana ni lo normal: los perfiles útiles cierran sobre su mediana. | Sylvestre 24,000, Leduc 17,000, Savinen 69,000 perdidos | confirmado | topes contra comparables |
+| A13 | 7-dic | **Pujar por subastas que cierran en horas de poco tráfico** (madrugada y mañana HT, entre semana) debería salir más barato. | A favor: nuestras compras más baratas cerraron Mon 07:13 (Ferrán 11,000) y Tue 11:14 (Petri 1,000). En contra: Amestoy 816,000 (Fri 09:17), Mileder 233,580 (Sat 08:53), Ziętarski 51,000 (Fri 05:54). Con 49 cierres registrados **no hay patrón claro**: los autobid se dejan puestos horas antes. | hipótesis (datos mixtos) | a igualdad de candidatos, preferir el que cierra en hora valle; medir |
+| A14 | 5-dic | Varios compradores repiten (KP Wicher Rabowice, Asterion Athletic): compiten por nuestro mismo perfil y usan autobid. | Sigdel, Carmi, Sylvestre, Hutniczak | en prueba | vigilar postor al fijar tope |
+
+Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora de cierre y el precio final; se añade la mediana del perfil cuando se conozca y se compara precio/mediana por franja horaria y día. Revisar cuando haya ≥30 cierres con mediana.
+
+## B. Mercado — vender
+
+| ID | Fecha | Aprendizaje | Evidencia | Estado | Se aplica en |
+|---|---|---|---|---|---|
+| B1 | 6-dic | El margen está en cruzar el nivel visible: vender el día que sube. | Ferrán 11,000 → 63,240 | confirmado | reglas §3.2, §4 |
+| B2 | 6-dic | Cerrar la subasta en horas de más conectados (19:00–23:30 HT, fin de semana). La subasta dura 72 h exactas. | Ferrán cerró dom 23:32 con 59 pujas; conectados: sáb 19:41 13,591 · dom 20:41 11,989 · lun 00:50 6,735 · lun 02:30 2,958 | en prueba (una sola venta) | reglas §3.1 |
+| B3 | 6-dic | Salida en 1,000 atrae pujas y hotlists. | Ferrán | en prueba | reglas §3.3 |
+| B4 | 6-dic | Listar cuesta 1,000 y el club cobra 85–93%: lo que vale ~1,000 se despide. | Algeier (caja −1,000 al listar) | confirmado | reglas §3.4 |
+| B5 | 6-dic | La mediana del perfil sobreestima a los de más edad (~35% menos desde 70 días). | Ferrán 63,240 vs 99,500 | hipótesis (un caso) | reglas §3.8 |
+| B6 | 29-nov | Un jugador sin demanda no se vende ni barato. | Freeman a 2,000: sin comprador | confirmado | no listar sin comparables |
+| B7 | 6-dic | Listar antes de la actualización del viernes a un jugador que va a subir hace que cierre en domingo ya con el nivel nuevo. | Ferrán (listado jue 23:32 como PM7, subió vie 03:30) | hipótesis (arriesgado si no sube) | — |
+
+## C. Entrenamiento y alineaciones
+
+| ID | Fecha | Aprendizaje | Evidencia | Estado | Se aplica en |
+|---|---|---|---|---|---|
+| C1 | 29-nov | Nadie repite puesto de entrenamiento en la semana: cuentan los mejores 90 minutos. | página de entrenamiento del juego | confirmado | regla de puestos |
+| C2 | 3-dic | Al 50% un PM7 tarda ~67 días: solo sirve si tiene ≤40 días de edad. | cálculo sobre 4.8 semanas al 100% | en prueba | reglas §5.3 |
+| C3 | 7-dic | Cambiar a dos jugadores entre 100% y 50% no cambia el dinero total, solo qué venta llega antes. | análisis Cociorvă/Heinloth | confirmado (aritmética) | decidir por urgencia de edad |
+| C4 | 6-dic | Con tres aprendices de 17 años en el medio perdemos el mediocampo en liga. | 8–0 vs _Barbarians_ (70% posesión rival) | confirmado | asumido: entrenamiento > resultado |
+| C5 | 5-dic | El primer clic en "Send Orders" a veces no guarda. | amistoso 9-dic, entrenamiento juvenil | confirmado | reglas §5.7 |
+
+## D. Cantera
+
+| ID | Fecha | Aprendizaje | Evidencia | Estado | Se aplica en |
+|---|---|---|---|---|---|
+| D1 | 6-dic | Entrenamiento principal revela nivel actual; secundario revela potencial; uno por informe; ≥44 min en puesto. | comunidad (hattrick-youthclub) + nuestros datos | confirmado | reglas §7.2 |
+| D2 | 6-dic | Con un solo scout el prospecto queda seleccionado al llamar. | Rossi | confirmado | reglas §7.4 |
+| D3 | 6-dic | Hasta ahora ningún potencial revelado pasa de 5. | 9 jugadores con datos | en prueba | decisión de continuidad ~6-ene |
+
+## E. Operación
+
+| ID | Fecha | Aprendizaje | Evidencia | Estado | Se aplica en |
+|---|---|---|---|---|---|
+| E1 | 25-nov | Sin sesión se pierden subastas. | Conor Ross; Avduievskyi (4-dic) | confirmado | keep-alive; avisar |
+| E2 | 5-dic | La sesión cae al cerrar el panel o si Joan entra desde otro dispositivo. | caídas del 4 al 6-dic | en prueba | operacion.md |
+| E3 | 6-dic | Antes de despedir, abrir la ficha y revisar por qué se fichó. | casi se despide a Aguilera (prospecto de entrenador) | confirmado | reglas §1.5 |
+| E4 | 6-dic | No ejecutar bucles largos de clics en páginas del juego: marcó ~80 avisos como leídos. | buzón, 7-dic | confirmado | scripts cortos y acotados |
+| E5 | 3-dic | El buscador corta en 100 resultados: usar segundo filtro. | barridos 3–6 dic | confirmado | operacion.md |
+
+## Errores propios (para no repetir)
+- Proponer despedir a Aguilera sin revisar su ficha (E3).
+- Presentar el cambio Cociorvă/Heinloth como ventaja clara cuando era casi neutro (C3).
+- Topes iniciales demasiado bajos frente a comparables (A12).
+- Dar por buena la estimación de valor del juego para MacDonald/Yangki (20,850 y 25,182) cuando las ventas reales del perfil son 2,500 y 1,000.

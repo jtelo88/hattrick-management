@@ -2,6 +2,7 @@
 
 Documento único de reglas vigentes. Si algo aquí contradice un apunte viejo de `pendientes.md` o del log, manda este archivo. Cada regla lleva su origen: [Joan] = instrucción directa; [lección] = aprendida de un caso real, con el caso citado.
 Última revisión: 7-dic-2026.
+Los aprendizajes se anotan primero en `docs/aprendizajes.md` (hipótesis → en prueba → confirmado); solo lo confirmado se vuelve regla aquí.
 
 ## 1. Aprobaciones y límites
 1. Claude propone y ejecuta solo con aprobación de Joan. Excepción: alineaciones para aprovechar el entrenamiento (actuar e informar). [Joan, 29-nov]
@@ -22,6 +23,7 @@ Documento único de reglas vigentes. Si algo aquí contradice un apunte viejo de
 9. Preferencia por jugadores estadounidenses (sin recargo de extranjeros). [Joan, 25-nov] En la práctica se ha comprado por perfil y precio; mantener como desempate.
 10. Límite de compras: lo fija Joan en cada ronda (8 hasta el 5-dic; +2 aprobadas el 6-dic).
 
+12. **Hora de cierre al comprar (hipótesis A13, en medición).** A igualdad de perfil y precio, preferir subastas que cierran en horas de poco tráfico (00:00–12:00 HT entre semana). Los datos hasta ahora son mixtos: no pagar más ni cambiar de objetivo solo por la hora. [Joan, 7-dic]
 11. **Tesis por compra.** Cada compra se registra el mismo día en `docs/tesis-de-compras.md` y `data/tesis.csv`: por qué creemos que da dinero, nivel y precio de venta esperados, fecha esperada, fecha límite (17a100d) y qué invalidaría la tesis. Sin tesis escrita no se puja. [Joan, 7-dic]
 
 ## 3. Ventas

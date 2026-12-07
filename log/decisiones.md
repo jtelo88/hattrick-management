@@ -397,3 +397,4 @@ Ejecutado:
 - 2026-12-07 01:20 HT — Ferrán liquidado: 63,240 (neto +54,196; caja 210,885). Liga: _Barbarians_ 8–0 Satoshian, sin lesiones, 5 aprendices 90'. Joan aprueba pujas tipo Ferrán: Turbaiievs 109,000, Hera 43,000, Bjelkåsen 43,000. Comparables nuevos: PM8+P7 mediana 303,000.
 - 2026-12-07 — Joan pide control de tesis por compra: creado docs/tesis-de-compras.md y data/tesis.csv (11 abiertas, Ferrán cerrada como acierto parcial); reglas 2.11, 3.7 y 3.8 añadidas.
 - 2026-12-07 02:30 HT — Joan: Bjelkåsen a 83,000 (+Orman respaldo), 3.ª compra permitida con colchón ≥30,000, swap Cociorvă/Heinloth condicionado a compras, Rossi aceptado, MacDonald/Yangki esperan, sin Moak (no se busca ascenso). Buzón revisado: solo avisos.
+- 2026-12-07 — Creado docs/aprendizajes.md (registro único de aprendizajes: 30+ entradas con evidencia y estado) e hipótesis A13 (pujar en cierres de hora valle; datos mixtos, en medición). README y reglas actualizados.
