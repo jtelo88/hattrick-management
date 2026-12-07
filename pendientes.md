@@ -95,3 +95,11 @@ Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) �
 - Autobid sigue en **Hera 43,000** (lideramos en 4,000; cierra 8-dic 19:52 HT). Luego Bjelkåsen 83,000 → Orman 83,000.
 - El disparador viejo del plan del 6-dic (Servitá/Bokach tras Kočević) NO se ejecutó: lo sustituye el orden del 7-dic 02:30 HT.
 - **Alerta de calibración:** los dos objetivos tipo-Ferrán se fueron a 2.7x y ~1.9x+ de nuestros topes. Revisar topes de Bjelkåsen/Orman contra Transfer Compare antes de sus cierres y proponer a Joan.
+
+## Novedades 8-dic 00:48 HT
+
+- **Hera:** lideramos en 24,000 (24 pujas) con autobid 43,000; cierra hoy 19:52 HT. Ya subió de 4,000 a 24,000 en 4 h → probable que pase del tope.
+- **Turbaiievs:** 205,020 (Varzim), cierra hoy 12:40 HT. Descartado.
+- **Revisión de topes (Transfer Compare 8-dic, PM7+P7 17a ≥25d, 10 ventas):** mediana 63,000–82,380; promedio ~100,000. Sin especialidad: 3,000 / 5,000 / 39,000 / 75,000. Con especialidad y ≤76d: 125,000 / 204,000 / 238,000.
+  - Bjelkåsen (17a59d, PM7 P7 D3, sin especialidad, TSI 1,880; cierra mié 9-dic 08:11 HT, hora valle): 6 entrenamientos antes de 17a100d (19-ene). **Propuesta a Joan: subir tope a 117,000** (peor caso con subida: PM8+P7 mínimo visto 167,280 → neto ~145,600). Pendiente de su sí; si no responde, se queda en 83,000.
+  - Orman (17a71d, PM7 P7 D4, sin especialidad, TSI 2,020; cierra mié 9-dic 20:30 HT, hora pico): solo 4 entrenamientos antes de 17a100d (7-ene) → probablemente no sube a tiempo. **Mantener 83,000**, no subir.
