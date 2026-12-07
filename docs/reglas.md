@@ -22,6 +22,8 @@ Documento único de reglas vigentes. Si algo aquí contradice un apunte viejo de
 9. Preferencia por jugadores estadounidenses (sin recargo de extranjeros). [Joan, 25-nov] En la práctica se ha comprado por perfil y precio; mantener como desempate.
 10. Límite de compras: lo fija Joan en cada ronda (8 hasta el 5-dic; +2 aprobadas el 6-dic).
 
+11. **Tesis por compra.** Cada compra se registra el mismo día en `docs/tesis-de-compras.md` y `data/tesis.csv`: por qué creemos que da dinero, nivel y precio de venta esperados, fecha esperada, fecha límite (17a100d) y qué invalidaría la tesis. Sin tesis escrita no se puja. [Joan, 7-dic]
+
 ## 3. Ventas
 1. **Hora de cierre en tráfico alto.** Toda subasta nuestra debe cerrar en horas de más usuarios conectados. La subasta dura exactamente 72 horas: el jugador se lista a la misma hora del día en que queremos que cierre, tres días antes. [Joan, 6-dic]
    - Franja objetivo provisional: **19:00–23:30 HT** (13:00–17:30 Florida), mejor sábado o domingo; el domingo ~23:20 HT coincide con los partidos de liga. Evidencia hasta ahora: conectados leídos en la cabecera del juego (`data/trafico.csv`) y el caso Ferrán (cierre dom 23:32 HT, 59 pujas).
@@ -33,6 +35,8 @@ Documento único de reglas vigentes. Si algo aquí contradice un apunte viejo de
 4. Listar cuesta **1,000 US$** de tarifa (no reembolsable) y el club recibe 85–93% del precio según el tiempo en el club (85.41% a los 3 días, 87.04% a los 11, 93% desde 16 semanas). Jugadores cuyo perfil se vende en ~1,000 se despiden, no se listan. [lección: Algeier, 6-dic]
 5. Se puede cancelar una venta solo durante los 10 minutos siguientes a listarla.
 6. La venta se liquida al terminar el partido si el equipo está jugando en ese momento. [observado: Ferrán]
+7. **Cierre de tesis.** Al vender (o dar de baja) a un jugador comprado se completa su ficha en `docs/tesis-de-compras.md`: resultado, ganancia, si acertamos y el aprendizaje; lo repetible pasa a estas reglas. [Joan, 7-dic]
+8. La mediana del perfil sobreestima a los jugadores de más edad: descontar ~35% a partir de los 70 días. [lección: Ferrán 63,240 frente a 99,500]
 
 ## 4. La jugada "a punto de subir" (lección Ferrán)
 Ferrán: comprado 11,000 (PM7 D6 Technical, 17a61d, TSI 1,240 con forma 5); subió a PM8 en el primer entrenamiento; vendido en 63,240 a los 7 días.

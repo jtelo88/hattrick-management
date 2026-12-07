@@ -58,3 +58,8 @@ Parar en 2 compras. Premium manual ≤109,000 solo si siguen baratos al final (C
 
 ## Orden de autobid (un solo autobid) — 7-dic
 Kočević (hasta 7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) → Hera 43,000 (8-dic 19:52) → Bjelkåsen 43,000 (9-dic 08:11). Parar al llegar a 2 compras. Bokach/Firmino/Camacho/Meazza quedan como reserva solo si no se gana ningún "tipo Ferrán".
+
+## Control de tesis (Joan, 7-dic)
+- Cada compra nueva: abrir ficha en docs/tesis-de-compras.md + fila en data/tesis.csv el mismo día.
+- Cada venta/baja: completar resultado, acierto y aprendizaje. PENDIENTE de cierre: Mascort, Choi, Sandbo, Petri, Lang, Cociorvă, Heinloth, Kijanowski, Yangki, MacDonald, Algeier (cierra 9-dic 20:42 HT).
+- Si se gana Kočević, Turbaiievs, Hera o Bjelkåsen: escribir su tesis con los comparables del 6–7 dic.

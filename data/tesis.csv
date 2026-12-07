@@ -1,0 +1,13 @@
+player_id,jugador,fecha_compra,precio_compra,perfil_compra,tsi_compra,puesto,tesis,nivel_esperado,venta_esperada_min,venta_esperada_max,fecha_esperada,fecha_limite_17a100d,estado,fecha_venta,precio_venta,neto,ganancia,acierto,aprendizaje
+516605353,Ferrán,2026-11-30,11000,PM7 D6 Technical 17a61d,1240,100%,subnivel alto barato; PM8+D6 ~99500,PM8,70000,100000,2026-12-20,2027-01-15,cerrada,2026-12-06,63240,54196,43196,parcial,dirección correcta; precio 36% bajo la mediana por edad 70d
+518365491,Mascort,2026-12-01,42000,PM7 P6 Sc5 17a27d,1880,100%,TSI alto → PM8 rápido; luego PM9+P6 393500,PM9,300000,400000,2027-01-20,2027-02-12,abierta,,,,,,
+516944810,Choi,2026-11-30,54060,PM7 D7 W5 17a57d,2010,100%,PM8+D7 mediana 280000,PM8,200000,280000,2027-01-08,2027-01-12,abierta,,,,,,
+518249626,Sandbo,2026-12-05,47000,PM7 P6 17a15d,1240,100%,joven con pases: PM8 168000+ y opción PM9 393500,PM8-PM9,170000,390000,2027-02-20,2027-02-27,abierta,,,,,,
+517914203,Petri,2026-12-01,1000,PM7 P6 Sc4 17a26d,1330,100%,única puja; PM8+P6 168000,PM8,100000,170000,2027-01-08,2027-02-13,abierta,,,,,,
+517853821,Lang,2026-11-29,11000,PM7 D6 Sc6 17a27d,1580,100%,PM8+D6 ~99500 con Sc6,PM8,70000,100000,2027-01-01,2027-02-10,abierta,,,,,,
+518217232,Cociorvă,2026-12-05,1000,PM7 D6 17a28d,1380,100% desde 9-dic,gemelo de Ferrán con TSI mayor,PM8,60000,100000,2026-12-25,2027-02-15,abierta,,,,,,
+518268771,Heinloth,2026-11-26,13000,PM7 D6 Technical 17a4d,700,50% desde 9-dic,muy joven; PM8+D6 ~100000 con tiempo,PM8,80000,100000,2027-01-30,2027-03-02,abierta,,,,,,
+518378129,Kijanowski,2026-12-02,7000,PM7 D6 W5 17a38d,1110,50%,barato para 50%; PM8+D6+W5 ~102500,PM8,60000,100000,2027-02-01,2027-02-03,abierta (riesgo de edad),,,,,,
+518180757,Yangki,2026-11-26,3000,PM7 Sc5 Technical 17a22d,720,50%,PM7 barato para completar puestos,PM8,1000,25000,,2027-02-12,abierta (a salir),,,,,,
+518291831,MacDonald,2026-11-27,1000,PM7 D5 17a30d,700,50%,puja de apertura para completar puestos,PM8,1000,20000,,2027-02-05,abierta (a salir),,,,,,
+518133665,Algeier,2026-11,1000,PM6 P5 17a,300,ninguno,PM6 con pases para subir dos niveles,PM7,1000,1000,,,en venta,,,,,,
