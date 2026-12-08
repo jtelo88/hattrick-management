@@ -182,3 +182,12 @@ Reglas: tope efectivo = min(tope, caja − 30,000). Nunca por encima del tope. P
   4. Tras Janahi (17:50 HT): si no se ganó → Stuparu (518511219, 20:14 HT) tope min(88,000, caja − 30,000); si se ganó → nada más salvo Kräutli si caja − 39,600 ≥ 30,000.
   5. Mié ~21:30 HT: rehacer alineación del amistoso con TODOS los comprados de IM (máx. 3 IM: prioridad Janahi, Brunello, Huurdeman; luego Sandbo/Petri), extremos al 50 % los desplazados.
 - Lección operativa: con el autobid ocupado se puede ganar con puja manual escalonada (STEP/WATCH en sessionStorage); el cierre se extiende 3 min con cada puja tardía.
+
+## 8-dic 23:30 HT — Estrategia de entrenamiento semanal (regla de asignación por TSI)
+
+Regla: cada semana hay 6 puestos al 100 % (3 IM en liga + 3 IM en amistoso) y 4 al 50 % (2 extremos TM por partido). Nadie repite en los dos partidos. Se asignan por prioridad = cercanía a subir (TSI alto para su perfil) × valor de venta tras subir × urgencia de edad.
+Semana actual (hasta vie 11-dic 03:30 HT):
+- Liga dom 6-dic (ya jugado): 100 % Choi (2,220), Mascort (2,100), Lang (1,830); 50 % Kijanowski, MacDonald.
+- Amistoso mié 9-dic GUARDADO Y VERIFICADO (23:28 HT): 100 % **Brunello (1,690), Cociorvă (1,620), Petri (1,540)**; 50 % **Sandbo (1,240), Heinloth**. Yangki sin entrenar.
+- Si se compra Huurdeman (1,720) y/o Janahi (2,350): entran de IM por delante de Petri y luego de Cociorvă; los desplazados pasan a extremo por orden de TSI; el de menor TSI se queda fuera. Rehacer mié ~21:25 HT.
+Liga dom 13-dic: IM los 3 de mayor prioridad que sigan en plantilla (Choi, Mascort + mejor compra/Lang); extremos los 2 siguientes que no vayan a jugar el amistoso.
