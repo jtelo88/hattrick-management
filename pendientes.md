@@ -148,3 +148,24 @@ Ver docs/cantera-plantilla.md ("Cambios 8-dic"). Hecho: alineación dirigida 12-
 
 Nuevo perfil objetivo PM7+D7 (ver docs/candidatos.md barrido 18:40). Topes propuestos: Brunello 518501083 (hoy 22:41 HT) 97,000; Huurdeman 47,000; Buchała 47,000; Janahi 518519248 (mié 17:49) 107,000; Stuparu 518511219 (mié 20:14) 73,000; Kräutli 33,000. Límite propuesto: comprar mientras quede caja ≥30,000.
 **Vigente hasta que Joan responda:** autobid Huurdeman 32,400 (activo) → Buchała 32,400 → Kräutli 27,600 → Jean Dieu-Donné 44,400. Bjelkåsen/Orman cancelados (ignorar disparadores viejos que los mencionen).
+
+## ✅ PLAN VIGENTE — APROBADO POR JOAN 8-dic 20:25 HT (por voz: "lo apruebo… ponle 20–30 % más… asegurar que ganemos alguno")
+
+Sustituye todo lo anterior. Bjelkåsen/Orman CANCELADOS (ignorar disparadores viejos).
+
+Chequeo de números (8-dic 20:25 HT):
+- PM7+D7 17a (10 ventas 4–7 dic): mediana 135,100, PERO 9 de 10 tenían especialidad; el único sin especialidad (33d, TSI 1,750) salió en 61,000. Con 83–91d: ~77,000.
+- PM8+D7 SIN especialidad (base-de-precios): 73d 153,000 · 77d 235,000 · 62d 248,000 · 87d 260,000 · 84d 300,000 (TSI 2,180–2,420). Neto 87 %: 133,000–261,000.
+- Janahi (PM7+D7) tiene TSI 2,350 = TSI típico de un PM8+D7 → muy cerca de subir. Brunello 1,690 = TSI medio de PM7+D7 (no especialmente cerca).
+- PM8+D6: mediana 99,500 (Ferrán 63,240 a 70d).
+
+| Orden | Jugador | ID | Cierre HT | Tope aprobado (+20–28 %) | Cómo |
+|---|---|---|---|---|---|
+| 1 | Brunello | 518501083 | 8-dic 22:41 | **117,000** | PUJA MANUAL en los últimos minutos (el autobid está ocupado en Huurdeman y no se puede mover; NO comprar autobid extra) |
+| 2 | Huurdeman | 517184892 | 9-dic 07:49 | **57,000** | AUTOBID ACTIVO (actualizado 20:27 HT; lideramos en 1,000) |
+| 3 | Buchała | 518513439 | 9-dic 13:03 | **57,000** | autobid tras cierre de Huurdeman |
+| 4 | Janahi | 518519248 | 9-dic 17:49 | **137,000** | autobid tras cierre de Buchała (prioridad alta) |
+| 5 | Stuparu | 518511219 | 9-dic 20:14 | **88,000** | autobid tras Janahi, solo si no se ganó Janahi |
+| 6 | Kräutli | 518516125 | 9-dic 20:14 | **39,600** | alternativa a Stuparu si queda caja |
+
+Reglas: tope efectivo = min(tope, caja − 30,000). Nunca por encima del tope. Para proteger a Janahi: si tras Brunello+Huurdeman la caja no alcanza para Janahi con tope ≥100,000, SALTAR Buchała. Cada comprado: tesis el mismo día + IM 100 % en amistoso mié 23:20 HT (MatchID 776352419) y liga dom; bajan al 50 % Cociorvă, Heinloth, luego Petri/Sandbo; MacDonald fuera (no despedir). Venta: el día que suba, salida 1,000, cierre en hora pico.
