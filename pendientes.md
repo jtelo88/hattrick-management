@@ -109,3 +109,8 @@ Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) �
 - **APROBADO: tope de Bjelkåsen sube a 117,000** ("Hazlo"). Orman se queda en 83,000. Hera sigue en 43,000.
 - El autobid está ocupado en Hera hasta su cierre (8-dic 19:52 HT) o hasta que nos superen: en ese momento se pone en Bjelkåsen 117,000 (cierra 9-dic 08:11 HT). Bjelkåsen y Orman aún sin pujas a las 00:49 HT.
 - Caja 211,215.
+
+## Novedades 8-dic 12:43 HT
+
+- **Turbaiievs cerró en 459,000** (Royal Wulff). Descartado correctamente.
+- **Hera va en 42,000** con nosotros liderando (tope 43,000; 42 pujas): la próxima puja rival nos saca. Cuando nos superen o cierre (19:52 HT) → autobid Bjelkåsen 117,000.
