@@ -128,3 +128,8 @@ Cambio de criterio: dejar los perfiles caros multi-skill; comprar "tipo Ferrán 
 - **Límite:** 2 compras; 3.ª solo si queda caja ≥30,000 (con Hera + Huurdeman + Buchała quedarían ~103,000 → permitido).
 - **Si se compra:** Joan pidió que jueguen para entrenar al 100%. Amistoso mié 9-dic 23:20 HT (MatchID 776352419): los nuevos de IM (100%); bajan a extremo (50%) Cociorvă y Heinloth; MacDonald fuera del entrenamiento (no despedir). Con 3 compras, el tercero al 100% y baja Petri o Sandbo al 50% (el de menor TSI/más joven), saliendo Yangki del once de entrenamiento. Verificar "Orders have been saved". Liga dom 13-dic igual: nuevos de IM.
 - Ficha de tesis por cada compra el mismo día (docs/tesis-de-compras.md + data/tesis.csv).
+
+## 8-dic ~13:10 HT — SESIÓN CAÍDA + cantera
+
+- **Sesión de Hattrick expirada** (redirige al login) detectada ~13:10 HT. Avisado a Joan. Sin sesión NO se puede mover el autobid: Hera (43,000) sigue activo en el servidor, pero Huurdeman (mié 07:49 HT) y Buchała (mié 13:03 HT) necesitan login antes.
+- Cantera: análisis y plan en docs/cantera-optimizacion.md (pendiente de aprobación de Joan: revelado dirigido 12-dic con Ocaña, táctica creativa, scout "cualquiera", decisión 6-ene). Verificar por qué Rossi no aparece en la lista juvenil.

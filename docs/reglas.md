@@ -65,7 +65,11 @@ Ferrán: comprado 11,000 (PM7 D6 Technical, 17a61d, TSI 1,240 con forma 5); subi
 2. Entrenamiento principal = revela nivel actual; secundario = revela potencial (uno por informe, jugador con ≥44 min en puesto de entrenamiento). Para cribar potencial de jugadas: Pases principal + Jugadas secundario. [comunidad + nuestros datos, 6-dic]
 3. En medio y extremos solo jugadores cuyo potencial de jugadas no se conoce.
 4. Llamar al scout cada semana; con un solo scout el prospecto queda seleccionado por defecto (declinar si no interesa).
-5. Punto de decisión ~6-ene-2027: seguir (10,000/semana) solo si aparece potencial 6–7+ en jugadas o pases.
+5. Punto de decisión ~6-ene-2027: seguir (10,000/semana) solo si aparece potencial ≥7 en una habilidad principal, o ≥6 con especialidad.
+6. Revelado dirigido: en los puestos que entrenan la habilidad buscada, un solo jugador con dato desconocido; el resto, jugadores con ese dato ya conocido. [8-dic]
+7. Un solo caballo: principal y secundario según el mejor prospecto; no combinar Jugadas+Extremo ni Defensa+Extremo; evitar Individual. [comunidad, 8-dic]
+8. Táctica "jugar creativamente" en partidos juveniles para revelar especialidades; amistoso cada 3 semanas siempre. [comunidad, 8-dic]
+9. Scout: tipo "cualquiera"; aceptar 15 años con actual ≥5 o potencial ≥6 o especialidad. Detalle en docs/cantera-optimizacion.md.
 
 ## 8. Operación
 1. Leer el host (wwwNN) con tabs_context antes de navegar; trabajar en una pestaña de fondo propia.
