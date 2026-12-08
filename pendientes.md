@@ -140,3 +140,6 @@ Cambio de criterio: dejar los perfiles caros multi-skill; comprar "tipo Ferrán 
 - **AUTOBID ACTIVO: Huurdeman 32,400** — lideramos en 1,000; cierra mié 9-dic 07:49 HT. Verificado "Update max bid" + "(32 400) by Satoshian FC".
 - Siguiente: Buchała 32,400 (mié 13:03 HT, sin pujas) tras el cierre de Huurdeman. Respaldo Kräutli 27,600 (mié 20:14, salida 19,000, sin pujas), Jean Dieu-Donné 44,400 (jue 20:06).
 - **Cantera:** Rossi NO estaba reclutado: faltaba pulsar "Recruit to youth team". Hecho 8-dic 18:28 HT (YouthPlayerID 441989447; 16a86d, Jugadas 5/?, Extremo ?/5; promovible en 111 días → con 17a85d). 17 juveniles. Scout Randy Green busca "Midfielder" en Florida. Plan de docs/cantera-optimizacion.md sigue pendiente de aprobación.
+
+## 8-dic 18:40 HT — Cantera: plan APROBADO y aplicado
+Ver docs/cantera-plantilla.md ("Cambios 8-dic"). Hecho: alineación dirigida 12-dic (Ocaña+Henschel de interiores, 5-2-3, Play creatively), scout en "Any type", Rossi reclutado. Pendiente: 12-dic tarde llamar scout (con criterio de aceptación; Rossi fue el recluta de esta semana → confirmar si permite otro); 13-dic leer informe; 19-dic alineación dirigida con Turco; amistoso 21-dic; decisión 6-ene.

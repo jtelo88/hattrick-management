@@ -113,3 +113,14 @@ Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT f
 - Amistoso juvenil: ya se jugó uno hoy 6-dic 10:21 HT; el siguiente se puede reservar desde 21-dic.
 - Alineación 12-dic (MatchID 147572932, fuera vs Verts et pas mûrs) GUARDADA: Mier; Chambón, Castro, Schönau; Eaddy, Banker, Turco, Ho, Ocaña; Schaible, Ponte. Suplentes Kalantzis, Barker, Henschel, Shirley, Updike. Criterio: en medio/extremo solo jugadores sin potencial de jugadas revelado; el resto, los que nunca habían jugado.
 - Siguiente: cuando entre Rossi, ponerlo de IM (potencial de jugadas desconocido). Decisión de continuidad de la cantera ~6-ene.
+
+## Cambios 8-dic-2026 (plan de docs/cantera-optimizacion.md, aprobado por Joan)
+- Rossi reclutado (faltaba pulsar "Recruit to youth team"): 16a86d, Jugadas 5/?, Extremo ?/5. 17 juveniles.
+- Scout Randy Green: criterio cambiado de "Midfielder" a **"Any type of player"** (región Florida). Se puede volver a llamar el 12-dic.
+- Alineación 12-dic (MatchID 147572932) GUARDADA y verificada ("Orders have been saved"), 5-2-3, táctica **Play creatively**:
+  - Portero Mier · Laterales Updike, Barker · Centrales Chambón, Castro, Schönau
+  - Interiores: **Ocaña** (único con potencial de jugadas desconocido) + Henschel (3/3 ya conocido) → el informe del secundario (Jugadas) debe caer en Ocaña.
+  - Delanteros: Turco, Banker, Eaddy (reciben Pases principal; su nivel de pases es desconocido → uno saldrá revelado).
+  - Suplentes: Kalantzis, Ponte, Schaible, Rossi. Sin suplente de medio a propósito.
+- Entrenamiento sin cambios: principal Pases, secundario Jugadas.
+- Próximos: 12-dic llamar scout (aceptar solo 15 años con actual ≥5, potencial ≥6 o especialidad; si no, "Decline all prospects"); 13-dic leer informe y pulsar "reveal!"; 19-dic misma jugada con Turco; reservar amistoso desde 21-dic; decisión 6-ene.
