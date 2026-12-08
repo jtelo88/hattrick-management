@@ -16,6 +16,7 @@ Control y documentación de **Satoshian FC** (Hattrick.org, TeamID 3524617, seri
 | `docs/base-de-precios.md` + `data/` | Base de precios de transferencias: ventas cerradas (`data/ventas.csv`) y subastas seguidas (`data/subastas-seguidas.csv`). |
 | `docs/historico/` | Documentos de trabajo del 25–26 nov; ya no son referencia. |
 | `docs/cantera-plantilla.md` | Plantilla de la cantera. |
+| `docs/cantera-optimizacion.md` | Hallazgos (manual, comunidad, r/hattrick) y plan de optimización de la cantera (8-dic). |
 | `docs/reglas.md` | **Reglas vigentes** (compras, ventas, entrenamiento, cantera, operación), cada una con su origen. Manda sobre apuntes viejos. |
 | `docs/aprendizajes.md` | **Registro único de aprendizajes e hipótesis** con evidencia y estado (hipótesis → en prueba → confirmado/refutado). Lo confirmado pasa a `docs/reglas.md`. |
 | `docs/tesis-de-compras.md` + `data/tesis.csv` | Por cada compra: por qué creemos que da dinero, expectativa y, al vender, resultado y aprendizaje. |
