@@ -4,6 +4,11 @@ Regla (Joan, 7-dic-2026): cada compra se registra aquí el mismo día con su **t
 Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.md` (medianas de Transfer Compare, muestras de 10 ventas: orientativas).
 "Fecha límite" = día en que cumple 17a100d (regla: vender antes; a los 18 el precio cae).
 
+## Cambio general de criterio (8-dic-2026)
+- Las medianas de Transfer Compare mezclan jugadores con especialidad (valen mucho más). Para proyectar usar las ventas SIN especialidad y de edad parecida.
+- El mercado ya paga el TSI alto: Kočević 182,580, Turbaiievs 459,000, Hera 76,000 cerraron a 1.8–4x nuestros topes. Los topes parten del valor tras subir, con 30–40 % de holgura.
+- Cada jugador lleva una línea **Bitácora** fechada cuando cambia lo que esperamos de él.
+
 ## Abiertas
 
 ### Joan Mascort — comprado 1-dic-2026 por 42,000
@@ -15,6 +20,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa actual: PM9 hacia mediados de enero (≈6 semanas al 100%, estimación propia), venta 300,000–400,000. Fecha límite: 12-feb-2027.
 - La invalidaría: lesión larga; que PM8→PM9 tarde más de 9 semanas; que no suba antes del límite (plan B: vender como PM8, ~168,000).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** se MANTIENE el plan a PM9. Hoy PM8 P6 Sc5, TSI 2,100, 17a34d. Vender ya: ~200,000 (mediana PM8+P6 168,000; los de ~30d 225,000) → neto ~172,000 (+130,000). Esperar a PM9 (~15–22 ene, 76–83d): mediana 393,500 → neto ~340,000 (+298,000). Riesgo nuevo que no habíamos escrito: el plan B pierde valor con la edad (PM8+P6 con 80–95d ≈ 100,000–157,000), así que no llegar a PM9 costaría ~70,000 frente a vender hoy. Valor esperado estimado (85 % de llegar): ~300,000 neto vs 172,000 hoy → sigue. Control: TSI debe subir cada viernes; revisión el 8-ene (si no va en ruta, vender como PM8).
 
 ### Skylar Choi — comprado 30-nov-2026 por 54,060
 - Perfil al comprar: PM7, defensa 7, extremo 5, 17a57d, TSI 2,010.
@@ -22,6 +28,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 en ≤4 semanas al 100%, venta 200,000–280,000. Fecha límite: 12-ene-2027 (es el más viejo: 64 días hoy).
 - La invalidaría: no subir antes del 12-ene; que los comparables de PM8+D7 con 90–100 días sean mucho más bajos que la mediana.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** expectativa AFINADA, confianza MAYOR. TSI 2,010 → 2,220 tras un entrenamiento (un PM8+D7 típico tiene 2,180–2,420: está muy cerca). Ventas PM8+D7 SIN especialidad: 62d 248,000 · 73d 153,000 · 77d 235,000 · 84d 300,000 · 87d 260,000. Si sube el 11-dic (67d) → venta estimada 180,000–260,000, central ~220,000 → neto ~188,000 → ganancia ~+134,000. Si sube el 18-dic (74d): 150,000–240,000. Suelo nuevo descubierto: como PM7+D7 ya vale 61,000–77,000 (antes creíamos que el plan B era casi nulo).
 
 ### Ingmar Sandbo — comprado 5-dic-2026 por 47,000
 - Perfil al comprar: PM7, pases 6, 17a15d, TSI 1,240.
@@ -29,6 +36,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 hacia el 10-ene (≈5 semanas al 100%), PM9 hacia fines de febrero; venta 170,000–390,000 según hasta dónde llegue. Fecha límite: 27-feb-2027.
 - La invalidaría: semanas fuera del 100%; TSI medio-bajo indica subnivel bajo (puede tardar las 5 semanas completas).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** expectativa REBAJADA. TSI sigue en 1,240 (el más bajo de los P6; Petri 1,540 costó 1,000). Esta semana baja al 50 % (regla por TSI). PM8 se retrasa a fines de enero; la opción PM9 antes del 27-feb pasa a improbable → venta esperada 150,000–225,000 (antes 170,000–390,000). Aprendizaje provisional: pagamos 47,000 por la edad (15d), no por el subnivel.
 
 ### Find Petri — comprado 1-dic-2026 por 1,000
 - Perfil al comprar: PM7, pases 6, anotación 4, 17a26d, TSI 1,330.
@@ -36,6 +44,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 en 3–5 semanas al 100% (no subió en la primera), venta 100,000–170,000. Fecha límite: 13-feb-2027.
 - La invalidaría: nada relevante al costo pagado.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** expectativa MEJORADA. TSI 1,330 → 1,540 en una semana; va al 100 % en el amistoso del 9-dic. PM8 probable en 2–3 entrenamientos; venta 120,000–170,000 (PM8+P6 mediana 168,000; Hera, PM7+P6 con TSI 1,700, ya se vendió en 76,000 SIN subir).
 
 ### Lang Pingsheng — comprado 29-nov-2026 por 11,000
 - Perfil al comprar: PM7, defensa 6, anotación 6, 17a27d, TSI 1,580.
@@ -43,6 +52,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 en 3–5 semanas al 100% (ya lleva 1), venta 70,000–100,000. Fecha límite: 10-feb-2027.
 - La invalidaría: que la anotación 6 no sume precio y el TSI alto se deba a ella y no al subnivel de jugadas.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** se mantiene, con mejor señal. TSI 1,580 → 1,830. Dato nuevo: PM7+D6 de ≤33 días se vendieron en 125,000 dos veces (mediana del perfil 3,000): la edad joven pesa mucho; Lang tiene 36d. Venta esperada 70,000–110,000 al subir.
 
 ### Mădălin Cociorvă — comprado 5-dic-2026 por 1,000
 - Perfil al comprar: PM7, defensa 6, 17a28d, TSI 1,380 (1,620 el 6-dic, forma 7).
@@ -50,6 +60,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 en 1–2 semanas al 100% (2–4 al 50%), venta 60,000–100,000. Fecha límite: 15-feb-2027.
 - La invalidaría: que el TSI alto se explique por la forma 7 y no por subnivel (señal: no sube en 3 entrenamientos al 100%).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** sin cambio de expectativa; cambio de puesto: pasa al 100 % en el amistoso del 9-dic (TSI 1,620, segundo más alto de los no entrenados el domingo). Primera prueba de la invalidación este viernes.
 
 ### Samuel Felix Heinloth — comprado 26-nov-2026 por 13,000
 - Perfil al comprar: PM7, defensa 6, Technical, 17a4d, TSI 700.
@@ -57,6 +68,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 en ~4 semanas al 100% u ~8 al 50%; venta 80,000–100,000. Fecha límite: 2-mar-2027.
 - La invalidaría: poco; es lento pero tiene 97 días. Ya se ve que pagamos la edad, no el subnivel (TSI 700 = recién subido).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje provisional: a igual perfil, Cociorvă costó 1,000 con el doble de TSI.
+- **Bitácora 8-dic:** sigue al 50 % (extremo en el amistoso). A ese ritmo PM8 hacia fines de enero (~65–70d): dentro del límite. Sin cambio de precio esperado.
 
 ### Rudolf Kijanowski — comprado 2-dic-2026 por 7,000 (puesto de 50%)
 - Perfil al comprar: PM7, defensa 6, extremo 5, 17a38d, TSI 1,110.
@@ -64,6 +76,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: PM8 en ~9–10 semanas al 50%, venta 60,000–100,000. Fecha límite: 3-feb-2027.
 - La invalidaría: **riesgo de edad**: 42 días hoy + ~67 al 50% = ~109 días, pasa el límite de 100. Necesita subnivel de partida o semanas al 100% para llegar a tiempo.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
+- **Bitácora 8-dic:** sin cambio; el riesgo de edad sigue. TSI 1,100 (plano). Si el 25-dic no ha subido, darle 2–3 semanas al 100 % o venderlo como PM7+D6.
 
 ### Kinley Yangki — comprado 26-nov-2026 por 3,000 (50%)
 - Perfil: PM7, anotación 5, Technical, 17a22d al comprar, TSI 720 (940 hoy).
@@ -71,6 +84,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: baja. Sin defensa ni pases, su PM8 vale poco; el perfil PM7 se vende en ~1,000 de mediana. Fecha límite: 12-feb-2027.
 - Estado: candidato a salir cuando entre un reemplazo.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje provisional: un PM7 sin secundaria 6 no tiene reventa.
+- **Bitácora 8-dic:** queda sin entrenar esta semana (último en TSI útil). Confirmado como candidato a salir cuando entre la próxima compra (con confirmación de Joan).
 
 ### Willie MacDonald — comprado 27-nov-2026 por 1,000 (50%)
 - Perfil: PM7, defensa 5, 17a30d al comprar, TSI 700 (620 hoy, forma 4).
@@ -78,6 +92,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Expectativa: baja; perfil PM7 mediana 2,500. Al 50% llegaría a PM8 con ~106 días. Fecha límite: 5-feb-2027.
 - Estado: candidato a salir cuando entre un reemplazo.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje provisional: igual que Yangki.
+- **Bitácora 8-dic:** error de asignación: usó un 50 % el domingo con TSI 620. Desde la próxima semana cede el puesto. Candidato a salir (con confirmación de Joan).
 
 ### Bardo Algeier — comprado en nov-2026 por 1,000
 - Perfil: PM6, pases 5, 17a.

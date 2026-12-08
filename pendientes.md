@@ -191,3 +191,6 @@ Semana actual (hasta vie 11-dic 03:30 HT):
 - Amistoso mié 9-dic GUARDADO Y VERIFICADO (23:28 HT): 100 % **Brunello (1,690), Cociorvă (1,620), Petri (1,540)**; 50 % **Sandbo (1,240), Heinloth**. Yangki sin entrenar.
 - Si se compra Huurdeman (1,720) y/o Janahi (2,350): entran de IM por delante de Petri y luego de Cociorvă; los desplazados pasan a extremo por orden de TSI; el de menor TSI se queda fuera. Rehacer mié ~21:25 HT.
 Liga dom 13-dic: IM los 3 de mayor prioridad que sigan en plantilla (Choi, Mascort + mejor compra/Lang); extremos los 2 siguientes que no vayan a jugar el amistoso.
+
+## 9-dic 00:47 HT — SESIÓN CAÍDA OTRA VEZ (panel del navegador cerrado; al reabrir pide login)
+Avisado a Joan. Huurdeman (autobid 57,000) sigue en el servidor. SIN LOGIN no se puede poner el autobid de Janahi (mié 07:50 HT) ni rehacer la alineación. Tesis actualizadas con "Bitácora 8-dic" (docs/tesis-de-compras.md, data/tesis-bitacora.csv).
