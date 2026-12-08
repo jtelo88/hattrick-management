@@ -85,6 +85,15 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Estado: descartado como aprendiz; en venta desde el 6-dic (salida 1,000, cierra 9-dic 20:42 HT).
 - Resultado: _pendiente_ · Aprendizaje provisional: no comprar PM6; dos niveles no caben en el plan y listar cuesta 1,000.
 
+### Nicola Brunello (518501083) — comprado 8-dic-2026 por 73,000
+- Perfil: PM7 + Defensa 7 (W3 P3 Sc4), 17a62d, TSI 1,690, sin especialidad, pleasant. Subasta ganada con puja manual (26 rondas contra SV Palsonis y Portizuelo FC; cierre 22:51 HT, hora pico). Tope aprobado 117,000.
+- Tesis: PM7+D7 se vende caro tal cual (único comparable sin especialidad: 61,000 a 33d; con especialidad mediana 135,100) y al subir a PM8+D7 sin especialidad las ventas reales son 153,000–300,000 (73–87d).
+- Expectativa: sube a PM8 en 2–5 entrenamientos (TSI medio para su perfil: no está "a punto"). Venta esperada 150,000–250,000 → neto 130,000–217,000 → ganancia +57,000 a +144,000.
+- Fecha límite: 17a100d = 15-ene-2027 (5–6 entrenamientos: 11, 18, 25 dic, 1, 8, 15 ene).
+- Invalidación: si el 1-ene no ha subido, listar como PM7+D7 (suelo ~61,000–77,000 → neto ~53,000–67,000; pérdida máx. ~20,000).
+- Puesto: IM 100 % desde el amistoso del 9-dic.
+- Resultado / ¿acertamos? / aprendizaje: PENDIENTE.
+
 ## Cerradas
 
 ### David Ferrán — comprado 30-nov-2026 por 11,000 → vendido 6-dic-2026 por 63,240

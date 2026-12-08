@@ -169,3 +169,16 @@ Chequeo de números (8-dic 20:25 HT):
 | 6 | Kräutli | 518516125 | 9-dic 20:14 | **39,600** | alternativa a Stuparu si queda caja |
 
 Reglas: tope efectivo = min(tope, caja − 30,000). Nunca por encima del tope. Para proteger a Janahi: si tras Brunello+Huurdeman la caja no alcanza para Janahi con tope ≥100,000, SALTAR Buchała. Cada comprado: tesis el mismo día + IM 100 % en amistoso mié 23:20 HT (MatchID 776352419) y liga dom; bajan al 50 % Cociorvă, Heinloth, luego Petri/Sandbo; MacDonald fuera (no despedir). Venta: el día que suba, salida 1,000, cierre en hora pico.
+
+## 8-dic 22:52 HT — ✅ COMPRADO BRUNELLO por 73,000 (tope 117,000)
+
+- Puja manual en los últimos minutos (el autobid estaba ocupado). Caja estimada: 211,215 − 73,000 = **138,215**.
+- Alineación amistoso mié 9-dic (MatchID 776352419) GUARDADA y verificada: IM Petri, Sandbo, **Brunello**; extremos (TM) **Cociorvă** y Heinloth; Yangki fuera esta semana (MacDonald y Kijanowski ya jugaron el domingo). Resto igual.
+- Tesis registrada (docs/tesis-de-compras.md, data/tesis.csv).
+- **Siguiente (plan vigente 20:25 HT + regla de caja):**
+  1. Huurdeman: autobid 57,000 ACTIVO (cierra mié 07:49 HT).
+  2. **Buchała se SALTA** (regla: proteger a Janahi; con caja 138,215 no caben los dos).
+  3. Tras cierre de Huurdeman → autobid **Janahi** (518519248, mié 17:49 HT) con tope = min(137,000, caja − 30,000). Si Huurdeman se ganó caro y el tope efectivo de Janahi queda < 60,000, pujar igual hasta ese tope.
+  4. Tras Janahi (17:50 HT): si no se ganó → Stuparu (518511219, 20:14 HT) tope min(88,000, caja − 30,000); si se ganó → nada más salvo Kräutli si caja − 39,600 ≥ 30,000.
+  5. Mié ~21:30 HT: rehacer alineación del amistoso con TODOS los comprados de IM (máx. 3 IM: prioridad Janahi, Brunello, Huurdeman; luego Sandbo/Petri), extremos al 50 % los desplazados.
+- Lección operativa: con el autobid ocupado se puede ganar con puja manual escalonada (STEP/WATCH en sessionStorage); el cierre se extiende 3 min con cada puja tardía.
