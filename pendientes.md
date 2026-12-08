@@ -133,3 +133,10 @@ Cambio de criterio: dejar los perfiles caros multi-skill; comprar "tipo Ferrán 
 
 - **Sesión de Hattrick expirada** (redirige al login) detectada ~13:10 HT. Avisado a Joan. Sin sesión NO se puede mover el autobid: Hera (43,000) sigue activo en el servidor, pero Huurdeman (mié 07:49 HT) y Buchała (mié 13:03 HT) necesitan login antes.
 - Cantera: análisis y plan en docs/cantera-optimizacion.md (pendiente de aprobación de Joan: revelado dirigido 12-dic con Ocaña, táctica creativa, scout "cualquiera", decisión 6-ene). Verificar por qué Rossi no aparece en la lista juvenil.
+
+## 8-dic 18:30 HT — sesión recuperada (host www84, pestaña de fondo tab-4)
+
+- **Hera: perdido.** AFC Bamburgh en 43,000 (nuestro tope) a las 18:25 HT; no se persigue. Anotar precio final tras 19:52 HT.
+- **AUTOBID ACTIVO: Huurdeman 32,400** — lideramos en 1,000; cierra mié 9-dic 07:49 HT. Verificado "Update max bid" + "(32 400) by Satoshian FC".
+- Siguiente: Buchała 32,400 (mié 13:03 HT, sin pujas) tras el cierre de Huurdeman. Respaldo Kräutli 27,600 (mié 20:14, salida 19,000, sin pujas), Jean Dieu-Donné 44,400 (jue 20:06).
+- **Cantera:** Rossi NO estaba reclutado: faltaba pulsar "Recruit to youth team". Hecho 8-dic 18:28 HT (YouthPlayerID 441989447; 16a86d, Jugadas 5/?, Extremo ?/5; promovible en 111 días → con 17a85d). 17 juveniles. Scout Randy Green busca "Midfielder" en Florida. Plan de docs/cantera-optimizacion.md sigue pendiente de aprobación.

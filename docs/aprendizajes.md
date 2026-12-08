@@ -55,7 +55,7 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 | ID | Fecha | Aprendizaje | Evidencia | Estado | Se aplica en |
 |---|---|---|---|---|---|
 | D1 | 6-dic | Entrenamiento principal revela nivel actual; secundario revela potencial; uno por informe; ≥44 min en puesto. | comunidad (hattrick-youthclub) + nuestros datos | confirmado | reglas §7.2 |
-| D2 | 6-dic | Con un solo scout el prospecto queda seleccionado al llamar. | Rossi | confirmado | reglas §7.4 |
+| D2 | 6-dic | Con un solo scout el prospecto queda seleccionado al llamar, PERO no entra hasta pulsar "Recruit to youth team" (corregido 8-dic: Rossi estuvo 2 días sin reclutar). | Rossi | confirmado | reglas §7.4 |
 | D3 | 6-dic | Hasta ahora ningún potencial revelado pasa de 5. | 9 jugadores con datos | en prueba | decisión de continuidad ~6-ene |
 | D4 | 8-dic | El informe elige al azar entre los elegibles: meter 5 desconocidos en el medio diluye el dato que buscamos. Dejar un solo elegible. | manual + HY; alineación 12-dic mal planteada | hipótesis | reglas §7.6 |
 | D5 | 8-dic | El valor de un juvenil lo marca la especialidad y completar habilidades a los 17a0d; un PM7 simple no paga los 160,000/temporada. | hilo r/hattrick + nuestros precios de mercado | en prueba | docs/cantera-optimizacion.md |
