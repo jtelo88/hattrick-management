@@ -194,3 +194,9 @@ Liga dom 13-dic: IM los 3 de mayor prioridad que sigan en plantilla (Choi, Masco
 
 ## 9-dic 00:47 HT — SESIÓN CAÍDA OTRA VEZ (panel del navegador cerrado; al reabrir pide login)
 Avisado a Joan. Huurdeman (autobid 57,000) sigue en el servidor. SIN LOGIN no se puede poner el autobid de Janahi (mié 07:50 HT) ni rehacer la alineación. Tesis actualizadas con "Bitácora 8-dic" (docs/tesis-de-compras.md, data/tesis-bitacora.csv).
+
+## 9-dic 01:00 HT — PROPUESTA (pendiente de sí de Joan): dos carriles de entrenamiento
+- Carril LARGO (100 % fijo, objetivo PM9, pases 6 y jóvenes): Mascort, Sandbo, Petri.
+- Carril RÁPIDO (100 %, vender al subir a PM8, por TSI): Choi, Brunello + el de mayor TSI entre Janahi/Huurdeman (si se compran), Lang, Cociorvă.
+- 50 %: los siguientes por TSI (Lang/Cociorvă, Kijanowski, Heinloth). Yangki y MacDonald fuera.
+- Amistoso 9-dic si Joan aprueba: IM Brunello, Sandbo, Petri; extremos Cociorvă, Heinloth (= revertir mi cambio de las 23:28). Requiere sesión.

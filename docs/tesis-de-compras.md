@@ -37,6 +37,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - La invalidaría: semanas fuera del 100%; TSI medio-bajo indica subnivel bajo (puede tardar las 5 semanas completas).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** expectativa REBAJADA. TSI sigue en 1,240 (el más bajo de los P6; Petri 1,540 costó 1,000). Esta semana baja al 50 % (regla por TSI). PM8 se retrasa a fines de enero; la opción PM9 antes del 27-feb pasa a improbable → venta esperada 150,000–225,000 (antes 170,000–390,000). Aprendizaje provisional: pagamos 47,000 por la edad (15d), no por el subnivel.
+- **Bitácora 9-dic (corrección, a propuesta de Joan):** la rebaja del 8-dic fue un error de criterio mío: Sandbo se compró el 5-dic y aún no ha tenido ningún entrenamiento con nosotros, así que su TSI plano no dice nada. Con 19 días tiene ~81 días hasta 17a100d ≈ 11 entrenamientos; PM7→PM8 (~4.8 sem) + PM8→PM9 (~6 sem, estimación propia) ≈ 10.8 semanas: PM9 solo es posible si va al 100 % TODAS las semanas. Pasa al carril 'largo plazo' (100 % fijo). Expectativa restaurada: 170,000–390,000.
 
 ### Find Petri — comprado 1-dic-2026 por 1,000
 - Perfil al comprar: PM7, pases 6, anotación 4, 17a26d, TSI 1,330.
