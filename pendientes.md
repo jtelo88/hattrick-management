@@ -143,3 +143,8 @@ Cambio de criterio: dejar los perfiles caros multi-skill; comprar "tipo Ferrán 
 
 ## 8-dic 18:40 HT — Cantera: plan APROBADO y aplicado
 Ver docs/cantera-plantilla.md ("Cambios 8-dic"). Hecho: alineación dirigida 12-dic (Ocaña+Henschel de interiores, 5-2-3, Play creatively), scout en "Any type", Rossi reclutado. Pendiente: 12-dic tarde llamar scout (con criterio de aceptación; Rossi fue el recluta de esta semana → confirmar si permite otro); 13-dic leer informe; 19-dic alineación dirigida con Turco; amistoso 21-dic; decisión 6-ene.
+
+## 8-dic 19:30 HT — PROPUESTA ENVIADA A JOAN (SIN APROBAR; no ejecutar sin su sí en el chat)
+
+Nuevo perfil objetivo PM7+D7 (ver docs/candidatos.md barrido 18:40). Topes propuestos: Brunello 518501083 (hoy 22:41 HT) 97,000; Huurdeman 47,000; Buchała 47,000; Janahi 518519248 (mié 17:49) 107,000; Stuparu 518511219 (mié 20:14) 73,000; Kräutli 33,000. Límite propuesto: comprar mientras quede caja ≥30,000.
+**Vigente hasta que Joan responda:** autobid Huurdeman 32,400 (activo) → Buchała 32,400 → Kräutli 27,600 → Jean Dieu-Donné 44,400. Bjelkåsen/Orman cancelados (ignorar disparadores viejos que los mencionen).
