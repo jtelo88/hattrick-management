@@ -165,3 +165,21 @@ Criterio (pedido por Joan 8-dic): secundarias modestas, TSI alto para el perfil 
 
 Descartados por carácter (controversial/nasty): Guțu, Momčilo, Horvat, Lazić, Gourad, Tveritin, Sock. Descartado por precio: Newton (40,500).
 Referencia: Ferrán al comprarlo PM7 D6, 61d, TSI 1,240 forma 5 → subió en 1 entrenamiento. PM7+D6 ≥25d mediana 3,500; PM8+D6 mediana 99,500 (Ferrán 63,240 a 70d); PM8+P6 168,000.
+
+## Barrido 8-dic 18:40 HT — PM7 17a (20–90d) con TSI 1,300–2,600 (100 resultados, cierres hasta 11-dic)
+
+Hallazgo: el perfil **PM7 + Defensa 7** vale mucho más que PM7+D6. Transfer Compare (17a ≥25d, PM7+D7, resto ≤4; 10 ventas 4–7 dic): mediana **135,100**, promedio 160,238; mínimo 46,000; con 83d 76,500 y 91d 77,000; 73d 112,200; 65d (TSI 1,880) 238,680. PM8+D7: mediana 280,000 (base-de-precios). PM7+D6: mediana 3,000 (dos ventas de 125,000 con ≤33d).
+
+| Jugador | ID | Perfil | Edad | TSI | Carácter | Cierre HT | Puja al barrer |
+|---|---|---|---|---|---|---|---|
+| Nicola Brunello | 518501083 | PM7 D7 W3 P3 Sc4 | 62d | 1,690 | pleasant | 8-dic 22:41 | 11,000 |
+| Ricky Huurdeman | 517184892 | PM7 D6 W4 P3 Sc3, Unpredictable | 50d | 1,720 | pleasant | 9-dic 07:49 | 1,000 (nosotros) |
+| Henryk Buchała | 518513439 | PM7 D6 W5 P4 Sc3 | 49d | 1,750 | pleasant | 9-dic 13:03 | sin pujas |
+| Marzuq Janahi | 518519248 | PM7 D7 W4 P4 Sc3 | 78d | 2,350 | sympathetic | 9-dic 17:49 | sin pujas |
+| Iulian Stuparu | 518511219 | PM7 D7 W4 P3 Sc3 | 80d | 1,850 | pleasant | 9-dic 20:14 | sin pujas |
+| Emanuele Kräutli | 518516125 | PM7 D6 W4 P5 Sc4 | 42d | 1,790 | sympathetic | 9-dic 20:14 | salida 19,000 |
+| Cerilo Gomez | 518505563 | PM7 D4 W6 P5 Sc4 | 74d | 1,780 | pleasant | 9-dic 05:16 | sin pujas (perfil sin secundaria: mediana 6,000) |
+| Donaldas Liepinska | 516998335 | PM7 P7 D3 W4, Technical | 53d | 1,540 (forma 7) | sympathetic | 10-dic 08:42 | 1,000 |
+| Jean Dieu-Donné | 518540618 | PM7 P6 D4 W5 | 51d | 1,910 | popular | 10-dic 20:06 | salida 1,000 |
+
+Descartados por carácter: Cobbaut (D7, Support), Chú, Szczęsnow (controversial). Hera cerró ≥43,000 (AFC Bamburgh).
