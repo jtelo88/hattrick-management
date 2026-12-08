@@ -114,3 +114,17 @@ Orden de autobid: Kočević (7-dic 20:19) → Turbaiievs 109,000 (8-dic 12:40) �
 
 - **Turbaiievs cerró en 459,000** (Royal Wulff). Descartado correctamente.
 - **Hera va en 42,000** con nosotros liderando (tope 43,000; 42 pujas): la próxima puja rival nos saca. Cuando nos superen o cierre (19:52 HT) → autobid Bjelkåsen 117,000.
+
+## DECISIÓN DE JOAN 8-dic 12:55 HT — PLAN VIGENTE (sustituye el orden anterior)
+
+Cambio de criterio: dejar los perfiles caros multi-skill; comprar "tipo Ferrán barato" (PM7, una secundaria en 6, TSI alto, sin pujas). Topes = sugerido +20% (aprobado).
+
+- **CANCELADOS: Bjelkåsen (117,000) y Orman (83,000).** No pujar. Scapin: se deja pasar.
+- **Hera:** autobid 43,000 sigue hasta su cierre (hoy 19:52 HT) o hasta que nos superen.
+- **Objetivos (en orden de cierre; un autobid a la vez):**
+  1. **Huurdeman** 517184892 — cierra mié 9-dic 07:49 HT — tope **32,400**. Autobid en cuanto se libere de Hera.
+  2. **Buchała** 518513439 — cierra mié 9-dic 13:03 HT — tope **32,400**. Autobid tras el cierre de Huurdeman (07:50 HT).
+  3. Respaldo si faltan compras: **Kräutli** 518516125 (mié 20:14 HT) tope 27,600; **Jean Dieu-Donné** 518540618 (jue 10-dic 20:06 HT) tope 44,400. (Könönen 20,400, hoy 21:06 HT: solo si Hera se pierde y hay autobid libre entre 19:52 y 21:06 no compensa → omitir.)
+- **Límite:** 2 compras; 3.ª solo si queda caja ≥30,000 (con Hera + Huurdeman + Buchała quedarían ~103,000 → permitido).
+- **Si se compra:** Joan pidió que jueguen para entrenar al 100%. Amistoso mié 9-dic 23:20 HT (MatchID 776352419): los nuevos de IM (100%); bajan a extremo (50%) Cociorvă y Heinloth; MacDonald fuera del entrenamiento (no despedir). Con 3 compras, el tercero al 100% y baja Petri o Sandbo al 50% (el de menor TSI/más joven), saliendo Yangki del once de entrenamiento. Verificar "Orders have been saved". Liga dom 13-dic igual: nuevos de IM.
+- Ficha de tesis por cada compra el mismo día (docs/tesis-de-compras.md + data/tesis.csv).
