@@ -149,3 +149,19 @@ Vendidos de referencia: Leduc (D5 P5, TSI 1660) superó 8,000; Kiziński D6 14d 
 | Harbert Hoeksema | 518442535 | 25d | D5 P5 Head | 950 | 2,000 | 5-dic 20:47 | sin verificar carácter |
 | Bruno Pastonchi | 518387380 | 8d | W7 P5 | 1870 | 2,000 | 5-dic 18:04 | sin verificar carácter |
 Propuesta (pendiente de aprobación): D'An 33,000 → Cociorvă 13,000 → Coşer 13,000 → Muhawenayo 33,000; parar en la primera.
+
+## Barrido 8-dic 12:50 HT — "tipo Ferrán barato" (PM7, 17a 25–85d, UNA secundaria en 6, TSI alto, sin pujas)
+
+Criterio (pedido por Joan 8-dic): secundarias modestas, TSI alto para el perfil (subnivel alto → sube rápido), precio bajo. Filtros: PM=7; Def=6 con TSI≥1,100 (33 resultados) y Pases=6 con TSI≥1,500 (25+).
+
+| Jugador | ID | Perfil | Edad | TSI | Forma/Resist. | Carácter | Cierre HT | Puja actual |
+|---|---|---|---|---|---|---|---|---|
+| Mario Scapin | 518490796 | PM7 D6 W6 P4 | 58d | 1,810 | 6/4 | sympathetic | 8-dic 14:22 | 1,500 (kone) |
+| Lauri Könönen | 518499617 | PM7 D6 W4 P4, Quick | 61d | 1,390 | 6/4 | pleasant | 8-dic 21:06 | sin pujas |
+| Ricky Huurdeman | 517184892 | PM7 D6 W4 P3, Unpredictable | 50d | 1,720 | 6/4 | pleasant | 9-dic 07:49 | sin pujas |
+| Henryk Buchała | 518513439 | PM7 D6 W5 P4 | 49d | 1,750 | 6/4 | pleasant | 9-dic 13:03 | sin pujas |
+| Emanuele Kräutli | 518516125 | PM7 D6 W4 P5 | 42d | 1,790 | 6/4 | sympathetic | 9-dic 20:14 | salida 19,000 |
+| Jean Dieu-Donné Ja… | 518540618 | PM7 P6 D4 W5 | 51d | 1,910 | 6/4 | popular | 10-dic 20:06 | salida 1,000 |
+
+Descartados por carácter (controversial/nasty): Guțu, Momčilo, Horvat, Lazić, Gourad, Tveritin, Sock. Descartado por precio: Newton (40,500).
+Referencia: Ferrán al comprarlo PM7 D6, 61d, TSI 1,240 forma 5 → subió en 1 entrenamiento. PM7+D6 ≥25d mediana 3,500; PM8+D6 mediana 99,500 (Ferrán 63,240 a 70d); PM8+P6 168,000.
