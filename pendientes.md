@@ -200,3 +200,9 @@ Avisado a Joan. Huurdeman (autobid 57,000) sigue en el servidor. SIN LOGIN no se
 - Carril RÁPIDO (100 %, vender al subir a PM8, por TSI): Choi, Brunello + el de mayor TSI entre Janahi/Huurdeman (si se compran), Lang, Cociorvă.
 - 50 %: los siguientes por TSI (Lang/Cociorvă, Kijanowski, Heinloth). Yangki y MacDonald fuera.
 - Amistoso 9-dic si Joan aprueba: IM Brunello, Sandbo, Petri; extremos Cociorvă, Heinloth (= revertir mi cambio de las 23:28). Requiere sesión.
+
+## 9-dic 01:10 HT — Joan cuestiona seguir comprando; RECOMENDACIÓN enviada (pendiente de su sí)
+- Con dos carriles los 6 puestos al 100 % ya están llenos con jugadores propios (largo: Mascort, Sandbo, Petri; rápido: Choi, Brunello, Lang; espera 50 %: Cociorvă, Kijanowski, Heinloth).
+- Recomendado: NO comprar más ahora → cancelar Janahi, Buchała, Stuparu, Kräutli. Comprar solo para REPONER cuando una venta libere un puesto del carril rápido.
+- Huurdeman: el autobid (57,000) no se puede retirar; al recuperar sesión, intentar BAJAR el tope al mínimo posible. Si se gana, entra en espera (50 %).
+- **Hasta que Joan confirme, NO poner el autobid de Janahi** (su duda es explícita; ante la duda no se compra).
