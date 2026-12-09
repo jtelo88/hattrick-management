@@ -206,3 +206,20 @@ Avisado a Joan. Huurdeman (autobid 57,000) sigue en el servidor. SIN LOGIN no se
 - Recomendado: NO comprar más ahora → cancelar Janahi, Buchała, Stuparu, Kräutli. Comprar solo para REPONER cuando una venta libere un puesto del carril rápido.
 - Huurdeman: el autobid (57,000) no se puede retirar; al recuperar sesión, intentar BAJAR el tope al mínimo posible. Si se gana, entra en espera (50 %).
 - **Hasta que Joan confirme, NO poner el autobid de Janahi** (su duda es explícita; ante la duda no se compra).
+
+## ✅✅ ESTADO Y PLAN VIGENTE — 9-dic 02:10 HT (confirmado por Joan: "confirma todo lo que hablamos"). MANDA SOBRE TODO LO ANTERIOR Y SOBRE CUALQUIER DISPARADOR VIEJO.
+
+Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675**.
+
+**COMPRAS EN PAUSA.** No poner autobid ni pujar por NADIE (Janahi, Buchała, Stuparu, Kräutli, Jean Dieu-Donné, Bjelkåsen, Orman: todos CANCELADOS). Los disparadores viejos que digan "poner YA autobid en Janahi/Buchała/Bjelkåsen" NO se ejecutan (se intentó borrarlos y no se pudo). Solo se vuelve a comprar para REPONER cuando una venta libere un puesto del carril rápido, y con propuesta + sí de Joan.
+- Huurdeman: superados (56,001 FC Zenit London; nuestro autobid de 57,000 quedó agotado). No perseguir. Autobid libre y SE QUEDA LIBRE.
+- Algeier: en venta 1,000, cierra hoy 20:42 HT; si no se vende, pedir confirmación a Joan para despedirlo.
+
+**Entrenamiento en dos carriles (aprobado):**
+- LARGO (100 % fijo, objetivo PM9): Mascort, Sandbo, Petri.
+- RÁPIDO (100 %, vender el día que suben a PM8): Choi, Brunello, Lang.
+- ESPERA (50 %): Cociorvă (primero en subir al rápido), Kijanowski, Heinloth. Yangki y MacDonald fuera (no despedir sin confirmación).
+- Esta semana: dom 6-dic jugaron IM Choi, Mascort, Lang; W Kijanowski, MacDonald. Amistoso mié 9-dic 23:20 HT GUARDADO Y VERIFICADO 02:09 HT: IM Petri, **Sandbo**, Brunello; W(TM) Cociorvă, Heinloth.
+- Liga dom 13-dic (MatchID 775625014): IM Choi, Mascort, Lang; W Kijanowski + Cociorvă (MacDonald ya no). Amistoso siguiente: IM Sandbo, Petri, Brunello; W Heinloth + Cociorvă/Kijanowski según quién no jugó.
+
+**Próximos hitos:** vie 11-dic 03:30 HT entrenamiento → leer subidas; si sube Choi (o cualquiera del rápido), listarlo ese día para cerrar 19:00–23:30 HT tres días después (salida 1,000) y proponer a Joan UN reemplazo. Cantera: 12-dic scout + 13-dic informe (ya programado). Control Mascort 8-ene.
