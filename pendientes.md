@@ -223,3 +223,10 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Liga dom 13-dic (MatchID 775625014): IM Choi, Mascort, Lang; W Kijanowski + Cociorvă (MacDonald ya no). Amistoso siguiente: IM Sandbo, Petri, Brunello; W Heinloth + Cociorvă/Kijanowski según quién no jugó.
 
 **Próximos hitos:** vie 11-dic 03:30 HT entrenamiento → leer subidas; si sube Choi (o cualquiera del rápido), listarlo ese día para cerrar 19:00–23:30 HT tres días después (salida 1,000) y proponer a Joan UN reemplazo. Cantera: 12-dic scout + 13-dic informe (ya programado). Control Mascort 8-ene.
+
+## Vie 11-dic 03:45 HT — entrenamiento corrido; SESIÓN CAÍDA (panel cerrado ~2 días; cadena de keep-alive rota desde el 9-dic 03:24 HT)
+- Leído solo lo público (TSI): Choi 2,380 (+160) · Mascort 2,420 (+320) · Lang 2,080 (+250) · Brunello 1,880 (+190) · Petri 1,830 (+290) · Cociorvă 1,770 (+150) · Sandbo 1,380 (+140) · Heinloth 870 · Kijanowski 990 (forma 4) · MacDonald 700 · Yangki 890.
+- **Niveles SIN confirmar** (las habilidades no son públicas). Sospechas por TSI: Choi (rango PM8+D7) y Petri.
+- Algeier NO se vendió (sigue en plantilla, 29 jugadores): pedir confirmación a Joan para despedirlo.
+- Los disparadores viejos del 9-dic (Janahi/Buchała) llegaron con 2 días de retraso y NO se ejecutaron (compras en pausa).
+- AL RECUPERAR SESIÓN: 1) leer /Club/Players/ (niveles) y /Club/Training/ (informe); 2) si subió alguien del carril rápido → avisar a Joan y listar hoy 19:30–22:30 HT (salida 1,000); 3) alineación liga dom 13-dic (MatchID 775625014): IM Choi (si sigue), Mascort, Lang; W Kijanowski + Cociorvă; 4) cantera: alineación 12-dic ya guardada; scout llamable desde el 12-dic.
