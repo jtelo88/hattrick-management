@@ -237,3 +237,11 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Amistoso de la semana (mié 16-dic): IM Sandbo, Petri, Brunello; W Heinloth + MacDonald/Yangki NO → Heinloth + (libre). Reservar amistoso si no hay.
 - Pendiente de Joan: (a) Petri: seguir a PM9 (recomendado) o vender ya; (b) despedir a Algeier (no se vendió); (c) reprogramar recordatorios (keep-alive y cantera 13-dic) cancelados al vincular la computadora.
 - OPERACIÓN: los `fetch` dentro de la página ahora devuelven el reto de Cloudflare ("Enable JavaScript and cookies"). NO usar fetch en página ni intentar saltarlo; leer solo con navegación normal, una página a la vez.
+
+## Vie 11-dic 20:10 HT — revisión general (sesión activa, host **www88**, pestaña de fondo tab-1). Caja 143,770.
+- Regalos del juego: Matthes (27a PM9 Head, 518592002) YA en plantilla: mediana de venta 1,750 (10 ventas; 5 en 1,000), sueldo 1,260/sem → sin valor; propuesto despedir (pendiente de sí de Joan). Elección de extremo pendiente: Bowen (17a27d W6 D5) y Kolar (27a W9 Technical) valen lo mismo: mediana 1,000 en ambos perfiles (Transfer Compare 11-dic; decenas en el mercado sin pujas). Recomendado Bowen (sueldo menor) y decidir luego.
+- Amistoso 9-dic: Riprush 3–0 Satoshian. Liga: 2.º con 7 pts (4 PJ, 2-1-1, GF 7 GC 12); _Barbarians_ 12 pts.
+- Amistoso mié 16-dic YA reservado (Muggers, fuera, MatchID **776427152**): alineación GUARDADA Y VERIFICADA: GK Nelson; CD Simes, Parker, Manning; IM Petri, Sandbo, Brunello; W(TM) Yangki, Heinloth; FW Gilland, Hausmann.
+- Liga dom 13-dic (775625014) guardada: IM Choi, Mascort, Lang; W Kijanowski, Cociorvă. Vista previa del juego: los 10 con 90'.
+- Finanzas semana: patrocinio 43,500; taquilla 5,765 (fuera) / 83,403 (casa); sueldos 16,316; estadio 7,100; staff 15,200; cantera 10,000. Balance 2 semanas sin traspasos: +85,674.
+- Pendiente de Joan: Petri (seguir a PM9 vs vender), despedir Matthes y Algeier, reprogramar recordatorios.
