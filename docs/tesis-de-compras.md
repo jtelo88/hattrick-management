@@ -21,6 +21,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - La invalidaría: lesión larga; que PM8→PM9 tarde más de 9 semanas; que no suba antes del límite (plan B: vender como PM8, ~168,000).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** se MANTIENE el plan a PM9. Hoy PM8 P6 Sc5, TSI 2,100, 17a34d. Vender ya: ~200,000 (mediana PM8+P6 168,000; los de ~30d 225,000) → neto ~172,000 (+130,000). Esperar a PM9 (~15–22 ene, 76–83d): mediana 393,500 → neto ~340,000 (+298,000). Riesgo nuevo que no habíamos escrito: el plan B pierde valor con la edad (PM8+P6 con 80–95d ≈ 100,000–157,000), así que no llegar a PM9 costaría ~70,000 frente a vender hoy. Valor esperado estimado (85 % de llegar): ~300,000 neto vs 172,000 hoy → sigue. Control: TSI debe subir cada viernes; revisión el 8-ene (si no va en ruta, vender como PM8).
+- **Bitácora 11-dic:** PM8; TSI 2,100 → 2,420 (+320 en una semana): en ruta.
 
 ### Skylar Choi — comprado 30-nov-2026 por 54,060
 - Perfil al comprar: PM7, defensa 7, extremo 5, 17a57d, TSI 2,010.
@@ -29,6 +30,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - La invalidaría: no subir antes del 12-ene; que los comparables de PM8+D7 con 90–100 días sean mucho más bajos que la mediana.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** expectativa AFINADA, confianza MAYOR. TSI 2,010 → 2,220 tras un entrenamiento (un PM8+D7 típico tiene 2,180–2,420: está muy cerca). Ventas PM8+D7 SIN especialidad: 62d 248,000 · 73d 153,000 · 77d 235,000 · 84d 300,000 · 87d 260,000. Si sube el 11-dic (67d) → venta estimada 180,000–260,000, central ~220,000 → neto ~188,000 → ganancia ~+134,000. Si sube el 18-dic (74d): 150,000–240,000. Suelo nuevo descubierto: como PM7+D7 ya vale 61,000–77,000 (antes creíamos que el plan B era casi nulo).
+- **Bitácora 11-dic:** NO subió (sigue PM7 D7); TSI 2,220 → 2,380, ya en rango de PM8+D7. Muy probable el 18-dic (tendría 75d). Venta esperada se mantiene 150,000–240,000 si es el 18.
 
 ### Ingmar Sandbo — comprado 5-dic-2026 por 47,000
 - Perfil al comprar: PM7, pases 6, 17a15d, TSI 1,240.
@@ -38,6 +40,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** expectativa REBAJADA. TSI sigue en 1,240 (el más bajo de los P6; Petri 1,540 costó 1,000). Esta semana baja al 50 % (regla por TSI). PM8 se retrasa a fines de enero; la opción PM9 antes del 27-feb pasa a improbable → venta esperada 150,000–225,000 (antes 170,000–390,000). Aprendizaje provisional: pagamos 47,000 por la edad (15d), no por el subnivel.
 - **Bitácora 9-dic (corrección, a propuesta de Joan):** la rebaja del 8-dic fue un error de criterio mío: Sandbo se compró el 5-dic y aún no ha tenido ningún entrenamiento con nosotros, así que su TSI plano no dice nada. Con 19 días tiene ~81 días hasta 17a100d ≈ 11 entrenamientos; PM7→PM8 (~4.8 sem) + PM8→PM9 (~6 sem, estimación propia) ≈ 10.8 semanas: PM9 solo es posible si va al 100 % TODAS las semanas. Pasa al carril 'largo plazo' (100 % fijo). Expectativa restaurada: 170,000–390,000.
+- **Bitácora 11-dic:** primer entrenamiento al 100 %: TSI 1,240 → 1,380.
 
 ### Find Petri — comprado 1-dic-2026 por 1,000
 - Perfil al comprar: PM7, pases 6, anotación 4, 17a26d, TSI 1,330.
@@ -46,6 +49,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - La invalidaría: nada relevante al costo pagado.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** expectativa MEJORADA. TSI 1,330 → 1,540 en una semana; va al 100 % en el amistoso del 9-dic. PM8 probable en 2–3 entrenamientos; venta 120,000–170,000 (PM8+P6 mediana 168,000; Hera, PM7+P6 con TSI 1,700, ya se vendió en 76,000 SIN subir).
+- **Bitácora 11-dic:** ✅ SUBIÓ A PM8 en el entrenamiento del 11-dic (PM8 P6 Sc4, 17a36d, TSI 1,830). Costó 1,000. Está en el carril LARGO: hoy valdría ~170,000–225,000 (PM8+P6 joven); objetivo PM9 hacia ~22-ene con ~78d (mediana PM9+P6 393,500). Va 1–2 semanas ADELANTADO respecto a lo previsto. Decisión de vender ya o seguir: pendiente de Joan (recomendado seguir).
 
 ### Lang Pingsheng — comprado 29-nov-2026 por 11,000
 - Perfil al comprar: PM7, defensa 6, anotación 6, 17a27d, TSI 1,580.
@@ -54,6 +58,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - La invalidaría: que la anotación 6 no sume precio y el TSI alto se deba a ella y no al subnivel de jugadas.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** se mantiene, con mejor señal. TSI 1,580 → 1,830. Dato nuevo: PM7+D6 de ≤33 días se vendieron en 125,000 dos veces (mediana del perfil 3,000): la edad joven pesa mucho; Lang tiene 36d. Venta esperada 70,000–110,000 al subir.
+- **Bitácora 11-dic:** no subió; TSI 1,830 → 2,080.
 
 ### Mădălin Cociorvă — comprado 5-dic-2026 por 1,000
 - Perfil al comprar: PM7, defensa 6, 17a28d, TSI 1,380 (1,620 el 6-dic, forma 7).
@@ -62,6 +67,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - La invalidaría: que el TSI alto se explique por la forma 7 y no por subnivel (señal: no sube en 3 entrenamientos al 100%).
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje: _pendiente_
 - **Bitácora 8-dic:** sin cambio de expectativa; cambio de puesto: pasa al 100 % en el amistoso del 9-dic (TSI 1,620, segundo más alto de los no entrenados el domingo). Primera prueba de la invalidación este viernes.
+- **Bitácora 11-dic:** no subió (entrenó al 50 %); TSI 1,620 → 1,770.
 
 ### Samuel Felix Heinloth — comprado 26-nov-2026 por 13,000
 - Perfil al comprar: PM7, defensa 6, Technical, 17a4d, TSI 700.
@@ -109,6 +115,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Invalidación: si el 1-ene no ha subido, listar como PM7+D7 (suelo ~61,000–77,000 → neto ~53,000–67,000; pérdida máx. ~20,000).
 - Puesto: IM 100 % desde el amistoso del 9-dic.
 - Resultado / ¿acertamos? / aprendizaje: PENDIENTE.
+- **Bitácora 11-dic:** primer entrenamiento: TSI 1,690 → 1,880. No subió.
 
 ## Cerradas
 

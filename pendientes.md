@@ -230,3 +230,10 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Algeier NO se vendió (sigue en plantilla, 29 jugadores): pedir confirmación a Joan para despedirlo.
 - Los disparadores viejos del 9-dic (Janahi/Buchała) llegaron con 2 días de retraso y NO se ejecutaron (compras en pausa).
 - AL RECUPERAR SESIÓN: 1) leer /Club/Players/ (niveles) y /Club/Training/ (informe); 2) si subió alguien del carril rápido → avisar a Joan y listar hoy 19:30–22:30 HT (salida 1,000); 3) alineación liga dom 13-dic (MatchID 775625014): IM Choi (si sigue), Mascort, Lang; W Kijanowski + Cociorvă; 4) cantera: alineación 12-dic ya guardada; scout llamable desde el 12-dic.
+
+## Vie 11-dic 04:15 HT — sesión recuperada (host **www89**, pestaña de fondo tab-1). Caja 143,770.
+- Niveles confirmados: **PETRI SUBIÓ A PM8** (P6, 36d, TSI 1,830). Nadie más subió. Choi sigue PM7 D7 (TSI 2,380).
+- Liga dom 13-dic (MatchID 775625014) GUARDADA Y VERIFICADA: GK Carey; CD Peterson, Coppock, Whitaker; IM Choi, Mascort, Lang; W(TM) Kijanowski, Cociorvă; FW Atwood, Sanders; suplentes Nelson, Manning, Watson, Gilland, Elsner.
+- Amistoso de la semana (mié 16-dic): IM Sandbo, Petri, Brunello; W Heinloth + MacDonald/Yangki NO → Heinloth + (libre). Reservar amistoso si no hay.
+- Pendiente de Joan: (a) Petri: seguir a PM9 (recomendado) o vender ya; (b) despedir a Algeier (no se vendió); (c) reprogramar recordatorios (keep-alive y cantera 13-dic) cancelados al vincular la computadora.
+- OPERACIÓN: los `fetch` dentro de la página ahora devuelven el reto de Cloudflare ("Enable JavaScript and cookies"). NO usar fetch en página ni intentar saltarlo; leer solo con navegación normal, una página a la vez.
