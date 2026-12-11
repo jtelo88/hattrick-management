@@ -245,3 +245,8 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Liga dom 13-dic (775625014) guardada: IM Choi, Mascort, Lang; W Kijanowski, Cociorvă. Vista previa del juego: los 10 con 90'.
 - Finanzas semana: patrocinio 43,500; taquilla 5,765 (fuera) / 83,403 (casa); sueldos 16,316; estadio 7,100; staff 15,200; cantera 10,000. Balance 2 semanas sin traspasos: +85,674.
 - Pendiente de Joan: Petri (seguir a PM9 vs vender), despedir Matthes y Algeier, reprogramar recordatorios.
+
+## Vie 11-dic 22:45 HT
+- Petri y Mascort: sin especialidad → expectativa PM9 rebajada (ver bitácora). Recomendación a Joan: seguir a PM9 (gana ~+77,000–104,000 neto esperado por jugador), decisión suya pendiente.
+- Matthes y Algeier: verificado que no tienen uso (sin reventa, no entrenables con rentabilidad, no convertibles a entrenador útil). Despido pendiente de su sí explícito.
+- Joan aprobó reprogramar recordatorios (keep-alive, viernes 18-dic, cantera 13-dic): hecho.
