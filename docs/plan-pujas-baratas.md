@@ -45,3 +45,11 @@ Joan aprueba el **programa** (filtro + topes + límites) y Claude ejecuta sin pe
 
 ## Auditoría de mercado (sin comprar)
 Durante los próximos días, un barrido diario: se anotan en `data/auditoria-mercado.csv` los 3–5 mejores candidatos, lo que pagaría (tope barato y tope "valor"), y después el precio de cierre real. A la semana se evalúa: cuántos habríamos ganado con cada tope y qué tan buen negocio eran.
+
+## Ajuste 12-dic: cómo cazar gangas (a partir de A28–A30)
+1. **Red ancha:** barrido diario de TODOS los PM7 de 17 años (20–60 d) con Pases 6–7 o Defensa 6–7 que cierran en las próximas 24 h.
+2. **Señal de abandono a 30 min del cierre:** ≤1 puja, ≤5 visitas, 0 hotlists, precio ≤5,000.
+3. **Pujar tarde y una vez:** puja manual en los últimos 5–10 minutos por el mínimo; si responden, como máximo dos subidas hasta el tope barato del perfil; sin guerra.
+4. **Volumen:** 10–15 intentos por semana para ganar 2–4.
+5. **Los "caros con valor"** (Pases 7, especialidad) van aparte, con tope alto y uno a la vez.
+6. **Salida:** vender el día que sube en hora pico; lo que no suba, vender antes de los 90 días.
