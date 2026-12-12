@@ -284,3 +284,6 @@ La auditoría diaria (19:30 UTC) ahora ALIMENTA la watchlist (ya no es "sin comp
 
 ## Sáb 12-dic 20:35 HT — barrido diario
 Nuevos en seguimiento: Köhle (P6, 29,700), Requesens (P6, 29,700), Dawit Yarfo (D6 Head, 19,700). Descartados por carácter: Riveros, Díaz (controversial). Lazić y Groene siguen excluidos (controversial). 17 en seguimiento. Caja 143,770. Sin cierres aún hoy (Spanhaak 22:50 HT, tarea CAZA 21:40 UTC). Próximo barrido 13-dic 20:10 UTC.
+
+## Sáb 12-dic 22:41 HT — cierre Spanhaak: NO pujamos
+A 10 min del cierre iba en 22,000 con 17 pujas (tope 19,700). Sin puja nuestra. Precio final pendiente de anotar (watch-close en el próximo barrido). Siguiente tarea CAZA: 13-dic 22:38 UTC (Hughes, cierre 23:48 HT).
