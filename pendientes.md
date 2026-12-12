@@ -256,3 +256,9 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Petri: Joan decide seguir a PM9 (carril largo se mantiene: Mascort, Sandbo, Petri).
 - El pick de extremo (Bowen/Kolar) no aparece en plantilla: no se eligió o caducó.
 - Janahi se vendió en 80,580 (Gurts). Análisis "comprar caro cerca de subir" enviado a Joan: valor esperado positivo pero fino (+35,000–50,000 por operación, peor caso −35,000 a −70,000); recomendado NO ahora (puestos llenos) y sí como REPOSICIÓN cuando se venda Choi, con perfil que tenga suelo de valor (PM7+D7 ≤65d o PM8+P6) y precio ≤ valor "tal cual" sin especialidad. Compras siguen EN PAUSA hasta nueva orden.
+
+## Sáb 12-dic 09:10 HT — revisión general y propuestas
+- Hecho: `docs/revision-2026-12-12.md`, `docs/entrenamiento-semanal.md` + `data/entrenamientos.csv`, aprendizajes A23–A26 y C7–C8, README actualizado, Huurdeman final 56,001.
+- Estimación del juego (peor caso): Choi y Lang suben a más tardar el 1-ene; Brunello y Sandbo el 8-ene; Mascort PM9 el 8-ene; Petri PM9 el 22-ene. Kijanowski NO llega a tiempo al 50 % → darle puesto completo cuando se libere uno o venderlo.
+- PROPUESTO (pendiente de sí de Joan): programa de pujas baratas (`docs/plan-pujas-baratas.md`) y despido de Yangki y MacDonald para abrir sitio.
+- AUDITORÍA DE MERCADO aprobada como revisión SIN COMPRAR: barrido diario → `data/auditoria-mercado.csv` (no pujar por nadie).
