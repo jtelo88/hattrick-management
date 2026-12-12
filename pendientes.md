@@ -250,3 +250,9 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Petri y Mascort: sin especialidad → expectativa PM9 rebajada (ver bitácora). Recomendación a Joan: seguir a PM9 (gana ~+77,000–104,000 neto esperado por jugador), decisión suya pendiente.
 - Matthes y Algeier: verificado que no tienen uso (sin reventa, no entrenables con rentabilidad, no convertibles a entrenador útil). Despido pendiente de su sí explícito.
 - Joan aprobó reprogramar recordatorios (keep-alive, viernes 18-dic, cantera 13-dic): hecho.
+
+## Sáb 12-dic 08:15 HT
+- DESPEDIDOS con sí explícito de Joan: Jeffery Matthes (518592002) y Bardo Algeier (518133665). Plantilla: 28. Ahorro ~1,600/sem.
+- Petri: Joan decide seguir a PM9 (carril largo se mantiene: Mascort, Sandbo, Petri).
+- El pick de extremo (Bowen/Kolar) no aparece en plantilla: no se eligió o caducó.
+- Janahi se vendió en 80,580 (Gurts). Análisis "comprar caro cerca de subir" enviado a Joan: valor esperado positivo pero fino (+35,000–50,000 por operación, peor caso −35,000 a −70,000); recomendado NO ahora (puestos llenos) y sí como REPOSICIÓN cuando se venda Choi, con perfil que tenga suelo de valor (PM7+D7 ≤65d o PM8+P6) y precio ≤ valor "tal cual" sin especialidad. Compras siguen EN PAUSA hasta nueva orden.

@@ -108,6 +108,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Tesis original: PM6 con pases para subir dos niveles.
 - Estado: descartado como aprendiz; en venta desde el 6-dic (salida 1,000, cierra 9-dic 20:42 HT).
 - Resultado: _pendiente_ · Aprendizaje provisional: no comprar PM6; dos niveles no caben en el plan y listar cuesta 1,000.
+- **Cierre 12-dic:** no se vendió (0 visitas a 1,000) → DESPEDIDO el 12-dic con sí de Joan. Resultado: −1,000 de compra −1,000 de tarifa de listado − sueldos. ¿Acertamos? NO. Aprendizaje: no comprar PM6; un jugador que vale ~1,000 se despide, no se lista.
 
 ### Nicola Brunello (518501083) — comprado 8-dic-2026 por 73,000
 - Perfil: PM7 + Defensa 7 (W3 P3 Sc4), 17a62d, TSI 1,690, sin especialidad, pleasant. Subasta ganada con puja manual (26 rondas contra SV Palsonis y Portizuelo FC; cierre 22:51 HT, hora pico). Tope aprobado 117,000.
