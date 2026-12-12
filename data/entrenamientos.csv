@@ -1,0 +1,21 @@
+fecha_entrenamiento,semana_ht,jugador,player_id,puesto_semana,partido,minutos,pm_antes,pm_despues,subio,tsi_antes,tsi_despues,forma_despues,edad_dias,estimacion_juego_proximo_nivel,nota
+2026-12-04,T96-S4,Mascort,518365491,100%,sin registro detallado,90,7,8,si,1880,2100,6,30,,subió en su primer entrenamiento con nosotros (comprado 1-dic)
+2026-12-04,T96-S4,Ferrán,516605353,100%,sin registro detallado,90,7,8,si,1240,1540,5,68,,subió en su primer entrenamiento (comprado 30-nov); vendido 6-dic
+2026-12-04,T96-S4,Choi,516944810,100%,sin registro detallado,90,7,7,no,2010,2220,7,61,,comprado 30-nov
+2026-12-04,T96-S4,Lang,517853821,100%,sin registro detallado,90,7,7,no,1580,1830,7,32,,comprado 29-nov
+2026-12-04,T96-S4,Petri,517914203,100%,sin registro detallado,90,7,7,no,1330,1540,7,29,,comprado 1-dic
+2026-12-04,T96-S4,Kijanowski,518378129,sin registro,sin registro,,7,7,no,1110,1100,6,39,,comprado 2-dic
+2026-12-04,T96-S4,Heinloth,518268771,sin registro,sin registro,,7,7,no,700,810,6,12,,
+2026-12-04,T96-S4,Yangki,518180757,sin registro,sin registro,,7,7,no,720,940,5,30,,
+2026-12-04,T96-S4,MacDonald,518291831,sin registro,sin registro,,7,7,no,700,620,4,37,,
+2026-12-11,T96-S5,Choi,516944810,100%,liga 6-dic IM,90,7,7,no,2220,2380,7,68,S8 (≤1-ene),2.º entrenamiento al 100 % sin subir pese a TSI de PM8
+2026-12-11,T96-S5,Mascort,518365491,100%,liga 6-dic IM,90,8,8,no,2100,2420,6,37,PM9 en S9 (≤8-ene),
+2026-12-11,T96-S5,Lang,517853821,100%,liga 6-dic IM,90,7,7,no,1830,2080,7,39,S8 (≤1-ene),
+2026-12-11,T96-S5,Petri,517914203,100%,amistoso 9-dic IM,90,7,8,si,1540,1830,7,36,PM9 en S11 (≤22-ene),subió en su 2.º entrenamiento al 100 %
+2026-12-11,T96-S5,Sandbo,518249626,100%,amistoso 9-dic IM,90,7,7,no,1240,1380,6,22,S9 (≤8-ene),primer entrenamiento
+2026-12-11,T96-S5,Brunello,518501083,100%,amistoso 9-dic IM,90,7,7,no,1690,1880,6,65,S9 (≤8-ene),primer entrenamiento
+2026-12-11,T96-S5,Cociorvă,518217232,50%,amistoso 9-dic W(TM),90,7,7,no,1620,1770,7,34,S10 completo / S14 parcial,
+2026-12-11,T96-S5,Heinloth,518268771,50%,amistoso 9-dic W(TM),90,7,7,no,810,870,6,19,S9 completo / S11 parcial,
+2026-12-11,T96-S5,Kijanowski,518378129,50%,liga 6-dic W(TM),90,7,7,no,1100,990,4,46,S10 completo / S13 parcial,TSI baja por forma 6→4
+2026-12-11,T96-S5,MacDonald,518291831,50%,liga 6-dic W(TM),90,7,7,no,620,700,5,44,S9 completo / S12 parcial,
+2026-12-11,T96-S5,Yangki,518180757,ninguno,no jugó,0,7,7,no,940,890,5,37,S8 completo / S10 parcial,
