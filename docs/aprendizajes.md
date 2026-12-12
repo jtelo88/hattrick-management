@@ -91,3 +91,12 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - **A21 (balance, 11-dic):** de 9 compras con tesis, las de mejor retorno fueron las pujas de apertura de 1,000–11,000 con TSI alto y sin competencia (Ferrán +43,196 realizado; Petri PM8 por 1,000; Mascort PM8 por 42,000). Las subastas "calientes" con TSI alto se van a 2–4x la mediana. Estrategia de reposición: muchas pujas de apertura baratas en cierres de hora valle, no guerras de puja.
 - **B (venta, 11-dic) — corrección importante:** la especialidad explica gran parte de las medianas altas. PM9+P6 17a: con especialidad 265,000–500,000; sin especialidad 128,000–225,000 (salvo ≤50d: 430,440). PM8+P6 sin especialidad ≈ 100,000–175,000 y casi no cae con la edad (94–96d: 141,000–144,000). Regla: toda proyección se hace con ventas del MISMO estado de especialidad; al comprar, la especialidad vale dinero real.
 - **A22 (dato, 12-dic):** el TSI alto NO garantiza subida inmediata: Choi lleva 2 entrenamientos al 100 % con TSI en rango de PM8 (2,220 → 2,380) y sigue en PM7; Janahi (TSI 2,350) tampoco muestra subida tras cambiar de club. "Cerca de subir" significa 1–4 semanas, no 1–2. Para compras caras, exigir edad ≤65d (margen de 5 entrenamientos) y un perfil que conserve valor si no sube.
+
+## Revisión del 12-dic-2026 (detalle en docs/revision-2026-12-12.md)
+- **A23 (confirmado):** el retorno salió de compras baratas (1,000–11,000) con TSI alto; las de 42,000–73,000 solo han pagado en 1 de 4 hasta ahora.
+- **A24 (confirmado):** 8 subastas perdidas por ≤2,000 con topes en miles redondos. Regla: tope = valor objetivo + 5–10 %, terminado en cifra no redonda (p. ej. 34,700), y autobid puesto pronto (el empate lo gana el más antiguo).
+- **A25 (confirmado):** el perfil con más margen para nosotros es PM7 + Pases 6–7 (PM8+P6 ~120,000 sin especialidad; PM8+P7 ≥167,000). Defensa 6 solo si cuesta ≤11,000. Defensa 7: edad ≤65d.
+- **A26 (confirmado):** proyectar y pujar con ventas del mismo estado de especialidad; con especialidad el mismo jugador vale 1.5–3x.
+- **C7 (confirmado):** usar cada viernes Training → Team training estimation: da la semana tope de subida (peor caso). Regla de compra por edad: edad actual + semanas de la estimación × 7 < 100 días.
+- **C8 (dato):** medio puesto añade 3–4 semanas por nivel; nadie con fecha límite cercana debe estar al 50 %.
+- **Proceso:** hasta el 12-dic no había un registro semanal estructurado de entrenamientos; creado `data/entrenamientos.csv`.
