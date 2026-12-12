@@ -265,3 +265,6 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 
 ## Sáb 12-dic 09:40 HT — Yangki y MacDonald SE QUEDAN (no despedir)
 Transfer Compare: como PM8 valdrían ~13,000–30,000 (Yangki, Technical) y ~12,000–40,000 (MacDonald, D5). Ocupan los dos puestos del 50 % que sobran cada semana (cuadro semanal: 50 % = Cociorvă, Kijanowski, Heinloth, Yangki; MacDonald entra cuando haya hueco o rota con Kijanowski). Son los primeros en ceder puesto si llega alguien mejor. Vender al subir y antes de ~90 días (con ≥97d valen 1,000–2,000).
+
+## Sáb 12-dic 12:20 HT — barrido de mercado y PROPUESTA DE PUJAS (pendiente del sí de Joan por nombre; no pujar antes)
+Joan: comprar infravalorados y, si entra alguno, vender uno nuestro que ya subió (Petri/Mascort) y seguir. Lista en data/auditoria-mercado.csv (8 candidatos, todos con carácter limpio). Topes "valor" propuestos: Spanhaak 23,700 (hoy 22:50) · Hughes 77,000 (dom 23:48) · Sanckon 57,000 (lun 19:18) · Sonsuz 117,000 (lun 20:11) · D'Alfonso 47,000 (lun 22:18) · Nobre 23,700 (mar 09:19) · Kelso 97,000 (mar 09:50) · Lechowicz 57,000 (mar 10:19). Límite propuesto: 2 compras en esta ronda, prioridad a los de Pases 7 (Hughes, Kelso). Competidor visto pujando 1,000 en muchos: N.K. Quaternik (misma estrategia).
