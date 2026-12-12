@@ -276,3 +276,8 @@ La auditoría diaria (19:30 UTC) ahora ALIMENTA la watchlist (ya no es "sin comp
 
 ## Sáb 12-dic 13:30 HT — programa de gangas AJUSTADO por Joan: más cantidad, topes recalibrados
 16 jugadores en `python3 tools/precios.py watch-list`. Topes nuevos por perfil y clase de especialidad (tabla en docs/inteligencia-de-precios.md; tope duro 35,700). En cada cierre verificar carácter (varios "por verificar"); descartar controversial/nasty. Al ganar: decidir reventa directa vs entrenar con la regla del documento y avisar a Joan.
+
+## Sáb 12-dic 12:35 HT — Joan APROBÓ aplicar la estrategia ajustada ("tenme al tanto")
+- Carácter verificado de los 8 nuevos: descartados Wohlwend (nasty) y Falpalà (controversial). Quedan 14 en seguimiento.
+- Informar a Joan: en cada compra (inmediato) y un resumen diario tras el barrido de las 19:30 UTC (cierres del día: precio final vs nuestro tope; nuevos en seguimiento; próximos cierres).
+- El barrido diario SÍ alimenta la watchlist (`watch-add`) con todo lo que pase el filtro; las pujas las hace solo la cadena CAZA.
