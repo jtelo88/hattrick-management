@@ -1,0 +1,89 @@
+fecha,perfil,especialidad,edad_dias,tsi,precio,fuente
+2026-12-10,PM8+P6,si,42,1880,398820,TC Petri 11-dic
+2026-12-09,PM8+P6,no,93,1500,3000,TC Petri 11-dic (forma weak)
+2026-12-09,PM8+P6,no,94,2240,141000,TC Petri 11-dic
+2026-12-08,PM8+P6,no,43,1640,175000,TC Petri 11-dic
+2026-12-07,PM8+P6,si,102,1530,100980,TC Petri 11-dic
+2026-12-07,PM8+P6,no,64,1610,88000,TC Petri 11-dic
+2026-12-07,PM8+P6,no,51,1600,120000,TC Petri 11-dic
+2026-12-05,PM8+P6,si,86,950,125000,TC Petri 11-dic
+2026-12-03,PM8+P6,no,49,1720,100000,TC Petri 11-dic
+2026-12-03,PM8+P6,no,96,2020,144000,TC Petri 11-dic
+2026-12-10,PM9+P6,si,84,3510,455000,TC Groppo 11-dic
+2026-12-10,PM9+P6,si,90,2740,265000,TC Groppo 11-dic
+2026-12-09,PM9+P6,no,86,3900,128000,TC Groppo 11-dic
+2026-12-08,PM9+P6,si,79,3960,365000,TC Groppo 11-dic
+2026-12-08,PM9+P6,no,93,3900,225000,TC Groppo 11-dic
+2026-12-07,PM9+P6,no,79,3600,199000,TC Groppo 11-dic
+2026-11-30,PM9+P6,si,108,3110,350000,TC Groppo 11-dic
+2026-11-29,PM9+P6,si,57,3140,387000,TC Groppo 11-dic
+2026-11-29,PM9+P6,si,109,3670,500000,TC Groppo 11-dic
+2026-11-23,PM9+P6,no,49,3650,430440,TC Groppo 11-dic
+2026-12-07,PM7+D7,no,33,1750,61000,TC Janahi 8-dic
+2026-12-07,PM7+D7,si,58,1770,46000,TC Janahi 8-dic
+2026-12-07,PM7+D7,si,34,1250,173000,TC Janahi 8-dic
+2026-12-07,PM7+D7,no,34,830,158000,TC Janahi 8-dic (especialidad no anotada)
+2026-12-07,PM7+D7,si,73,1800,112200,TC Janahi 8-dic
+2026-12-07,PM7+D7,si,65,1880,238680,TC Janahi 8-dic
+2026-12-06,PM7+D7,si,52,1650,210000,TC Janahi 8-dic (Sonsuz)
+2026-12-06,PM7+D7,si,41,1670,450000,TC Janahi 8-dic
+2026-12-05,PM7+D7,si,83,1270,76500,TC Janahi 8-dic
+2026-12-04,PM7+D7,si,91,1490,77000,TC Janahi 8-dic
+2026-12-09,PM7+D7,no,79,2350,80580,Janahi venta real
+2026-11-28,PM8+D7,si,95,2640,112200,base-de-precios
+2026-11-28,PM8+D7,si,104,3450,350000,base-de-precios
+2026-11-28,PM8+D7,no,77,2370,235000,base-de-precios
+2026-11-28,PM8+D7,si,44,3150,1190000,base-de-precios
+2026-11-28,PM8+D7,si,109,4480,357000,base-de-precios
+2026-11-28,PM8+D7,no,73,2420,153000,base-de-precios
+2026-11-28,PM8+D7,no,36,3350,462060,base-de-precios
+2026-11-28,PM8+D7,no,87,2230,260000,base-de-precios
+2026-11-28,PM8+D7,no,84,2230,300000,base-de-precios
+2026-11-28,PM8+D7,no,62,2180,248000,base-de-precios
+2026-12-07,PM8+P7,no,59,0,745000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,44,0,300000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,111,0,495000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,80,0,320000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,73,0,225000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,107,0,167280,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,55,0,743000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,83,0,169000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,68,0,185000,base-de-precios (especialidad no anotada)
+2026-12-07,PM8+P7,no,28,0,306000,base-de-precios (especialidad no anotada)
+2026-12-06,PM8+D6,si,70,1540,63240,Ferrán venta propia
+2026-12-11,PM8+D5,no,49,2050,42000,TC Phatummas 12-dic
+2026-12-10,PM8+D5,si,51,2080,289000,TC Phatummas 12-dic
+2026-12-10,PM8+D5,no,75,1670,12000,TC Phatummas 12-dic
+2026-12-10,PM8+D5,si,75,1400,24500,TC Phatummas 12-dic
+2026-12-09,PM8+D5,no,83,1740,67900,TC Phatummas 12-dic
+2026-12-08,PM8+D5,si,60,1490,83000,TC Phatummas 12-dic
+2026-12-08,PM8+D5,no,64,1520,2000,TC Phatummas 12-dic
+2026-12-07,PM8+D5,si,27,1290,77000,TC Phatummas 12-dic
+2026-12-07,PM8+D5,no,89,1880,21000,TC Phatummas 12-dic
+2026-12-06,PM8+D5,si,75,1260,68000,TC Phatummas 12-dic
+2026-12-10,PM8,no,73,1350,19000,TC Tóth 12-dic
+2026-12-09,PM8,si,77,1200,7000,TC Tóth 12-dic
+2026-12-09,PM8,no,71,1410,1000,TC Tóth 12-dic (forma poor)
+2026-12-09,PM8,si,30,770,51000,TC Tóth 12-dic
+2026-12-09,PM8,si,97,960,1000,TC Tóth 12-dic
+2026-12-09,PM8,si,102,1300,2000,TC Tóth 12-dic
+2026-12-08,PM8,si,60,940,26000,TC Tóth 12-dic
+2026-12-08,PM8,si,66,980,30000,TC Tóth 12-dic
+2026-12-08,PM8,si,80,1310,5000,TC Tóth 12-dic
+2026-12-08,PM8,si,67,1140,54000,TC Tóth 12-dic
+2026-12-07,PM7+D6,si,88,1470,2000,TC Huurdeman 8-dic
+2026-12-07,PM7+D6,si,33,850,125000,TC Huurdeman 8-dic
+2026-12-07,PM7+D6,si,28,960,125000,TC Huurdeman 8-dic
+2026-12-07,PM7+D6,si,72,920,2000,TC Huurdeman 8-dic
+2026-12-06,PM7+D6,si,55,1070,4000,TC Huurdeman 8-dic
+2026-12-06,PM7+D6,si,44,1190,15000,TC Huurdeman 8-dic
+2026-12-06,PM7+D6,si,33,1040,26000,TC Huurdeman 8-dic
+2026-12-05,PM7+D6,no,47,1320,2000,TC Huurdeman 8-dic
+2026-12-05,PM7+D6,no,28,1620,1000,TC Huurdeman 8-dic (Cociorvă)
+2026-12-09,PM7+D6,si,50,1720,56001,Huurdeman venta real
+2026-12-08,PM7+P6,si,41,1700,76000,Hera venta real
+2026-12-01,PM7+P6,no,37,1350,28000,Sigdel venta real
+2026-12-03,PM7+P6,no,34,1020,34000,Carmi venta real
+2026-12-01,PM7+P6,no,26,1330,1000,Petri compra propia
+2026-11-30,PM7+P7,no,45,2390,77000,Jula venta real
+2026-12-04,PM7+P7,no,62,1920,69000,Savinen venta real

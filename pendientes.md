@@ -268,3 +268,8 @@ Transfer Compare: como PM8 valdrían ~13,000–30,000 (Yangki, Technical) y ~12,
 
 ## Sáb 12-dic 12:20 HT — barrido de mercado y PROPUESTA DE PUJAS (pendiente del sí de Joan por nombre; no pujar antes)
 Joan: comprar infravalorados y, si entra alguno, vender uno nuestro que ya subió (Petri/Mascort) y seguir. Lista en data/auditoria-mercado.csv (8 candidatos, todos con carácter limpio). Topes "valor" propuestos: Spanhaak 23,700 (hoy 22:50) · Hughes 77,000 (dom 23:48) · Sanckon 57,000 (lun 19:18) · Sonsuz 117,000 (lun 20:11) · D'Alfonso 47,000 (lun 22:18) · Nobre 23,700 (mar 09:19) · Kelso 97,000 (mar 09:50) · Lechowicz 57,000 (mar 10:19). Límite propuesto: 2 compras en esta ronda, prioridad a los de Pases 7 (Hughes, Kelso). Competidor visto pujando 1,000 en muchos: N.K. Quaternik (misma estrategia).
+
+## ✅ Sáb 12-dic 12:50 HT — PROGRAMA DE GANGAS APROBADO E IMPLEMENTADO (sustituye "compras en pausa")
+Reglas en docs/inteligencia-de-precios.md (tope por jugador con `python3 tools/precios.py tope`, tope duro 35,700; puja manual tardía; máx. 2 comprados sin puesto; caja ≥100,000; plantilla ≤30). SOLO BARATOS: nada por encima de 35,700 sin sí de Joan por nombre. Lista viva: `python3 tools/precios.py watch-list` (data/watchlist.csv).
+Cierres en seguimiento: Spanhaak hoy 22:50 (tope 13,700) · Hughes dom 23:48 (33,700; salida 15,000) · Sanckon lun 14 19:18 (21,700) · Sonsuz lun 14 20:11 (24,700) · D'Alfonso lun 14 22:18 (19,700) · Nobre mar 15 09:19 (13,700) · Kelso mar 15 09:50 (33,700) · Lechowicz mar 15 10:19 (21,700).
+La auditoría diaria (19:30 UTC) ahora ALIMENTA la watchlist (ya no es "sin comprar").
