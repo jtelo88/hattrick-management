@@ -25,11 +25,22 @@ WATCH_COLS = ["player_id","nombre","perfil","esp","edad_dias","tsi","cierre_ht",
 COMISION = 0.87          # lo que queda al vender (aprox.)
 FRACCION_GANGA = 0.25    # pagar como mucho el 25 % del neto conservador al subir
 TOPE_DURO = 35700        # nunca más que esto en el programa de gangas
-MINIMOS = {"PM7+P7": 33700, "PM7+P6": 23700, "PM7+D7": 31700, "PM7+D6": 11700}
+# Topes calibrados el 12-dic con la distribución real de cierres de perfiles baratos
+# (1k,1k,7k,11k,11k,13k,14k,16k,16k,17k,24k,28k,29k,34k,56k,76k): un tope de 13,700 ganaba ~35 %,
+# 17,700 ~60 %, 29,700 ~80 %. Clases de especialidad: no / si (Unpredictable, Head, Quick, Support) /
+# premium (Powerful, Technical: son las que el mercado paga más).
+TOPES = {
+    ("PM7+D6", "no"): 17700, ("PM7+D6", "si"): 19700, ("PM7+D6", "premium"): 27700,
+    ("PM7+P6", "no"): 29700, ("PM7+P6", "si"): 33700, ("PM7+P6", "premium"): 35700,
+    ("PM7+P7", "no"): 33700, ("PM7+P7", "si"): 35700, ("PM7+P7", "premium"): 35700,
+    ("PM7+D7", "no"): 33700, ("PM7+D7", "si"): 35700, ("PM7+D7", "premium"): 35700,
+}
+MAX_FRACCION = 0.40      # control: el tope nunca supera el 40 % del neto conservador al subir
 SIGUIENTE = {"PM7+P6": "PM8+P6", "PM7+P7": "PM8+P7", "PM7+D7": "PM8+D7", "PM7+D6": "PM8+D6",
              "PM7+D5": "PM8+D5", "PM7": "PM8", "PM8+P6": "PM9+P6"}
 
 def comps(perfil, esp=None, edad=None, ventana=25):
+    if esp == "premium": esp = "si"
     out = []
     with open(COMPS, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
@@ -54,16 +65,16 @@ def valor(perfil, esp, edad):
     return stats(comps(perfil)), "muy pocas ventas (dato muy débil)"
 
 def tope(perfil, esp, edad):
+    """Tope de ganga: tabla calibrada, limitada al 40 % del neto conservador al subir y al tope duro."""
     sig = SIGUIENTE.get(perfil)
     if not sig: return None
-    s, nota = valor(sig, esp, min(edad + 30, 105))   # se vende ~4 semanas después
-    if not s: return None
-    neto = int(s["p25"] * COMISION)
-    base = int(neto * FRACCION_GANGA)
-    piso = MINIMOS.get(perfil, 5700)
-    if esp == "si": piso = int(piso * 1.5)
-    t = min(TOPE_DURO, max(min(base, piso), 1700))
-    t = t - (t % 1000) + 700 if t >= 1700 else t     # cifra no redonda
+    esp_c = "si" if esp == "premium" else esp
+    s, nota = valor(sig, esp_c, min(edad + 30, 105))   # se vende ~4 semanas después
+    t = TOPES.get((perfil, esp), 5700)
+    neto = int(s["p25"] * COMISION) if s else 0
+    if s and s["n"] >= 3:
+        lim = int(neto * MAX_FRACCION); lim = lim - (lim % 1000) + 700
+        t = min(t, max(lim, 5700))
     return {"perfil_salida": sig, "ventas": s, "base": nota, "neto_p25": neto, "tope_ganga": min(t, TOPE_DURO)}
 
 def read_watch():
@@ -77,10 +88,10 @@ def write_watch(rows):
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("valor", "tope"):
-        p = sub.add_parser(name); p.add_argument("--perfil", required=True); p.add_argument("--esp", choices=["si","no"], default="no"); p.add_argument("--edad", type=int, default=60)
+        p = sub.add_parser(name); p.add_argument("--perfil", required=True); p.add_argument("--esp", choices=["si","no","premium"], default="no"); p.add_argument("--edad", type=int, default=60)
     p = sub.add_parser("watch-add")
     for a in ("id","nombre","perfil","cierre"): p.add_argument("--"+a, required=True)
-    p.add_argument("--esp", choices=["si","no"], default="no"); p.add_argument("--edad", type=int, required=True); p.add_argument("--tsi", type=int, default=0); p.add_argument("--nota", default="")
+    p.add_argument("--esp", choices=["si","no","premium"], default="no"); p.add_argument("--edad", type=int, required=True); p.add_argument("--tsi", type=int, default=0); p.add_argument("--nota", default="")
     sub.add_parser("watch-list")
     p = sub.add_parser("watch-close"); p.add_argument("--id", required=True); p.add_argument("--precio", type=int, required=True); p.add_argument("--ganador", default=""); p.add_argument("--nuestro", type=int, default=0); p.add_argument("--nota", default="")
     p = sub.add_parser("comp-add")

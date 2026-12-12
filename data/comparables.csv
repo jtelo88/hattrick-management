@@ -87,3 +87,39 @@ fecha,perfil,especialidad,edad_dias,tsi,precio,fuente
 2026-12-01,PM7+P6,no,26,1330,1000,Petri compra propia
 2026-11-30,PM7+P7,no,45,2390,77000,Jula venta real
 2026-12-04,PM7+P7,no,62,1920,69000,Savinen venta real
+2026-12-12,PM7+P6,si,35,900,58000,TC Sanckon/Lechowicz 12-dic (Technical)
+2026-12-12,PM7+P6,si,108,1290,10000,TC Sanckon 12-dic (Technical)
+2026-12-12,PM7+P6,si,88,2210,43000,TC Sanckon 12-dic (Powerful)
+2026-12-12,PM7+P6,si,37,1710,150000,TC Sanckon 12-dic (Powerful; W5)
+2026-12-12,PM7+P6,si,94,2060,111000,TC Sanckon 12-dic (Powerful; W5)
+2026-12-12,PM7+P6,no,53,1930,1000,TC Sanckon 12-dic (W5)
+2026-12-12,PM7+P6,no,103,1730,30000,TC Sanckon 12-dic (W5)
+2026-12-12,PM7+P6,si,42,1380,129000,TC Sanckon 12-dic (Technical)
+2026-12-12,PM7+P6,no,31,1990,14001,TC Sanckon 12-dic (W5)
+2026-12-12,PM7+P6,no,106,1920,1000,TC Sanckon 12-dic (W5)
+2026-12-12,PM7+P6,no,96,670,1000,TC Lechowicz 12-dic
+2026-12-12,PM7+P6,si,77,990,31000,TC Lechowicz 12-dic (Powerful)
+2026-12-12,PM7+P6,si,100,1310,1000,TC Lechowicz 12-dic (Quick)
+2026-12-12,PM7+P6,si,88,980,5000,TC Lechowicz 12-dic (Unpredictable)
+2026-12-12,PM7+P6,no,55,960,3000,TC Lechowicz 12-dic
+2026-12-12,PM7+P6,si,41,840,19000,TC Lechowicz 12-dic (Head)
+2026-12-12,PM7+P7,si,99,1360,60000,TC Kelso 12-dic (Head)
+2026-12-12,PM7+P7,no,95,1560,4000,TC Kelso 12-dic
+2026-12-12,PM7+P7,si,55,1540,76500,TC Kelso 12-dic (Technical)
+2026-12-12,PM7+P7,no,72,2020,26000,TC Kelso 12-dic
+2026-12-12,PM7+P7,no,60,1880,6000,TC Kelso 12-dic
+2026-12-12,PM7+P7,si,100,1940,89760,TC Kelso 12-dic (Unpredictable)
+2026-12-12,PM7+P7,si,29,1540,204000,TC Kelso 12-dic (Technical)
+2026-12-12,PM7+P7,si,94,1680,51000,TC Kelso 12-dic (Head)
+2026-12-12,PM7+P7,si,102,2390,192000,TC Kelso 12-dic (Technical)
+2026-12-12,PM7+P7,si,54,1690,238000,TC Kelso 12-dic (Head)
+2026-12-12,PM7+D6,no,67,1110,3000,TC Nobre 12-dic
+2026-12-12,PM7+D6,si,86,1190,15000,TC Nobre 12-dic (Head)
+2026-12-12,PM7+D6,si,97,1610,129500,TC Nobre 12-dic (Powerful)
+2026-12-12,PM7+D6,si,36,890,1000,TC Nobre 12-dic (Head)
+2026-12-12,PM7+D6,no,30,860,1000,TC Nobre 12-dic
+2026-12-12,PM7+D6,si,68,1130,33000,TC Nobre 12-dic (Unpredictable)
+2026-12-12,PM7+D6,si,57,1760,89000,TC Nobre 12-dic (Powerful)
+2026-12-12,PM7+D6,si,26,1230,122222,TC Nobre 12-dic (Powerful)
+2026-12-12,PM7+D6,no,59,1100,14000,TC Nobre 12-dic
+2026-12-12,PM7+D6,no,63,1380,1000,TC Nobre 12-dic

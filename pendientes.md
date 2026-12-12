@@ -273,3 +273,6 @@ Joan: comprar infravalorados y, si entra alguno, vender uno nuestro que ya subi�
 Reglas en docs/inteligencia-de-precios.md (tope por jugador con `python3 tools/precios.py tope`, tope duro 35,700; puja manual tardía; máx. 2 comprados sin puesto; caja ≥100,000; plantilla ≤30). SOLO BARATOS: nada por encima de 35,700 sin sí de Joan por nombre. Lista viva: `python3 tools/precios.py watch-list` (data/watchlist.csv).
 Cierres en seguimiento: Spanhaak hoy 22:50 (tope 13,700) · Hughes dom 23:48 (33,700; salida 15,000) · Sanckon lun 14 19:18 (21,700) · Sonsuz lun 14 20:11 (24,700) · D'Alfonso lun 14 22:18 (19,700) · Nobre mar 15 09:19 (13,700) · Kelso mar 15 09:50 (33,700) · Lechowicz mar 15 10:19 (21,700).
 La auditoría diaria (19:30 UTC) ahora ALIMENTA la watchlist (ya no es "sin comprar").
+
+## Sáb 12-dic 13:30 HT — programa de gangas AJUSTADO por Joan: más cantidad, topes recalibrados
+16 jugadores en `python3 tools/precios.py watch-list`. Topes nuevos por perfil y clase de especialidad (tabla en docs/inteligencia-de-precios.md; tope duro 35,700). En cada cierre verificar carácter (varios "por verificar"); descartar controversial/nasty. Al ganar: decidir reventa directa vs entrenar con la regla del documento y avisar a Joan.

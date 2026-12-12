@@ -31,3 +31,30 @@ Aprobado por Joan el 12-dic: "enfócate solo en los jugadores baratos… hacerle
 - Los topes se apoyan en pocas ventas por perfil (3–10); mejoran con cada cierre registrado.
 - Si la sesión de Hattrick se cae o el panel del navegador está cerrado, no se puede pujar: se pierde ese cierre.
 - Un disparador puede quedar esperando aprobación de la app si una acción la requiere.
+
+## Ajuste 12-dic 13:30 HT (pedido de Joan): más cantidad y topes que sí cierran
+- **Cantidad:** se puja por TODOS los que pasen el filtro y cuesten ≤ tope, no solo por los mejores. Barrido con filtro de precio (≤20,000 al momento de mirar).
+- **Topes recalibrados con la distribución real de cierres** de perfiles baratos (1k,1k,7k,11k,11k,13k,14k,16k,16k,17k,24k,28k,29k,34k,56k,76k): un tope de 13,700 habría ganado ~35 %; 17,700 ~60 %; 29,700 ~80 %. Perder por 1,000–2,000 es el peor resultado, así que el tope se pone justo por encima del racimo donde cierran.
+
+| Perfil | Sin especialidad | Unpredictable / Head / Quick | Powerful / Technical |
+|---|---|---|---|
+| PM7 + Defensa 6 | 17,700 | 19,700 | 27,700 |
+| PM7 + Pases 6 | 29,700 | 33,700 | 35,700 |
+| PM7 + Pases 7 | 33,700 | 35,700 | 35,700 |
+| PM7 + Defensa 7 | 33,700 | 35,700 | 35,700 |
+Tope duro 35,700. Control: nunca más del 40 % del neto conservador al subir.
+
+## Dos salidas por jugador comprado
+| Perfil | Reventa HOY tal cual (misma especialidad, ≤70 d) | Venta AL SUBIR a PM8 |
+|---|---|---|
+| Pases 6 sin especialidad | 1,000–34,000 (mediana ~8,500) | ~100,000–120,000 |
+| Pases 6 con especialidad | 19,000–150,000 (mediana ~76,000) | 100,000–400,000 |
+| Pases 7 sin especialidad | 6,000–77,000 (mediana ~47,000) | ≥167,000 |
+| Pases 7 con especialidad | 76,500–238,000 | ≥167,000 (pocas ventas con especialidad anotada) |
+| Defensa 6 sin especialidad | 1,000–14,000 (mediana ~1,500) | 63,000–100,000 |
+| Defensa 6 con especialidad | 1,000–125,000 (mediana ~33,000; Powerful 89,000–129,500) | 63,000–100,000 o más |
+| Defensa 7 sin especialidad | 61,000–158,000 | 153,000–300,000 |
+| Defensa 7 con especialidad | 46,000–450,000 (mediana ~190,000) | 112,000–357,000 |
+- **Compra-venta directa (sin entrenar)**: tiene sentido en los perfiles CON especialidad (sobre todo Powerful y Technical) y en Defensa 7: lo comprado en ≤35,700 se revende tal cual por encima. Se relista para cerrar en hora pico 3 días después; cuesta 1,000 de listado y ~15 % de comisión.
+- **Entrenar y vender**: obligatorio en los que no tienen especialidad (su reventa tal cual es casi nula).
+- Regla de decisión al ganar uno: si reventa tal cual (percentil 25) × 0.85 − 1,000 ≥ 2 × lo pagado y no hay puesto libre → reventa directa; si hay puesto → entrenar.
