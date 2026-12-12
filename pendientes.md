@@ -281,3 +281,6 @@ La auditoría diaria (19:30 UTC) ahora ALIMENTA la watchlist (ya no es "sin comp
 - Carácter verificado de los 8 nuevos: descartados Wohlwend (nasty) y Falpalà (controversial). Quedan 14 en seguimiento.
 - Informar a Joan: en cada compra (inmediato) y un resumen diario tras el barrido de las 19:30 UTC (cierres del día: precio final vs nuestro tope; nuevos en seguimiento; próximos cierres).
 - El barrido diario SÍ alimenta la watchlist (`watch-add`) con todo lo que pase el filtro; las pujas las hace solo la cadena CAZA.
+
+## Sáb 12-dic 20:35 HT — barrido diario
+Nuevos en seguimiento: Köhle (P6, 29,700), Requesens (P6, 29,700), Dawit Yarfo (D6 Head, 19,700). Descartados por carácter: Riveros, Díaz (controversial). Lazić y Groene siguen excluidos (controversial). 17 en seguimiento. Caja 143,770. Sin cierres aún hoy (Spanhaak 22:50 HT, tarea CAZA 21:40 UTC). Próximo barrido 13-dic 20:10 UTC.
