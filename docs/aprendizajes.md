@@ -100,3 +100,4 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - **C7 (confirmado):** usar cada viernes Training → Team training estimation: da la semana tope de subida (peor caso). Regla de compra por edad: edad actual + semanas de la estimación × 7 < 100 días.
 - **C8 (dato):** medio puesto añade 3–4 semanas por nivel; nadie con fecha límite cercana debe estar al 50 %.
 - **Proceso:** hasta el 12-dic no había un registro semanal estructurado de entrenamientos; creado `data/entrenamientos.csv`.
+- **A27 (dato, 12-dic):** hasta un PM8 "pelado" vale algo si se vende antes de ~90 días: mono PM8 mediana 13,000 (con especialidad 26,000–54,000); PM8+D5 sin especialidad ~21,000. Con ≥97 días cae a 1,000–2,000. No despedir aprendices PM7 que caben en un puesto libre del 50 %: rinden +10,000–25,000 por un sueldo de ~400/sem. Error mío: propuse despedirlos sin mirar Transfer Compare del perfil ya subido.

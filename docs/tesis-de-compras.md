@@ -94,6 +94,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Estado: candidato a salir cuando entre un reemplazo.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje provisional: un PM7 sin secundaria 6 no tiene reventa.
 - **Bitácora 8-dic:** queda sin entrenar esta semana (último en TSI útil). Confirmado como candidato a salir cuando entre la próxima compra (con confirmación de Joan).
+- **Bitácora 12-dic (Transfer Compare):** PM8 sin secundarias, 17a ≥25d: mediana 13,000, promedio 19,600; con especialidad y 60–77d: 26,000 · 30,000 · 54,000 (Quick), 7,000 · 5,000 (Powerful); con ≥97d: 1,000–2,000. Yangki (Technical) llegaría a PM8 a más tardar el 15-ene (~71d) al 50 %. Expectativa REVISADA: 13,000–30,000 (antes ~1,000). SE QUEDA entrenando en un puesto del 50 % libre; vender en cuanto suba y siempre antes de ~90d. Primero en salir si otro necesita el puesto.
 
 ### Willie MacDonald — comprado 27-nov-2026 por 1,000 (50%)
 - Perfil: PM7, defensa 5, 17a30d al comprar, TSI 700 (620 hoy, forma 4).
@@ -102,6 +103,7 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 - Estado: candidato a salir cuando entre un reemplazo.
 - Resultado: _pendiente_ · ¿Acertamos?: _pendiente_ · Aprendizaje provisional: igual que Yangki.
 - **Bitácora 8-dic:** error de asignación: usó un 50 % el domingo con TSI 620. Desde la próxima semana cede el puesto. Candidato a salir (con confirmación de Joan).
+- **Bitácora 12-dic (Transfer Compare):** PM8 + Defensa 5, 17a ≥25d: mediana 54,950 (con especialidades); SIN especialidad: 49d 42,000 · 64d 2,000 · 75d 12,000 · 83d 67,900 · 89d 21,000 → ~21,000. MacDonald llegaría a PM8 a más tardar el 29-ene (~93d) al 50 %. Expectativa REVISADA: 12,000–40,000 (antes ~1,000). SE QUEDA en un puesto del 50 % libre; margen de edad muy justo: si puede tener semanas al 100 %, mejor.
 
 ### Bardo Algeier — comprado en nov-2026 por 1,000
 - Perfil: PM6, pases 5, 17a.

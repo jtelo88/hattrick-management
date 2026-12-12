@@ -262,3 +262,6 @@ Sesión recuperada: host **www82**, pestaña de fondo **tab-1**. Caja **137,675*
 - Estimación del juego (peor caso): Choi y Lang suben a más tardar el 1-ene; Brunello y Sandbo el 8-ene; Mascort PM9 el 8-ene; Petri PM9 el 22-ene. Kijanowski NO llega a tiempo al 50 % → darle puesto completo cuando se libere uno o venderlo.
 - PROPUESTO (pendiente de sí de Joan): programa de pujas baratas (`docs/plan-pujas-baratas.md`) y despido de Yangki y MacDonald para abrir sitio.
 - AUDITORÍA DE MERCADO aprobada como revisión SIN COMPRAR: barrido diario → `data/auditoria-mercado.csv` (no pujar por nadie).
+
+## Sáb 12-dic 09:40 HT — Yangki y MacDonald SE QUEDAN (no despedir)
+Transfer Compare: como PM8 valdrían ~13,000–30,000 (Yangki, Technical) y ~12,000–40,000 (MacDonald, D5). Ocupan los dos puestos del 50 % que sobran cada semana (cuadro semanal: 50 % = Cociorvă, Kijanowski, Heinloth, Yangki; MacDonald entra cuando haya hueco o rota con Kijanowski). Son los primeros en ceder puesto si llega alguien mejor. Vender al subir y antes de ~90 días (con ≥97d valen 1,000–2,000).
