@@ -54,3 +54,12 @@
 - Tarifa por listar jugador: 1,000. Cancelación posible solo 10 minutos.
 - Hattrick puede devolver 503 unos minutos; reintentar a los 20 min.
 - La cabecera muestra "N online"; registrarlo en `data/trafico.csv` en cada visita.
+
+## Reglas de la casa sobre automatización — VERIFICADO 13-dic-2026 [oficial]
+Fuente: https://www.hattrick.org/en-us/Help/Rules/HRBeh.aspx (leído vía resumen de WebFetch, copia del 12-dic; no vi el texto completo).
+- Prohíbe crear, usar o distribuir aplicaciones que automaticen partes del juego, salvo autorización de los desarrolladores.
+- Prohíbe "escanear" el sitio. El acceso permitido es por navegador o por aplicación aprobada CHPP.
+- Prohíbe dejar que amigos o familiares entren a la cuenta.
+- Sanción: quien rompa las reglas puede ser baneado de inmediato; los GM deciden.
+- No menciona la compra-venta rápida (day trading); sí prohíbe comprar a amigos a precios inflados.
+Consecuencia: las pujas programadas y los barridos caen dentro de lo que la regla describe. El riesgo de baneo deja de ser "no verificado" y pasa a ser real. Claude NO aplica técnicas para disfrazar la automatización como humana (tiempos aleatorios para evadir detección, etc.); sí mantiene volumen bajo. Decisión de Joan pendiente (ver docs/propuesta-base-de-mercado.md).

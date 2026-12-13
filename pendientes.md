@@ -315,3 +315,7 @@ Host **www87**; pestaña de fondo **tab-3** (tab-2 es la de Joan). PG recreado e
 
 ## Dom 13-dic 18:40 HT — lotería Ferrán: aprobada SOLO EN PAPEL
 Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen quedan en data/watchlist.csv con estado `loteria-papel` (tope teórico 7,700, sin pujar): anotar precio final y seguir si suben o se relistan. Joan pidió además un sistema de monitoreo/base de datos de mercado: propuesta enviada, PENDIENTE de su aprobación antes de implementar.
+
+## Dom 13-dic 19:00 HT — REGLA VERIFICADA + propuesta de base de mercado (PENDIENTE de Joan)
+- Reglas de la casa (HRBeh): prohíben automatizar partes del juego y escanear el sitio; baneo posible. Ver docs/operacion.md. Claude no disfraza la automatización como humana.
+- Propuesta en docs/propuesta-base-de-mercado.md. NO implementar hasta que Joan elija: (1) pedir autorización, (2) versión ligera, (3) versión completa.
