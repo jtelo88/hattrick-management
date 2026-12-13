@@ -330,3 +330,5 @@ Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen queda
 - La búsqueda solo cubre 16–20 h → barridos cada ~8 h (3 al día); cierres máx. 10/día con precio visto ≤60,000.
 - Joan ENVIÓ el mensaje de autorización a Hattrick por correo (13-dic). Esperar respuesta; si dicen que no, se detiene todo.
 - Sin candidatos nuevos para la watchlist en este barrido (Vandomme D6 sin especialidad 59 d a 15,000: descartado por valor).
+
+## Dom 13-dic 21:15 HT — Joan APROBÓ pujar por Heuss hasta 33,700 (estado seguimiento). Tarea de cierre 21:52 UTC.
