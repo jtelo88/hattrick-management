@@ -324,3 +324,9 @@ Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen queda
 - Joan aprobó opción 2 (versión ligera) + opción 1 en paralelo. Hecho: docs/procedimiento-mercado.md (único procedimiento vigente), tools/mercado.py, tools/navegador-scripts.md, tarea "Barrido de mercado (2 al día)" actualizada. Borrador de autorización en docs/mensaje-autorizacion-hattrick.md (lo envía Joan).
 - Regla de Joan sobre reventa: NO listar al comprar; listar en ventana de tráfico alto (19:00–22:00 HT) porque la subasta dura 72 h exactas.
 - Sesión: Hattrick se quedó colgado ~20:35 HT y a las 20:45 HT pedía login (www87). Avisado a Joan a las 21:05 HT; NO repetir. Pendiente al volver: recrear scripts (tools/navegador-scripts.md), leer temporada/semana, primer barrido con ingest. En riesgo: puja Hughes 23:48 HT (tope 15,700).
+
+## Dom 13-dic 21:20 HT — sesión restaurada (www88, pestaña de fondo tab-4); PRIMER BARRIDO en la base
+- Scripts recreados en tab-4. Temporada 96, semana 5. 138 subastas cargadas en data/mercado-subastas.csv.
+- La búsqueda solo cubre 16–20 h → barridos cada ~8 h (3 al día); cierres máx. 10/día con precio visto ≤60,000.
+- Joan ENVIÓ el mensaje de autorización a Hattrick por correo (13-dic). Esperar respuesta; si dicen que no, se detiene todo.
+- Sin candidatos nuevos para la watchlist en este barrido (Vandomme D6 sin especialidad 59 d a 15,000: descartado por valor).

@@ -3,7 +3,7 @@
 
 Procedimiento: docs/procedimiento-mercado.md. Uso:
   mercado.py ingest --visto "2026-12-13 21:10" --temporada 93 --semana 5 [--conectados N] < filas.json
-      filas.json = lista JSON que devuelve el script ROWS del navegador (una cadena por jugador):
+      entrada = lista JSON o texto plano, una fila por línea, como la devuelve el script ROWS2 del navegador:
       id|nombre|edad_dias|tsi|sueldo|exp|lid|forma|res|po|de|ju|la|pa|an|bp|especialidad|cierre "MM-DD-YYYY HH:MM"|precio|postor
   mercado.py pendientes [--solo-clases]      subastas vencidas sin precio final
   mercado.py close --id ID --precio N --comprador "X" [--cierre "AAAA-MM-DD HH:MM"]
@@ -56,7 +56,9 @@ def clase(r):
 
 
 def cmd_ingest(a):
-    filas = json.load(sys.stdin)
+    txt = sys.stdin.read().strip()
+    # Acepta una lista JSON o texto plano con una fila por línea (salida de ROWS2 unida con saltos de línea)
+    filas = json.load(__import__("io").StringIO(txt)) if txt.startswith("[") else [l for l in txt.splitlines() if l.strip()]
     rows = leer()
     idx = {(r["player_id"], r["cierre_ht"]): r for r in rows}
     nuevos = act = 0
@@ -95,6 +97,8 @@ def cmd_pendientes(a):
             continue
         cl = clase(r)
         if a.solo_clases and cl == "I":
+            continue
+        if a.max_visto and num(r["precio_visto"]) > a.max_visto:
             continue
         print(f'{r["player_id"]} | {r["nombre"]:<16} | {cl:<2} | {r["cierre_ht"]} | visto {r["precio_visto"]}')
 
@@ -150,6 +154,7 @@ def main():
     p = sub.add_parser("ingest"); p.add_argument("--visto", required=True); p.add_argument("--temporada", default="")
     p.add_argument("--semana", default=""); p.add_argument("--conectados", default=""); p.set_defaults(f=cmd_ingest)
     p = sub.add_parser("pendientes"); p.add_argument("--solo-clases", action="store_true")
+    p.add_argument("--max-visto", type=int, default=0, help="omitir subastas cuyo último precio visto supere este valor")
     p.add_argument("--ahora", help="hora HT actual AAAA-MM-DD HH:MM (por defecto UTC)"); p.set_defaults(f=cmd_pendientes)
     p = sub.add_parser("close"); p.add_argument("--id", required=True); p.add_argument("--precio", required=True)
     p.add_argument("--comprador", default=""); p.add_argument("--cierre"); p.add_argument("--nota", default="")

@@ -7,7 +7,8 @@ Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO proc
 - Solo medio campo: 17 años con Jugadas 7–8.
 - Programa de compras: tope de la herramienta, tope duro 35,700, máximo 2 comprados sin puesto, caja ≥100,000, plantilla ≤30, carácter limpio (ni controversial ni nasty).
 
-## 1. Barrido (2 al día: ~08:00 y ~20:00 UTC)
+## 1. Barrido (3 al día, cada ~8 h: ~04:00, ~12:00 y ~20:00 UTC)
+Motivo: la búsqueda devuelve como máximo 75 resultados ordenados por cierre, que cubren solo 16–20 h de subastas (medido el 13-dic); con 2 barridos se escaparían cierres.
 1. tabs_context → host actual y pestaña de fondo. Si los scripts no están en sessionStorage, recrearlos desde tools/navegador-scripts.md.
 2. Leer temporada y semana (página de la serie) y conectados.
 3. Búsqueda A: 17 años, 0–111 días, Jugadas 7–8, Pases 6–8. Búsqueda B: igual con Defensa 6–8. Sin TSI mínimo ni precio máximo. Leer las páginas de resultados (máx. 3 por búsqueda) con ROWS2.
@@ -16,8 +17,8 @@ Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO proc
 6. commit + push.
 
 ## 2. Cierres (una vez al día, en el barrido de la tarde)
-1. `python3 tools/mercado.py pendientes --solo-clases --ahora "HORA HT"` → subastas vencidas de clase A/B/B- sin precio final.
-2. Para cada una (máx. 15 por día, las más recientes primero): ficha → CL → TH → `mercado.py close --id … --precio … --comprador …`.
+1. `python3 tools/mercado.py pendientes --solo-clases --max-visto 60000 --ahora "HORA HT"` → subastas vencidas de clase A/B/B- sin precio final y con último precio visto ≤ 60,000 (las de salida inflada casi nunca se venden y no se abren).
+2. Para cada una (máx. 10 por día, las más recientes primero): ficha → CL → TH → `mercado.py close --id … --precio … --comprador …`.
 3. Las de clase I (solo información) NO se abren: su precio queda como "precio visto" del último barrido. Dos veces por semana, Transfer Compare de los perfiles principales para completar.
 4. Las de la watchlist: además `precios.py watch-close`.
 
@@ -41,6 +42,10 @@ Solo 10–20 minutos antes del cierre, por la tarea "Caza de gangas: cierre de s
 ## 6. Reporte
 - Diario (barrido de la tarde): cierres del día contra nuestro tope, compras, caja, nuevos en seguimiento, próximos cierres.
 - Semanal (viernes): `mercado.py resumen` + relistados + propuesta de cambios de tope. Los topes solo cambian con datos (n ≥ 5 por casilla) y se anota en docs/aprendizajes.md.
+
+## Notas de la primera carga (13-dic, temporada 96, semana 5)
+- La columna de precio de la búsqueda muestra la puja actual o, si no hay pujas, el precio de salida: muchos listan con salidas de 300,000–2,500,000 que no se venden. El dato fiable es el precio final.
+- Los resultados se pasan al repo copiando las filas (ROWS2 unido con saltos de línea) a un archivo y `mercado.py ingest < archivo`.
 
 ## Archivos
 - data/mercado-subastas.csv — base: una fila por subasta (habilidades completas, cierre, precio final).
