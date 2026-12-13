@@ -335,3 +335,6 @@ Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen queda
 
 ## Dom 13-dic 22:54 HT — Heuss: NO pujamos
 A 11 min del cierre pasó de 20,000 a 38,000 en un minuto (pelea de autobids), por encima del tope 33,700 y del tope duro 35,700. Precio final pendiente (leer en la tarea de Hughes o en el próximo barrido de cierres). Dato para la base: los de menos de 10 días no bajan de ~36,000.
+
+## Dom 13-dic 23:40 HT — cierres: Heuss 40,000 (no pujamos); Hughes iba en 33,000 a T-10 (no pujamos)
+Hughes: de 15,000 sin pujas a 33,000 con 19 pujas en la última hora y media; falta precio final (barrido de cierres). Siguiente tarea CAZA: 14-dic 13:20 UTC (Giannousopoulos 14:30 HT y Basagot 14:41 HT). Aprendizaje: sin pujas a 2 h del cierre NO significa barato; la subida llega en la última hora.
