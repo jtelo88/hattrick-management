@@ -3,7 +3,7 @@ Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO proc
 
 ## Límites que no se tocan
 - Volumen: máximo ~45 páginas al día en total (barridos + cierres + pujas). Navegación normal, una página a la vez, sin fetch dentro de la página, sin saltar Cloudflare, sin técnicas para disfrazar la automatización.
-- Reglas de la casa (docs/operacion.md): la automatización está prohibida salvo autorización; Joan pidió autorización (mensaje del 13-dic). Si Hattrick dice que no, todo esto se detiene.
+- Reglas de la casa (docs/operacion.md): la automatización está prohibida salvo autorización; borrador del mensaje de autorización entregado a Joan el 13-dic (lo envía él). Si Hattrick dice que no, todo esto se detiene.
 - Solo medio campo: 17 años con Jugadas 7–8.
 - Programa de compras: tope de la herramienta, tope duro 35,700, máximo 2 comprados sin puesto, caja ≥100,000, plantilla ≤30, carácter limpio (ni controversial ni nasty).
 

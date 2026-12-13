@@ -319,3 +319,8 @@ Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen queda
 ## Dom 13-dic 19:00 HT — REGLA VERIFICADA + propuesta de base de mercado (PENDIENTE de Joan)
 - Reglas de la casa (HRBeh): prohíben automatizar partes del juego y escanear el sitio; baneo posible. Ver docs/operacion.md. Claude no disfraza la automatización como humana.
 - Propuesta en docs/propuesta-base-de-mercado.md. NO implementar hasta que Joan elija: (1) pedir autorización, (2) versión ligera, (3) versión completa.
+
+## Dom 13-dic 21:05 HT — opción 2 IMPLEMENTADA; SESIÓN CAÍDA otra vez (3ª del día; avisado a Joan)
+- Joan aprobó opción 2 (versión ligera) + opción 1 en paralelo. Hecho: docs/procedimiento-mercado.md (único procedimiento vigente), tools/mercado.py, tools/navegador-scripts.md, tarea "Barrido de mercado (2 al día)" actualizada. Borrador de autorización en docs/mensaje-autorizacion-hattrick.md (lo envía Joan).
+- Regla de Joan sobre reventa: NO listar al comprar; listar en ventana de tráfico alto (19:00–22:00 HT) porque la subasta dura 72 h exactas.
+- Sesión: Hattrick se quedó colgado ~20:35 HT y a las 20:45 HT pedía login (www87). Avisado a Joan a las 21:05 HT; NO repetir. Pendiente al volver: recrear scripts (tools/navegador-scripts.md), leer temporada/semana, primer barrido con ingest. En riesgo: puja Hughes 23:48 HT (tope 15,700).
