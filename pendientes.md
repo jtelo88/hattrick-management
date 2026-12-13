@@ -287,3 +287,6 @@ Nuevos en seguimiento: Köhle (P6, 29,700), Requesens (P6, 29,700), Dawit Yarfo 
 
 ## Sáb 12-dic 22:41 HT — cierre Spanhaak: NO pujamos
 A 10 min del cierre iba en 22,000 con 17 pujas (tope 19,700). Sin puja nuestra. Precio final pendiente de anotar (watch-close en el próximo barrido). Siguiente tarea CAZA: 13-dic 22:38 UTC (Hughes, cierre 23:48 HT).
+
+## Dom 13-dic 05:18 HT — SESIÓN CAÍDA (avisado a Joan una vez)
+Detectada en el keep-alive de 04:17 UTC (a las 00:47 HT seguía activa). Página de login abierta en tab-1 (www88). Joan debe entrar él mismo. NO volver a avisar por esta caída. Al volver: verificar sesión, correr tarea de cantera si se perdió, confirmar tareas CAZA (Hughes 13-dic 22:38 UTC).
