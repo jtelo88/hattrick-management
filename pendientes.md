@@ -312,3 +312,6 @@ Host **www87**; pestaña de fondo **tab-3** (tab-2 es la de Joan). PG recreado e
 - Regla de edad nueva en tools/precios.py (56–62 d → tope 15,700 salvo premium y D7; ≥63 d → solo info). Hughes baja a 15,700.
 - Estrategia: docs/estrategia-subvalorados.md. PENDIENTE de Joan: aprobar o no la clase C "lotería Ferrán" (63–68 d, tope 7,700, máx. 1): candidatos Lhakpa Om (14-dic 18:09 HT) y Bjelkåsen (15-dic 18:18 HT).
 - Scripts en sessionStorage de tab-3 (www87): PG, ROWS (tabla tablesorter), SR (búsqueda con window.__A), TH y CL (historial de traspasos).
+
+## Dom 13-dic 18:40 HT — lotería Ferrán: aprobada SOLO EN PAPEL
+Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen quedan en data/watchlist.csv con estado `loteria-papel` (tope teórico 7,700, sin pujar): anotar precio final y seguir si suben o se relistan. Joan pidió además un sistema de monitoreo/base de datos de mercado: propuesta enviada, PENDIENTE de su aprobación antes de implementar.
