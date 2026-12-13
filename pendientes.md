@@ -293,3 +293,7 @@ Detectada en el keep-alive de 04:17 UTC (a las 00:47 HT seguía activa). Página
 
 ## Dom 13-dic 05:21 HT — SESIÓN RESTAURADA por Joan
 Host nuevo **www85**; pestaña de fondo **tab-2** (tab-1 es la de Joan). sessionStorage se perdió: PG recreado en tab-2; ROWS hay que recrearlo en el próximo barrido (o leer la tabla de resultados directamente). Caja 140,718. Tareas programadas intactas: cantera 10:30 UTC, barrido 20:10 UTC, CAZA Hughes 22:38 UTC, keep-alive 08:08 UTC.
+
+## Dom 13-dic 09:36 HT — SESIÓN CAÍDA otra vez (avisado a Joan una vez)
+www85 dio HTTP 404 en todo /Club/ a las 09:10 HT (fallo del servidor) y al volver (09:36) pide login. NO volver a avisar por esta caída. Al entrar Joan: verificar host con tabs_context, recrear PG en sessionStorage, correr la tarea de cantera si ya pasó (10:30 UTC), confirmar CAZA Hughes 22:38 UTC.
+- Aprendizaje: la sesión también se pierde por reinicio del servidor de Hattrick, no solo por inactividad.
