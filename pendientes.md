@@ -290,3 +290,6 @@ A 10 min del cierre iba en 22,000 con 17 pujas (tope 19,700). Sin puja nuestra. 
 
 ## Dom 13-dic 05:18 HT — SESIÓN CAÍDA (avisado a Joan una vez)
 Detectada en el keep-alive de 04:17 UTC (a las 00:47 HT seguía activa). Página de login abierta en tab-1 (www88). Joan debe entrar él mismo. NO volver a avisar por esta caída. Al volver: verificar sesión, correr tarea de cantera si se perdió, confirmar tareas CAZA (Hughes 13-dic 22:38 UTC).
+
+## Dom 13-dic 05:21 HT — SESIÓN RESTAURADA por Joan
+Host nuevo **www85**; pestaña de fondo **tab-2** (tab-1 es la de Joan). sessionStorage se perdió: PG recreado en tab-2; ROWS hay que recrearlo en el próximo barrido (o leer la tabla de resultados directamente). Caja 140,718. Tareas programadas intactas: cantera 10:30 UTC, barrido 20:10 UTC, CAZA Hughes 22:38 UTC, keep-alive 08:08 UTC.
