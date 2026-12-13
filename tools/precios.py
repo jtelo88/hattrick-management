@@ -75,6 +75,12 @@ def tope(perfil, esp, edad):
     if s and s["n"] >= 3:
         lim = int(neto * MAX_FRACCION); lim = lim - (lim % 1000) + 700
         t = min(t, max(lim, 5700))
+    # Regla de edad (13-dic): a partir de 56 días ya no da tiempo a subir con margen antes de los ~95 días.
+    # Solo conservan el tope completo los perfiles que se revenden tal cual (Powerful/Technical y Defensa 7).
+    if edad >= 63:
+        t = 0                                   # solo información; no se puja (salvo "lotería Ferrán" si Joan la aprueba)
+    elif edad >= 56 and esp != "premium" and perfil != "PM7+D7":
+        t = min(t, 15700)
     return {"perfil_salida": sig, "ventas": s, "base": nota, "neto_p25": neto, "tope_ganga": min(t, TOPE_DURO)}
 
 def read_watch():
