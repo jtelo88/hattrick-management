@@ -297,3 +297,6 @@ Host nuevo **www85**; pestaña de fondo **tab-2** (tab-1 es la de Joan). session
 ## Dom 13-dic 09:36 HT — SESIÓN CAÍDA otra vez (avisado a Joan una vez)
 www85 dio HTTP 404 en todo /Club/ a las 09:10 HT (fallo del servidor) y al volver (09:36) pide login. NO volver a avisar por esta caída. Al entrar Joan: verificar host con tabs_context, recrear PG en sessionStorage, correr la tarea de cantera si ya pasó (10:30 UTC), confirmar CAZA Hughes 22:38 UTC.
 - Aprendizaje: la sesión también se pierde por reinicio del servidor de Hattrick, no solo por inactividad.
+
+## Dom 13-dic 11:31 HT — CANTERA PENDIENTE (sin sesión)
+La tarea de cantera se disparó sin sesión (misma caída ya avisada). PENDIENTE de correr en cuanto Joan entre: informe del partido juvenil 12-dic (MatchID 147572932), reveal de potenciales (Ocaña), scout (solo 15 años con actual ≥5 / potencial ≥6 / especialidad), alineación dirigida 19-dic con Turco, registro y reporte breve.
