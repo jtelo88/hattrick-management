@@ -1,0 +1,25 @@
+# Scripts del navegador (se pierden en cada login porque cambia el host: recrearlos con este texto)
+Se guardan en sessionStorage de la pestaña de fondo y se ejecutan con `(0,eval)('(()=>{'+sessionStorage.getItem('CLAVE')+'})()')`.
+
+## SR — lanza la búsqueda de traspasos (antes: `window.__A={d0:0,d1:111,sk:8,m0:6,m1:8,tsi:0,bid:'',pmax:8}`; sk 8 = Pases, 3 = Defensa)
+```js
+const P='ctl00_ctl00_CPContent_CPMain_';const s=(id,v)=>{const e=document.getElementById(P+id);e.value=String(v);e.dispatchEvent(new Event('change',{bubbles:true}))};const a=window.__A;s('ddlAgeMin',17);s('ddlAgeDaysMin',a.d0);s('ddlAgeMax',17);s('ddlAgeDaysMax',a.d1);s('ddlSkill1',4);s('ddlSkill1Min',7);s('ddlSkill1Max',a.pmax||7);s('ddlSkill2',a.sk);s('ddlSkill2Min',a.m0);s('ddlSkill2Max',a.m1);$find(P+'txtTSIMin').set_value(a.tsi);document.getElementById(P+'txtBidMax').value=a.bid||'';setTimeout(()=>document.getElementById(P+'butSearch').click(),200);return 'ok'
+```
+
+## ROWS2 — lee la tabla de resultados completa (formato que espera `tools/mercado.py ingest`)
+```js
+const tb=document.querySelector('table.tablesorter');if(!tb)return ['no table'];const hs=[...tb.querySelectorAll('thead th')].map(h=>h.textContent.trim());const iS=hs.indexOf('S');const iF=hs.indexOf('F');return [...tb.querySelectorAll('tbody tr')].map(tr=>{const c=[...tr.children];const g=i=>(c[i]||{textContent:''}).textContent.replace(/\s+/g,' ').trim();const n=nm=>g(hs.indexOf(nm));const a=tr.querySelector('a[href*=playerId]');if(!a)return null;const id=(a.href.match(/playerId=(\d+)/i)||[])[1];const sc=c[iS];const sp=sc?((sc.querySelector('[title]')||{}).title||(sc.querySelector('img')||{}).alt||''):'';return [id,a.textContent.trim(),n('Days'),n('TSI').replace(/\s/g,''),n('Wage').replace(/\D/g,''),n('Ex'),n('Le'),g(iF),g(iF+1),n('Ke'),n('De'),n('Pl'),n('Wi'),n('Pa'),n('Sc'),n('SP'),sp,n('Deadline'),n('Bid').replace(/\D/g,''),n('HB')].join('|')}).filter(Boolean)
+```
+Paginación: `[...document.querySelectorAll('[id*=ucPager] a')].find(a=>a.textContent.trim()=='2').click()` y esperar 4 s con `computer wait` (no con await dentro del mismo script: la página navega).
+
+## PG — resumen de la ficha de un jugador
+```js
+const t=document.body.innerText;const g=(r)=>((t.match(r)||[''])[0]).replace(/\s+/g,' ').trim();return [document.title.split(' » ')[0],g(/\d+ years and \d+/),g(/(A|An) [a-z ]+ (guy|person|fellow) who is [a-z ]+ and [a-z]+/i),g(/Owner[^\n]*/),g(/TSI\s*[\d ]+/),g(/Specialty[^\n]*/),g(/Deadline[^\n]*/),g(/Asking Price[^\n]*/),g(/\d+ bids?, \d+ views?, \d+ hotlists?/),g(/Highest Bid[^\n]*/),'min '+((document.querySelector('[id$=txtBid]')||{}).value||'-'),g(/\d{1,2}:\d{2}:\d{2}/)].join(' | ')
+```
+
+## CL + TH — historial de traspasos (precio final y comprador)
+CL: `setTimeout(()=>{const b=document.querySelector('[id$=btnViewTransferHistory]');if(b)b.click()},50);return 'c'` → esperar 3 s → TH:
+```js
+const t=document.body.innerText;const m=(t.match(/\d{1,2}-\d{1,2}-\d{4}\s*\n[^\n]*\n\s*\n?[^\n]*\n[^\n]*US\$[^\n]*/g)||[]).slice(0,3).map(s=>s.replace(/\s+/g,' '));return document.title.split(' » ')[0]+' || '+m.join(' || ')
+```
+El título de la ficha trae el dueño actual (= comprador si ya cerró).

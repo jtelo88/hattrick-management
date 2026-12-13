@@ -1,5 +1,7 @@
 # Plan de pujas baratas ("muchas pujas pequeñas") y auditoría de mercado
 
+> **SUSTITUIDO el 13-dic-2026 por docs/procedimiento-mercado.md.** Se conserva como histórico.
+
 Propuesto el 12-dic-2026 a partir de `docs/revision-2026-12-12.md`. **Pendiente de aprobación de Joan** (las compras siguen en pausa hasta su sí).
 
 ## Idea

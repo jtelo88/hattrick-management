@@ -1,5 +1,7 @@
 # Base de datos de precios de transferencias
 
+> **SUSTITUIDO el 13-dic-2026 por docs/procedimiento-mercado.md.** Se conserva como histórico.
+
 Objetivo: saber cuándo un jugador está caro o barato antes de pujar, y a cuánto se revende ya entrenado.
 
 ## Archivos
