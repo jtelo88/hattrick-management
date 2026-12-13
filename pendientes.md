@@ -300,3 +300,7 @@ www85 dio HTTP 404 en todo /Club/ a las 09:10 HT (fallo del servidor) y al volve
 
 ## Dom 13-dic 11:31 HT — CANTERA PENDIENTE (sin sesión)
 La tarea de cantera se disparó sin sesión (misma caída ya avisada). PENDIENTE de correr en cuanto Joan entre: informe del partido juvenil 12-dic (MatchID 147572932), reveal de potenciales (Ocaña), scout (solo 15 años con actual ≥5 / potencial ≥6 / especialidad), alineación dirigida 19-dic con Turco, registro y reporte breve.
+
+## Dom 13-dic 18:15 HT — SESIÓN RESTAURADA por Joan; cantera hecha
+Host **www87**; pestaña de fondo **tab-3** (tab-2 es la de Joan). PG recreado en tab-3; ROWS no existe (leer tabla de resultados directamente). Cantera: ver docs/cantera-plantilla.md "Cambios 13-dic". PENDIENTE: respuesta de Joan sobre el prospecto Steven Grove (declinar o aceptar). CAZA Hughes 22:38 UTC sigue programada.
+- Joan preguntó por 1Password: existe "1Password for Claude" (jul-2026) pero requiere Claude in Chrome + extensión 1Password en Mac y aprobación biométrica en cada login; no funciona con el navegador integrado. Decisión de migrar a Chrome pendiente de Joan.

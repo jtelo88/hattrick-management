@@ -124,3 +124,9 @@ Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT f
   - Suplentes: Kalantzis, Ponte, Schaible, Rossi. Sin suplente de medio a propósito.
 - Entrenamiento sin cambios: principal Pases, secundario Jugadas.
 - Próximos: 12-dic llamar scout (aceptar solo 15 años con actual ≥5, potencial ≥6 o especialidad; si no, "Decline all prospects"); 13-dic leer informe y pulsar "reveal!"; 19-dic misma jugada con Turco; reservar amistoso desde 21-dic; decisión 6-ene.
+
+## Cambios 13-dic-2026 (tras jornada 3; sesión restaurada por Joan a las 18:10 HT)
+- "Reveal" pulsado en todo. Revelado [juego]: **Ocaña Jugadas 4/5** (potencial inadequate, no llega a 6), Henschel Pases 2/2, Eaddy Pases 4/4, Mier Defensa ?/4.
+- Scout: ya había un prospecto presentado (alguien llamó al scout; no fui yo): **Steven Grove, 16 años, Jugadas 3/?, Anotación ?/5**, marcado como "selected". NO cumple el criterio (15 años + actual ≥5 / potencial ≥6 / especialidad). Pendiente: preguntar a Joan antes de declinar (pudo llamarlo él).
+- Alineación 19-dic (MatchID 147572938, casa vs Verts et pas mûrs) GUARDADA y verificada, 5-3-2, Play creatively: Mier; Updike, Chambón, Castro, Schönau, Barker; Henschel, **Turco** (único interior con potencial de Jugadas desconocido), Ocaña; Rossi, Ho. Suplentes Kalantzis, Shirley, Banker, Schaible. Sin suplente de medio a propósito.
+- Siguiente: 20-dic leer potencial de Jugadas de Turco; 26-dic misma jugada con Rossi; amistoso desde 21-dic; decisión 6-ene.
