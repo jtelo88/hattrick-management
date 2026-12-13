@@ -332,3 +332,6 @@ Joan: "abre la lotería pero no pujemos por ellos". Lhakpa Om y Bjelkåsen queda
 - Sin candidatos nuevos para la watchlist en este barrido (Vandomme D6 sin especialidad 59 d a 15,000: descartado por valor).
 
 ## Dom 13-dic 21:15 HT — Joan APROBÓ pujar por Heuss hasta 33,700 (estado seguimiento). Tarea de cierre 21:52 UTC.
+
+## Dom 13-dic 22:54 HT — Heuss: NO pujamos
+A 11 min del cierre pasó de 20,000 a 38,000 en un minuto (pelea de autobids), por encima del tope 33,700 y del tope duro 35,700. Precio final pendiente (leer en la tarea de Hughes o en el próximo barrido de cierres). Dato para la base: los de menos de 10 días no bajan de ~36,000.
