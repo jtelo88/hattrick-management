@@ -346,3 +346,6 @@ Detectada en el keep-alive de 01:34 UTC; última actividad con sesión 23:40 HT 
 
 ## Lun 14-dic — caídas de sesión: Joan confirma que NO entra desde otro dispositivo
 Hipótesis de doble sesión descartada. Quedan: (a) caducidad por inactividad más corta de lo medido (la 4ª caída fue tras 176 min sin actividad; el 12-dic aguantó 215 y 250 min), (b) inestabilidad/reinicios del servidor (dos de las caídas del 13-dic fueron con 404 y página colgada). Medida: keep-alive cada 90–110 min a partir del próximo login (CAMBIAR el rango en el texto de la tarea) y anotar en data/trafico.csv cada caída con los minutos desde la última actividad para medir el límite real. Sigue sin sesión a la hora de esta nota.
+
+## Lun 14-dic 12:50 HT — SESIÓN RESTAURADA por Joan (www84; pestaña de fondo tab-5; la activa tab-4 es de Joan)
+Scripts recreados en tab-5 (PG, SR, ROWS2, CL, TH, ST, BID). Temporada 96, SEMANA 6. Caja 225,454 (entró la actualización económica semanal). Estuvo sin sesión de 02:36 a 12:47 HT: se perdió el barrido de 04:15 UTC. Próximos: barrido 12:10 UTC; CAZA 13:20 UTC (Giannousopoulos 14:30 HT, Basagot 14:41 HT); keep-alive 13:16 UTC (rango 90–110 min).

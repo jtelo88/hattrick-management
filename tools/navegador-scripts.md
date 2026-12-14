@@ -23,3 +23,14 @@ CL: `setTimeout(()=>{const b=document.querySelector('[id$=btnViewTransferHistory
 const t=document.body.innerText;const m=(t.match(/\d{1,2}-\d{1,2}-\d{4}\s*\n[^\n]*\n\s*\n?[^\n]*\n[^\n]*US\$[^\n]*/g)||[]).slice(0,3).map(s=>s.replace(/\s+/g,' '));return document.title.split(' » ')[0]+' || '+m.join(' || ')
 ```
 El título de la ficha trae el dueño actual (= comprador si ya cerró).
+
+## ST — estado de una subasta en la ficha (para vigilar el cierre)
+```js
+const t=document.body.innerText;const g=r=>((t.match(r)||[''])[0]).replace(/\s+/g,' ').trim();return [g(/Deadline[^\n]*/),g(/\d+ bids?, \d+ views?/),g(/Highest Bid[^\n]*/),'min '+((document.querySelector('[id$=txtBid]')||{}).value||'-'),g(/\d{1,2}:\d{2}:\d{2}/),/by Satoshian FC/.test(t)?'NUESTRA':'',document.title.split(' » ')[2]].join(' | ')
+```
+
+## BID — puja el mínimo si no supera `window.__TOPE` (definirlo antes); no puja si el mínimo es múltiplo exacto de 10,000 (devuelve "redondo": escribir mínimo+700 a mano)
+```js
+const tb=document.querySelector('[id$=txtBid]');if(!tb)return 'sin campo';let v=parseInt(tb.value.replace(/\D/g,''));if(/by Satoshian FC/.test(document.body.innerText))return 'ya somos los mejores '+v;if(v>window.__TOPE)return 'sobre tope '+v;if(v%10000===0){return 'redondo '+v}setTimeout(()=>document.querySelector('[id$=btnBid]').click(),100);return 'pujado '+v
+```
+Al guardarlos en sessionStorage usar String.raw para no escapar dos veces.
