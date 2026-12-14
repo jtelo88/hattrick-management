@@ -349,3 +349,8 @@ Hipótesis de doble sesión descartada. Quedan: (a) caducidad por inactividad m�
 
 ## Lun 14-dic 12:50 HT — SESIÓN RESTAURADA por Joan (www84; pestaña de fondo tab-5; la activa tab-4 es de Joan)
 Scripts recreados en tab-5 (PG, SR, ROWS2, CL, TH, ST, BID). Temporada 96, SEMANA 6. Caja 225,454 (entró la actualización económica semanal). Estuvo sin sesión de 02:36 a 12:47 HT: se perdió el barrido de 04:15 UTC. Próximos: barrido 12:10 UTC; CAZA 13:20 UTC (Giannousopoulos 14:30 HT, Basagot 14:41 HT); keep-alive 13:16 UTC (rango 90–110 min).
+
+## Lun 14-dic 13:20 HT — barrido: 255 subastas en la base; Regateiro añadido (tope 29,700)
+- Giannousopoulos ya va en 89,000 y D'Alfonso en 130,000 (fuera de tope). Lhakpa Om (lotería en papel, 68 d) va en 61,200.
+- PM8 + Pases 6 baratos pero CONTROVERSIAL: Santaera (59 d, 1,000, cierra 21:18 HT) y Verdot (45 d, Unpredictable, 19,000, cierra 19:34 HT). Descartados por la regla de carácter; preguntado a Joan si la relaja para reventa pura.
+- Menores de 17 d en venta barata (Peris 6 d, Polat 4 d, Borel 9 d, Elli 2 d, Drageljević 3 d, Posadas 2 d, Reinegger 2 d, Sarache 10 d Technical): fuera del filtro escrito; preguntado a Joan si se añaden como clase fija.
