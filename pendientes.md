@@ -338,3 +338,8 @@ A 11 min del cierre pasó de 20,000 a 38,000 en un minuto (pelea de autobids), p
 
 ## Dom 13-dic 23:40 HT — cierres: Heuss 40,000 (no pujamos); Hughes iba en 33,000 a T-10 (no pujamos)
 Hughes: de 15,000 sin pujas a 33,000 con 19 pujas en la última hora y media; falta precio final (barrido de cierres). Siguiente tarea CAZA: 14-dic 13:20 UTC (Giannousopoulos 14:30 HT y Basagot 14:41 HT). Aprendizaje: sin pujas a 2 h del cierre NO significa barato; la subida llega en la última hora.
+
+## Lun 14-dic 02:36 HT — SESIÓN CAÍDA (4ª en 24 h; avisado a Joan una vez)
+Detectada en el keep-alive de 01:34 UTC; última actividad con sesión 23:40 HT (176 min antes). Hipótesis a confirmar con Joan: Hattrick cierra la sesión si él entra desde otro dispositivo/navegador, o hay cierre nocturno. NO repetir aviso. Sin sesión se pierden barridos (04:15 UTC) y la tarea CAZA de 13:20 UTC (Giannousopoulos, Basagot).
+- Hughes cerró en 53,000 (Unreal Mvd): Pases 7 sin especialidad con 61 d. Contradice la regla de edad (tope 15,700 a 56–62 d): revisar con más datos antes de cambiarla.
+- La ficha pública (sin sesión) muestra el historial de traspasos: los cierres se pueden leer aunque no haya login.
