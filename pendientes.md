@@ -357,3 +357,5 @@ Scripts recreados en tab-5 (PG, SR, ROWS2, CL, TH, ST, BID). Temporada 96, SEMAN
 
 ## Lun 14-dic 14:39 HT — cierres: Basagot 38,000+ y Giannousopoulos 92,820+ (no pujamos)
 Basagot (Pases 6 Powerful, 57 d): de 16,000 a 38,000 entre las 13:15 y las 14:38 HT; mínimo 39,000 > tope duro. Precios finales pendientes (barrido de 20:05 UTC). Nota técnica: ST falló una vez con document.body nulo justo tras navigate (página aún cargando): poner un wait de 2 s entre navigate y el script. Siguiente CAZA 16:28 UTC (Flek 17:38 HT, Fadero 17:55 HT).
+
+## Lun 14-dic 17:30 HT — Flek iba en 100,000 y Fadero en 34,000 (ambos sobre tope; no pujamos). Siguiente CAZA 18:05 UTC (Gustafsson 19:15, Sanckon 19:18 HT).
