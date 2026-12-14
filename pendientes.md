@@ -343,3 +343,6 @@ Hughes: de 15,000 sin pujas a 33,000 con 19 pujas en la última hora y media; fa
 Detectada en el keep-alive de 01:34 UTC; última actividad con sesión 23:40 HT (176 min antes). Hipótesis a confirmar con Joan: Hattrick cierra la sesión si él entra desde otro dispositivo/navegador, o hay cierre nocturno. NO repetir aviso. Sin sesión se pierden barridos (04:15 UTC) y la tarea CAZA de 13:20 UTC (Giannousopoulos, Basagot).
 - Hughes cerró en 53,000 (Unreal Mvd): Pases 7 sin especialidad con 61 d. Contradice la regla de edad (tope 15,700 a 56–62 d): revisar con más datos antes de cambiarla.
 - La ficha pública (sin sesión) muestra el historial de traspasos: los cierres se pueden leer aunque no haya login.
+
+## Lun 14-dic — caídas de sesión: Joan confirma que NO entra desde otro dispositivo
+Hipótesis de doble sesión descartada. Quedan: (a) caducidad por inactividad más corta de lo medido (la 4ª caída fue tras 176 min sin actividad; el 12-dic aguantó 215 y 250 min), (b) inestabilidad/reinicios del servidor (dos de las caídas del 13-dic fueron con 404 y página colgada). Medida: keep-alive cada 90–110 min a partir del próximo login (CAMBIAR el rango en el texto de la tarea) y anotar en data/trafico.csv cada caída con los minutos desde la última actividad para medir el límite real. Sigue sin sesión a la hora de esta nota.
