@@ -359,3 +359,7 @@ Scripts recreados en tab-5 (PG, SR, ROWS2, CL, TH, ST, BID). Temporada 96, SEMAN
 Basagot (Pases 6 Powerful, 57 d): de 16,000 a 38,000 entre las 13:15 y las 14:38 HT; mínimo 39,000 > tope duro. Precios finales pendientes (barrido de 20:05 UTC). Nota técnica: ST falló una vez con document.body nulo justo tras navigate (página aún cargando): poner un wait de 2 s entre navigate y el script. Siguiente CAZA 16:28 UTC (Flek 17:38 HT, Fadero 17:55 HT).
 
 ## Lun 14-dic 17:30 HT — Flek iba en 100,000 y Fadero en 34,000 (ambos sobre tope; no pujamos). Siguiente CAZA 18:05 UTC (Gustafsson 19:15, Sanckon 19:18 HT).
+
+## Lun 14-dic 17:43 HT — TODAS LAS TAREAS PROGRAMADAS EN PAUSA (orden de Joan: "hasta nuevo aviso")
+Deshabilitadas (no borradas): Caza de gangas (trig_01JdY75oeVLzita1aNGojR99), Keep-alive (trig_01NSaoMFSw3DtxmV2UfgjH4M), Barrido de mercado (trig_01DrW32nmYGs1tirw3QvB9jJ), Entrenamiento vie 18-dic (trig_012MiigP64HVJ9eWxaCB511b). NO pujar, NO barrer, NO navegar ni reprogramar nada hasta que Joan lo diga. Si llega alguna notificación de tarea ya en cola: no ejecutarla ni reprogramarla.
+Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sanckon, Sonsuz, Regateiro, Amaro Manuel hoy; nueve mañana), la sesión (caducará sin keep-alive), amistoso del mié 16-dic (alineación YA guardada) y la revisión del entrenamiento del vie 18-dic (alineación de liga del 20-dic NO está puesta todavía).
