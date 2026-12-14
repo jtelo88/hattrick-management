@@ -64,6 +64,16 @@ def cmd_ingest(a):
     nuevos = act = 0
     for s in filas:
         p = s.split("|")
+        if p[0] == "U" and len(p) >= 4:          # fila corta de R3: U|id|cierre|precio|postor (subasta ya conocida)
+            try:
+                cu = datetime.strptime(p[2].strip(), "%m-%d-%Y %H:%M").strftime("%Y-%m-%d %H:%M")
+            except ValueError:
+                continue
+            r = idx.get((p[1], cu))
+            if r:
+                r["precio_visto"], r["postor_visto"], r["ultima_vez_ht"] = num(p[3]), (p[4] if len(p) > 4 else ""), a.visto
+                act += 1
+            continue
         if len(p) < 20:
             print("fila ignorada:", s[:60]); continue
         try:

@@ -34,3 +34,8 @@ const t=document.body.innerText;const g=r=>((t.match(r)||[''])[0]).replace(/\s+/
 const tb=document.querySelector('[id$=txtBid]');if(!tb)return 'sin campo';let v=parseInt(tb.value.replace(/\D/g,''));if(/by Satoshian FC/.test(document.body.innerText))return 'ya somos los mejores '+v;if(v>window.__TOPE)return 'sobre tope '+v;if(v%10000===0){return 'redondo '+v}setTimeout(()=>document.querySelector('[id$=btnBid]').click(),100);return 'pujado '+v
 ```
 Al guardarlos en sessionStorage usar String.raw para no escapar dos veces.
+
+## R3 — como ROWS2 pero solo devuelve completas las subastas nuevas; las ya vistas con precio distinto salen cortas (`U|id|cierre|precio|postor`) y las iguales se omiten. Guarda lo visto en sessionStorage `SEEN`. Devuelve texto listo para `mercado.py ingest`.
+```js
+const rows=(0,eval)('(()=>{'+sessionStorage.getItem('ROWS2')+'})()');const seen=JSON.parse(sessionStorage.getItem('SEEN')||'{}');const out=[];for(const r of rows){const p=r.split('|');const k=p[0]+'@'+p[17];if(k in seen){if(seen[k]!==p[18]){seen[k]=p[18];out.push(['U',p[0],p[17],p[18],p[19]].join('|'))}}else{seen[k]=p[18];out.push(r)}}sessionStorage.setItem('SEEN',JSON.stringify(seen));return rows.length+' filas, '+out.length+' con cambios\n'+out.join('\n')
+```
