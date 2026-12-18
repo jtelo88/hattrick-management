@@ -72,3 +72,24 @@ Solo información (fuera de filtro, interesantes para la base): Piedade PM8 P7 8
 - Precio de cierre / mediana de su perfil, por día de cierre (data/comparables.csv, 165 ventas): lun 1.00 (n=42), mar 1.58 (15), mié 0.60 (15), jue 2.04 (17), vie 1.89 (12), sáb 0.61 (52), dom 1.18 (12). Muy confundido: las muestras vienen de pocas fechas y mezclan edades. No prueba nada, pero NO muestra premio de fin de semana; el sábado, con más gente, sale el más bajo (posible exceso de oferta). [inferencia débil]
 - Decisión: Cociorvă se mantiene en martes 22-dic (domingo exigiría listar el jueves 24 y cerrar el 27, en pleno feriado y cinco días más tarde).
 - Prueba: las próximas ventas se reparten entre martes y domingo para comparar con datos propios (Choi y Lang: listar jue 31-dic o vie 1-ene según toque; anotar día/hora de cierre, pujas, visitas y precio contra la mediana del perfil). La base de mercado ya guarda día y hora de cierre de cada subasta: revisar el viernes 1-ene con `mercado.py resumen`.
+
+## 8. Ranking de candidatos para el puesto del 100 % (18-dic, pedido por Joan)
+Comparación con la lista del 13–16 dic (20 subastas seguidas con precio final): mismo perfil (17 años, Jugadas 7 + Pases 6–7 o Defensa 6–7). Resultado de aquella lista: 8 cerraron bajo tope (6,000–32,000), 6 poco por encima (22,000–53,000) y 6 muy por encima (128,000–308,000). Diferencias de la lista de hoy: (a) casi todos tienen menos de 10 días (recién subidos de cantera) contra 20–58 d de la anterior; (b) los precios vistos son pujas de apertura a ~20 h del cierre, no finales.
+
+Señal "cerca de subir": TSI alto para el perfil SIN secundarias que lo inflen (A10, A21, A22). Referencias propias: PM7+P6 con TSI 1,240–1,880 (Sandbo, Petri, Mascort) y PM7+D6 con 1,240–1,380 (Ferrán, Cociorvă) subieron en 1–2 entrenamientos (5 de 5); con TSI ≤1,110 (Heinloth, MacDonald, Yangki, Kijanowski) ninguno ha subido en 2–3 semanas al 50 %. Contraejemplos: Choi y Lang (TSI inflado por Defensa 7/lateral/anotación). Una regresión de TSI sobre habilidades con las 436 subastas de la base NO separó a los que subieron (Sandbo y Petri salían "bajos"): no se usa. [inferencia, n=9]
+
+| # | Jugador (id) | Perfil | Edad | TSI | Cierre HT | Visto | Tope | Por qué |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Isidoro (518701084) | PM7 P6 | 2 d | 1,420 | sáb 19 14:03 | 1,000 | 29,700 | TSI alto con secundarias bajas (lateral 1): mejor señal de subida; perfil soso = poca competencia |
+| 2 | Dalmo (518705006) | PM7 P7 | 2 d | 2,180 | sáb 19 18:04 | 6,000 | 33,700 | Pases 7: PM8+P7 mediana 303,000; probable que se caliente |
+| 3 | Plöckinger (518633835) | PM7 P6 Powerful | 5 d | 1,250 | sáb 19 17:00 | 3,000 | 35,700 | especialidad premium, TSI como Sandbo |
+| 4 | Pilvi (518704855) | PM8 P6 | 4 d | 2,020 | sáb 19 17:57 | 6,000 | 35,700 | ya es PM8+P6 (100,000–175,000); improbable bajo tope |
+| 5 | Mayeux (518704116) | PM7 D7 | 6 d | 1,280 | sáb 19 17:13 | 5,000 | 33,700 | PM8+D7 mediana 254,000; TSI bajo para D7 = subida lenta |
+| 6 | Genovski (518703730) | PM7 P6 | 49 d | 1,430 | sáb 19 16:49 | 1,000 | 11,700 | TSI alto; edad justa (ya en seguimiento) |
+| 7 | Croce (518698244) | PM7 D6 Unpredictable | 23 d | 1,450 | sáb 19 11:34 | 3,000 | 19,700 | limpio; TSI inflado por lateral 5 y anotación 5 (ya en seguimiento) |
+| 8 | Jansse (518709467) | PM7 D6 | 3 d | 1,850 | sáb 19 23:19 | 11,000 | 17,700 | TSI muy alto para D6 (lateral 5 lo infla en parte) |
+| 9 | Paksu (518448713) | PM7 D6 Quick | 15 d | 1,600 | sáb 19 21:01 | 3,000 | 19,700 | TSI alto, especialidad |
+| 10 | Cañas (518693398) | PM7 P6 | 9 d | 1,220 | sáb 19 00:16 | 10,000 | 29,700 | TSI como Sandbo; cierra esta noche |
+| 11 | Vogt (518697548) | PM7 P6 Head | 2 d | 1,030 | sáb 19 13:13 | 2,000 | 33,700 | TSI bajo: subida lenta |
+| 12 | Håkansson (518697166) | PM7 P6 | 2 d | 980 | sáb 19 20:00 | 1,000 | 29,700 | TSI bajo |
+Falta: carácter de todos menos Croce y Genovski (3 de 6 fichas abiertas hoy eran controversial). Los de menos de 17 días esperan el sí de Joan.
