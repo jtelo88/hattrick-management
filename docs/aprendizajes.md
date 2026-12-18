@@ -109,3 +109,7 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - **A33 (confirmado, 13-dic):** la edad pesa más que la habilidad en el precio de los de 17 años: PM7+D6 vale 36k–1.2M con 3–7 días, 24–46k con 32–37 días y 11–22k con 53–64 días.
 - **A34 (regla, 13-dic):** tope reducido a 15,700 para 56–62 días (salvo Powerful/Technical y Defensa 7); desde 63 días solo se anota el precio.
 - **O9 (operación, 13-dic):** la sesión de Hattrick también se pierde cuando su servidor se reinicia (www85 dio 404 y pidió login). Keep-alive cada 150–200 min. Tras cada login cambia el host y se pierde sessionStorage: recrear scripts PG/ROWS/SR/TH/CL.
+- **A35 (dato, 18-dic):** con dos semanas al 50 % un PM7 puede subir (Cociorvă). Sandbo subió en su 2.º entrenamiento al 100 %.
+- **A36 (corrección, 18-dic):** el 14-dic concluí que el tope duro de 35,700 estaba por debajo del mercado. Era prematuro: de 17 subastas seguidas, 8 cerraron por debajo de nuestro tope (6,000–32,000). Los topes sirven si se puja por todos.
+- **A37 (dato, 18-dic):** el precio a T−3 minutos no es el final (Basagot 38,000 → 138,720).
+- **A38 (costo de la pausa, 18-dic):** en cuatro días sin pujar cerraron 8 jugadores bajo tope, entre ellos Danino (Pases 6 Technical) en 15,000 y Amaro Manuel (Defensa 7) en 20,000.

@@ -19,3 +19,14 @@ fecha_entrenamiento,semana_ht,jugador,player_id,puesto_semana,partido,minutos,pm
 2026-12-11,T96-S5,Kijanowski,518378129,50%,liga 6-dic W(TM),90,7,7,no,1100,990,4,46,S10 completo / S13 parcial,TSI baja por forma 6→4
 2026-12-11,T96-S5,MacDonald,518291831,50%,liga 6-dic W(TM),90,7,7,no,620,700,5,44,S9 completo / S12 parcial,
 2026-12-11,T96-S5,Yangki,518180757,ninguno,no jugó,0,7,7,no,940,890,5,37,S8 completo / S10 parcial,
+2026-12-18,T96-S6,Choi,516944810,100%,liga 13-dic IM,90,7,7,no,2380,2570,6,75,S8 (≤1-ene),3.er entrenamiento al 100 % sin subir; 75 d: vender el 1-ene suba o no
+2026-12-18,T96-S6,Mascort,518365491,100%,liga 13-dic IM,90,8,8,no,2420,2740,7,44,PM9 en S9 (≤8-ene),
+2026-12-18,T96-S6,Lang,517853821,100%,liga 13-dic IM,90,7,7,no,2080,2340,7,46,S8 (≤1-ene),
+2026-12-18,T96-S6,Petri,517914203,100%,amistoso 16-dic IM,90,8,8,no,1830,2120,8,43,PM9 en S11 (≤22-ene),
+2026-12-18,T96-S6,Sandbo,518249626,100%,amistoso 16-dic IM,90,7,8,si,1380,1550,6,29,PM9 en S12 (≤29-ene),SUBIÓ en su 2.º entrenamiento al 100 % (comprado 47000 el 5-dic)
+2026-12-18,T96-S6,Brunello,518501083,100%,amistoso 16-dic IM,90,7,7,no,1880,2080,6,72,S9 (≤8-ene),72 d: si no sube el 1-ene se vende tal cual
+2026-12-18,T96-S6,Cociorvă,518217232,50%,liga 13-dic W(TM),90,7,8,si,1770,1790,6,41,PM9 en S12 completo,SUBIÓ con dos entrenamientos al 50 % (comprado 1000 el 5-dic)
+2026-12-18,T96-S6,Kijanowski,518378129,50%,liga 13-dic W(TM),90,7,7,no,990,1060,4,53,S10 completo / S13 parcial,forma 4
+2026-12-18,T96-S6,Heinloth,518268771,50%,amistoso 16-dic W(TM),90,7,7,no,870,940,6,26,S9 completo / S11 parcial,
+2026-12-18,T96-S6,Yangki,518180757,50%,amistoso 16-dic W(TM),90,7,7,no,890,920,5,44,S9 completo / S10 parcial,
+2026-12-18,T96-S6,MacDonald,518291831,ninguno,no jugó (último partido 6-dic),0,7,7,no,700,640,4,51,S10 completo / S13 parcial,sin puesto esta semana

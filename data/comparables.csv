@@ -142,3 +142,32 @@ fecha,perfil,especialidad,edad_dias,tsi,precio,fuente
 2026-12-13,PM7+D6,no,5,1160,40000,cierre Heuss
 2026-12-14,PM7+P7,no,60,1740,53000,watchlist Hughes
 2026-12-13,PM7+P7,no,61,1740,53000,cierre Hughes
+2026-12-18,PM7+D7,no,58,2810,143000,watchlist Flek
+2026-12-18,PM7+D6,premium,55,1470,36000,watchlist Fadero
+2026-12-18,PM7+P6,premium,55,1400,138720,watchlist Basagot
+2026-12-18,PM7+P7,no,58,3090,128000,watchlist Giannousopoulos
+2026-12-18,PM7+D7,premium,58,1800,32000,watchlist Sonsuz
+2026-12-18,PM7+D7,no,38,1400,20000,watchlist Amaro Manuel
+2026-12-18,PM7+P6,no,25,1290,39001,watchlist Gustafsson
+2026-12-18,PM7+P6,si,41,1580,39000,watchlist Sanckon
+2026-12-18,PM7+P6,no,36,880,6000,watchlist Regateiro
+2026-12-18,PM7+P6,si,67,2130,308000,watchlist Lhakpa Om
+2026-12-14,PM7+D7,no,59,2810,143000,cierre Flek (W6)
+2026-12-14,PM7+D6,si,57,1470,36000,cierre Fadero (Technical)
+2026-12-14,PM7+P6,si,57,1400,138720,cierre Basagot (Powerful)
+2026-12-14,PM7+P7,no,59,3090,128000,cierre Giannousopoulos (Sc7)
+2026-12-14,PM7+D7,si,60,1800,32000,cierre Sonsuz (Powerful; comprado 210000 el 6-dic)
+2026-12-14,PM7+D7,no,40,1400,20000,cierre Amaro Manuel
+2026-12-14,PM7+P6,no,27,1290,39001,cierre Gustafsson
+2026-12-14,PM7+P6,si,43,1580,39000,cierre Sanckon (Quick)
+2026-12-14,PM7+P6,no,36,880,6000,cierre Regateiro
+2026-12-14,PM7+D6,si,68,2130,308000,cierre Lhakpa Om (Quick; P6)
+2026-12-14,PM8+P6,no,59,2510,32000,cierre Santaera (controversial)
+2026-12-14,PM8+P6,si,45,2320,156000,cierre Verdot (Unpredictable; controversial)
+2026-12-15,PM7+D6,si,36,1260,6000,cierre Zemītis (Quick; 07:52 HT)
+2026-12-15,PM7+D6,si,23,1180,213180,cierre Moyo (Powerful; 10:42 HT)
+2026-12-16,PM7+P6,si,34,990,32000,cierre Burmazević (Powerful; 08:51 HT)
+2026-12-16,PM7+D6,no,36,1200,10000,cierre Kaila (08:52 HT; salida 10000)
+2026-12-16,PM7+P7,no,26,1630,17000,cierre Høy (09:56 HT)
+2026-12-16,PM7+P7,si,50,1010,259000,cierre Nonbo (Unpredictable; forma 3; 10:54 HT)
+2026-12-16,PM7+P6,si,27,970,15000,cierre Danino (Technical; 15:48 HT)
