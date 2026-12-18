@@ -397,3 +397,7 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Última actividad con sesión: 20:26 HT (keep-alive, /Club/Finances/). 98 min después el panel del navegador estaba cerrado (sin pestañas tab-1 ni la de Joan) y /Club/Training/ redirigió al login (ReturnUrl). Parece cierre del panel/app, no solo inactividad.
 - Estado: pestaña `seed` en la página de login de www88; pestaña de fondo tab-1 nueva y vacía. Scripts de sessionStorage perdidos: recrear desde tools/navegador-scripts.md.
 - PENDIENTE por caída: ronda de pujas del sáb 19-dic (primer cierre Croce 11:34 HT; tarea CAZA 10:24 UTC), barrido 03:50 UTC, listado de Cociorvă 18:50 UTC. Sin sesión no se puede pujar ni listar.
+
+## Vie 18-dic 22:07 HT — SESIÓN RESTAURADA (login de Joan). Host www86, pestaña de fondo tab-1 (la activa `seed` es de Joan)
+- Scripts recreados en tab-1: SR, ROWS2, PG, CL, TH, ST, BID (R3 y RB no; no hacen falta).
+- Nada perdido: no hubo cierres en seguimiento durante la caída. Ronda de pujas del sáb 19-dic sigue en pie (CAZA 10:24 UTC), barrido 03:50 UTC, Cociorvă 18:50 UTC.
