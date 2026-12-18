@@ -66,3 +66,9 @@ Solo información (fuera de filtro, interesantes para la base): Piedade PM8 P7 8
 1. Menores de 17 días: ¿entran al programa con el tope normal de su perfil?
 2. Controversial: 3 de los 6 abiertos hoy lo eran, incluidos los dos mejores de la noche. La regla sigue en "no" mientras no diga otra cosa.
 3. Respuesta de Hattrick al correo de autorización.
+
+## 7. ¿Domingo como mejor día de cierre? (pregunta de Joan, 18-dic)
+- Conectados 18–22 h HT (data/trafico.csv, 2–4 muestras por día): sáb 13,500; mar 11,500; dom 11,100; lun 9,000; vie 8,500. Miércoles y jueves sin medir.
+- Precio de cierre / mediana de su perfil, por día de cierre (data/comparables.csv, 165 ventas): lun 1.00 (n=42), mar 1.58 (15), mié 0.60 (15), jue 2.04 (17), vie 1.89 (12), sáb 0.61 (52), dom 1.18 (12). Muy confundido: las muestras vienen de pocas fechas y mezclan edades. No prueba nada, pero NO muestra premio de fin de semana; el sábado, con más gente, sale el más bajo (posible exceso de oferta). [inferencia débil]
+- Decisión: Cociorvă se mantiene en martes 22-dic (domingo exigiría listar el jueves 24 y cerrar el 27, en pleno feriado y cinco días más tarde).
+- Prueba: las próximas ventas se reparten entre martes y domingo para comparar con datos propios (Choi y Lang: listar jue 31-dic o vie 1-ene según toque; anotar día/hora de cierre, pujas, visitas y precio contra la mediana del perfil). La base de mercado ya guarda día y hora de cierre de cada subasta: revisar el viernes 1-ene con `mercado.py resumen`.
