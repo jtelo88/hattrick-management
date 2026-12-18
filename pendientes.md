@@ -363,3 +363,12 @@ Basagot (Pases 6 Powerful, 57 d): de 16,000 a 38,000 entre las 13:15 y las 14:38
 ## Lun 14-dic 17:43 HT — TODAS LAS TAREAS PROGRAMADAS EN PAUSA (orden de Joan: "hasta nuevo aviso")
 Deshabilitadas (no borradas): Caza de gangas (trig_01JdY75oeVLzita1aNGojR99), Keep-alive (trig_01NSaoMFSw3DtxmV2UfgjH4M), Barrido de mercado (trig_01DrW32nmYGs1tirw3QvB9jJ), Entrenamiento vie 18-dic (trig_012MiigP64HVJ9eWxaCB511b). NO pujar, NO barrer, NO navegar ni reprogramar nada hasta que Joan lo diga. Si llega alguna notificación de tarea ya en cola: no ejecutarla ni reprogramarla.
 Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sanckon, Sonsuz, Regateiro, Amaro Manuel hoy; nueve mañana), la sesión (caducará sin keep-alive), amistoso del mié 16-dic (alineación YA guardada) y la revisión del entrenamiento del vie 18-dic (alineación de liga del 20-dic NO está puesta todavía).
+
+## Vie 18-dic 18:50 HT — TAREAS REANUDADAS (orden de Joan); revisión de la semana en docs/revision-2026-12-18.md
+- Sesión: www88, pestaña de fondo tab-1 (la activa `seed` es de Joan). Scripts recreados en tab-1 (SR admite `pmin`).
+- Reactivadas: keep-alive (19:26 UTC, cadena 90–110 min), barrido (20:05 UTC, cadena cada ~8 h; crea la tarea CAZA del próximo cierre), entrenamiento vie 25-dic 02:45 UTC, cantera dom 20-dic 10:30 UTC. La tarea CAZA antigua (trig_01JdY75…) sigue deshabilitada: el barrido crea una nueva.
+- Subieron a PM8: Sandbo (sigue al 100 % hacia PM9) y Cociorvă (PENDIENTE: sí de Joan para listarlo hoy 19:30–22:30 HT con salida 1,000).
+- Alineaciones guardadas y verificadas: liga 20-dic (775625019) y amistoso 23-dic (776504043). MacDonald entra de extremo al 50 % en el lugar de Cociorvă.
+- Fechas límite: Choi y Brunello se proponen para venta el 1-ene suban o no.
+- Sin respuesta de Joan todavía: (a) si llegó contestación de Hattrick al correo de autorización; (b) controversial en reventa pura; (c) clase fija para menores de 17 días.
+- Watchlist: vacía de `seguimiento` (todo cerró en la pausa); faltan 11 precios finales de la pausa (los lee el barrido de cierres).
