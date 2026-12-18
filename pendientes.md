@@ -392,3 +392,8 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Al comprar: ficha de tesis, ponerlo en el amistoso del mié 23-dic (MatchID 776504043) en puesto de entrenamiento (interior al 100 % si es de Pases; si no, extremo "Toward Middle" en lugar de MacDonald), verificar "Orders have been saved", avisar a Joan.
 - Con el PRIMER comprado de Pases (o Defensa 7): proponer a Joan listar a Petri (su venta ya está aceptada "cuando haya reemplazo"; confirmar con él hora de listado según docs/proyeccion-2026-12-18.md §7).
 - Los barridos siguientes añaden candidatos nuevos con el mismo criterio mientras falten compras.
+
+## Vie 18-dic 22:04 HT — SESIÓN CAÍDA (avisado a Joan 22:05 HT; no repetir)
+- Última actividad con sesión: 20:26 HT (keep-alive, /Club/Finances/). 98 min después el panel del navegador estaba cerrado (sin pestañas tab-1 ni la de Joan) y /Club/Training/ redirigió al login (ReturnUrl). Parece cierre del panel/app, no solo inactividad.
+- Estado: pestaña `seed` en la página de login de www88; pestaña de fondo tab-1 nueva y vacía. Scripts de sessionStorage perdidos: recrear desde tools/navegador-scripts.md.
+- PENDIENTE por caída: ronda de pujas del sáb 19-dic (primer cierre Croce 11:34 HT; tarea CAZA 10:24 UTC), barrido 03:50 UTC, listado de Cociorvă 18:50 UTC. Sin sesión no se puede pujar ni listar.
