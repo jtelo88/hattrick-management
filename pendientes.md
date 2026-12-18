@@ -381,3 +381,14 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - En seguimiento: Croce (cierre 19-dic 11:34 HT, tope 19,700) y Genovski (19-dic 16:49 HT, tope 11,700). Tarea CAZA reactivada para 19-dic 10:24 UTC.
 - ESPERA APROBACIÓN (menores de 17 días): Cañas, Vogt, Isidoro, Plöckinger, Mayeux, Pilvi, Dalmo, Håkansson, Fröhlich. Si Joan dice sí: abrir ficha, descartar controversial/nasty, watch-add con el tope normal del perfil.
 - Páginas usadas hoy: ~40 (revisión de la mañana + barrido + 6 fichas). No abrir más hoy salvo cierres con puja.
+
+## Vie 18-dic 19:30 HT — RONDA DE COMPRAS APROBADA por Joan ("apruebo esos montos; encárgate de ir pujando hasta comprar el o los jugadores necesarios")
+- OBJETIVO: comprar 2 (uno para el 100 % de Petri; el segundo va al 50 % en lugar de MacDonald y pasa al 100 % el 1-ene). AL TENER 2 COMPRADOS SE DEJA DE PUJAR y los demás pasan a `solo-info` (se sigue anotando su precio final).
+- Menores de 17 días: APROBADOS con el tope normal del perfil. Los barridos ya NO los dejan en `espera-aprobacion`: ficha → si no es controversial/nasty → watch-add.
+- Hattrick autorizó la navegación (dicho por Joan; condición: navegador con pantalla, no headless). Sin tope de páginas diario; abrir las fichas necesarias.
+- Lista final (carácter verificado 18-dic 19:25 HT), en orden de cierre HT del sáb 19-dic: Croce 11:34 (19,700) · Vogt 13:13 (9,700) · Isidoro 14:03 (29,700) · Genovski 16:49 (11,700) · Plöckinger 17:00 (35,700) · Mayeux 17:13 (33,700) · Dalmo 18:04 (33,700) · Håkansson 20:00 (9,700) · Jansse 23:19 (17,700).
+- Descartados por controversial: Cañas, Pilvi, Paksu, Lesage, Witowski, Doumbia.
+- Prioridad si hay que elegir: Isidoro > Dalmo > Plöckinger > Mayeux > Genovski > Croce > Jansse > Vogt > Håkansson. Máximo UNA compra de Defensa 6 (Croce o Jansse).
+- Al comprar: ficha de tesis, ponerlo en el amistoso del mié 23-dic (MatchID 776504043) en puesto de entrenamiento (interior al 100 % si es de Pases; si no, extremo "Toward Middle" en lugar de MacDonald), verificar "Orders have been saved", avisar a Joan.
+- Con el PRIMER comprado de Pases (o Defensa 7): proponer a Joan listar a Petri (su venta ya está aceptada "cuando haya reemplazo"; confirmar con él hora de listado según docs/proyeccion-2026-12-18.md §7).
+- Los barridos siguientes añaden candidatos nuevos con el mismo criterio mientras falten compras.
