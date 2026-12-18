@@ -372,3 +372,12 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Fechas límite: Choi y Brunello se proponen para venta el 1-ene suban o no.
 - Sin respuesta de Joan todavía: (a) si llegó contestación de Hattrick al correo de autorización; (b) controversial en reventa pura; (c) clase fija para menores de 17 días.
 - Watchlist: vacía de `seguimiento` (todo cerró en la pausa); faltan 11 precios finales de la pausa (los lee el barrido de cierres).
+
+## Vie 18-dic 19:15 HT — Proyección aprobada, venta de Cociorvă programada y búsqueda de reemplazos (docs/proyeccion-2026-12-18.md)
+- Joan aceptó las recomendaciones: Cociorvă se vende; Mascort hasta 8-ene; Sandbo sigue; Petri se vende SOLO cuando haya reemplazo comprado; Choi se lista 1-ene; Brunello espera al 8-ene si no sube antes.
+- Cociorvă: tarea "Listar a Cociorvă" sáb 19-dic 18:50 UTC (19:50 HT) → cierra mar 22-dic. Salida 1,000.
+- Puestos: Cociorvă era 50 % (lo cubre MacDonald; no se compra por él). Petri es 100 %: comprar reemplazo ≤35 d con Pases 6–7 o Defensa 7.
+- Barrido hecho a las 19:05 HT (181 subastas). El barrido programado pasa a 03:50 UTC del 19-dic; los 11 cierres de la pausa quedan para el barrido de la tarde del 19-dic.
+- En seguimiento: Croce (cierre 19-dic 11:34 HT, tope 19,700) y Genovski (19-dic 16:49 HT, tope 11,700). Tarea CAZA reactivada para 19-dic 10:24 UTC.
+- ESPERA APROBACIÓN (menores de 17 días): Cañas, Vogt, Isidoro, Plöckinger, Mayeux, Pilvi, Dalmo, Håkansson, Fröhlich. Si Joan dice sí: abrir ficha, descartar controversial/nasty, watch-add con el tope normal del perfil.
+- Páginas usadas hoy: ~40 (revisión de la mañana + barrido + 6 fichas). No abrir más hoy salvo cierres con puja.
