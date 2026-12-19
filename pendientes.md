@@ -469,3 +469,9 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Liga dom 20-dic (775625019): interiores Choi, Mascort, Lang; extremos TM **Yangki** (antes Kijanowski) y MacDonald. Guardado y verificado.
 - Amistoso mié 23-dic (776504043): interiores Petri, Sandbo, Brunello; extremos TM **Kijanowski** (antes Yangki) y Heinloth. Guardado y verificado.
 - REGLA (Joan 19-dic): jugador listado no ocupa puesto de entrenamiento. Miércoles: si se compra un jugador para entrenar → entra de interior por Petri, y Petri se lista y no juega; si no hay compra → Petri sigue; si Joan decide vender a Petri sin reemplazo → Kijanowski pasa a interior (100 %) y su extremo lo cubre un suplente. Reventas (Bucur, Malezieux) no juegan.
+
+## Sáb 19-dic 22:28 HT — COMPRADO KOLCZAK por 3,000 (tope 25,700). LA compra de la ronda está hecha.
+- A las 22:29 HT la ficha aún mostraba al dueño anterior (el traspaso tarda unos minutos); caja 229,001 → debe quedar 226,001. PENDIENTE: confirmar que está en la plantilla y ponerlo de interior por Petri en el amistoso del mié 23-dic (776504043); verificar "Orders have been saved". Tarea programada a +15 min.
+- Watchlist: resto a `solo-info`; Bodos y Hatim Mohammed a `espera-aprobacion` (preguntar a Joan); siguen en `seguimiento` SOLO las reventas Bucur (dom 21:26 HT, 24,700) y Malezieux (lun 19:45 HT, 49,700).
+- Petri: venta aceptada por Joan "cuando haya reemplazo" → proponerle listar dom 20-dic ~19:50 HT (cierra mié 23-dic) o llevarlo a nivel 9; ESPERAR su respuesta antes de listar.
+- "Estimated Value" está en todas las fichas: usarlo desde ahora en cada candidato.

@@ -136,3 +136,9 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.m
 | Cerradas | Aciertos | Parciales | Fallos | Ganancia realizada |
 |---|---|---|---|---|
 | 1 | 0 | 1 | 0 | +43,196 |
+
+### Władysław Kolczak (518708919) — comprado 19-dic-2026 por 3,000 (clase M)
+- Perfil: Jugadas 7, Pases 6, lateral 5, Defensa 4, anotación 2; 17 años y 45 días; TSI 1,460; liderazgo 6; carácter sympathetic/temperamental/infamous; sin especialidad.
+- Subasta: cierre sáb 19-dic 22:27 HT (12,035 conectados); 3 pujas, 5 visitas; entramos a T−4 con 3,000 (tope 25,700) y nadie respondió. El juego le da "Estimated Value" 42,700.
+- Tesis: edad media que nadie mira (A39). Al 100 % desde el amistoso del 23-dic (puesto de Petri). Le caben 6 entrenamientos antes de los 90 días (25-dic … 29-ene). Venta esperada con nivel 8: 88,000–144,000. Fecha límite de listado: 2-feb (90 días) suba o no.
+- Riesgo: lateral 5 infla algo el TSI; si no sube, se vende por ~5,000 (pérdida mínima: costó 3,000).
