@@ -444,3 +444,8 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Los barridos no añaden candidatos nuevos una vez hecha la compra.
 - 19-dic 17:08 HT: Al-Meslmani tope 29,700 (Joan).
 - 19-dic 18:02 HT: Dalmo — pujamos hasta 38,000 (tope 40,400); reddogsteam 41,000 a T-3; retirada. Compras: 0. Siguiente CAZA 21:17 UTC (Kolczak 22:27 HT, tope 25,700).
+
+## Sáb 19-dic 19:51 HT — COCIORVĂ LISTADO (venta aprobada por Joan)
+- Deadline mar 22-dic 19:51 HT; Asking Price 1,000; 15,088 conectados al listar. El club retiene 87.45 % (no 85 %: sube con los días en el club, máx. 93 % a las 16 semanas). La ficha muestra "Estimated Value: 261,800 US$" [juego].
+- No estaba en ninguna alineación. Tarea "Cierre venta Cociorvă" mar 22-dic 19:05 UTC.
+- La ficha de venta tiene una opción "Schedule Sale" (programar la venta): sirve para cerrar en el día/hora que se quiera sin depender de una tarea; probar en la próxima venta.
