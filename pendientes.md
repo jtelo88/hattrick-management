@@ -422,3 +422,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Si aprueba: Genovski/Kolczak-tipo (clase M, 41–55 d, TSI ≥ mediana) tope P6 25,700 · D6 15,700 · D7/P7 33,700; clase T (41–72 d, TSI ≥ p75 limpio) P6 25,700 · D6 15,700 · D7/P7 35,700; clase V (56–70 d normal) P6 11,700 · D6 7,700 · D7/P7 19,700. Pasar Johansen y Al-Meslmani a `seguimiento`.
 - Barridos: además del filtro joven, buscar en los resultados Jugadas 7 de 41–72 d con precio visto ≤36,000 y TSI ≥ mediana (P6 1,370 · D6 1,320 · D7 1,780 · P7 2,035) con lateral y anotación ≤5; abrir ficha; clase M/T según TSI; estado `espera-aprobacion` hasta el sí.
 - Visto 16:29 HT: Genovski 2,000 · Mayeux 32,000 · Dalmo 22,000.
+- 19-dic 16:50 HT: Genovski cerró en 12,000 (Scarsenal67, autobid); nuestra última puja 11,000 (tope 11,700). Mayeux superado (34,000 > 33,700). Compras de la ronda: 0. Siguiente CAZA 16:54 UTC (Dalmo 18:04 HT, iba en 22,000).
