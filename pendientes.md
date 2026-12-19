@@ -464,3 +464,8 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Descartados: Grgičević (nasty; PM8+P6 TSI 2,980), Ward (controversial; PM8+P6 Technical).
 - Sigue valiendo UNA SOLA COMPRA.
 - 19-dic 21:35 HT (Joan): Bodos 33,700 · Hatim Mohammed 30,700 · Malezieux APROBADO con tope 49,700 como REVENTA (no cuenta para el cupo de "una compra para entrenar" ni ocupa puesto; si se compra, listar en ventana pico con salida 1,000). Bucur sigue en 24,700 (también reventa). Tope duro para estas dos reventas: el de su fila.
+
+## Sáb 19-dic 21:45 HT — Alineaciones cambiadas (aprobado por Joan) y regla de puestos
+- Liga dom 20-dic (775625019): interiores Choi, Mascort, Lang; extremos TM **Yangki** (antes Kijanowski) y MacDonald. Guardado y verificado.
+- Amistoso mié 23-dic (776504043): interiores Petri, Sandbo, Brunello; extremos TM **Kijanowski** (antes Yangki) y Heinloth. Guardado y verificado.
+- REGLA (Joan 19-dic): jugador listado no ocupa puesto de entrenamiento. Miércoles: si se compra un jugador para entrenar → entra de interior por Petri, y Petri se lista y no juega; si no hay compra → Petri sigue; si Joan decide vender a Petri sin reemplazo → Kijanowski pasa a interior (100 %) y su extremo lo cubre un suplente. Reventas (Bucur, Malezieux) no juegan.
