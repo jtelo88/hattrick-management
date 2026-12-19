@@ -46,3 +46,17 @@ Limitación: las probabilidades salen de 9–12 casos propios; revisar cuando ha
 | dom 20 18:32 | Al-Meslmani | T | D7 Head | 68 d | 2,500 | 8,000 | 35,700 propuesto | espera-aprobacion |
 | dom 20 19:15 | Kolotilin | J | D6 Powerful | 17 d | 1,220 | 5,000 | 27,700 | seguimiento |
 | dom 20 19:48 | Kemna | J | D6 Quick | 9 d | 1,390 | 11,000 | 19,700 | seguimiento |
+
+## Evaluación de la lista enfocada — 19-dic 16:58 HT (precios vistos en ficha)
+Ganancia esperada = prob. de subir × 85 % × venta − precio previsto (si no sube, venta ~5,000–10,000). Todo [inferencia] salvo los precios vistos.
+| Jugador | Visto | Tope | Cierre previsto | Prob. de comprarlo | Venta si sube | Prob. de subir | Ganancia esperada si se compra |
+|---|---|---|---|---|---|---|---|
+| Kolczak (P6, 45 d, TSI 1,460) | sin pujas | 25,700 | 3,000–15,000 | ~80 % | 100,000 | 70 % | ~+50,000 |
+| Johansen (P6, 71 d, TSI 1,770) | sin pujas | 9,700 | 1,000–5,000 | ~85 % | 100,000 | 40 % (2 entrenamientos) | ~+33,000 |
+| Goicolejea (P6, 16 d, TSI 1,230) | 5,000 | 33,700 | 15,000–45,000 | ~55 % | 120,000 | 85 % | ~+57,000 |
+| Al-Meslmani (D7, 68 d, TSI 2,500) | 8,000 | 42,700 | 30,000–120,000 | ~35 % | 150,000 | 45 % | +22,000 a 40,000; +42,000 a 20,000 |
+| Dalmo (P7, 2 d, TSI 2,180) | 24,000 (24 pujas) | 40,400 | 50,000–120,000 | ~15 % | 200,000 | 90 % | ~+113,000 |
+| Wegener (P7, 2 d, TSI 2,210) | 10,000 | 40,400 | 50,000–150,000 | ~15 % | 200,000 | 90 % | ~+113,000 |
+| Dinççınar (D7, 5 d, TSI 1,830) | 4,000 | 40,400 | 50,000–120,000 | ~15 % | 150,000 | 85 % | ~+70,000 |
+| Tran (P6 Technical, 2 d) | 100,980 (65 pujas) | 35,700 | fuera | 0 | | | |
+Notas: (1) Choi es Defensa 7 con lateral 5 y TSI 2,570 y sigue en nivel 7 tras 3 entrenamientos: el TSI 2,500 de Al-Meslmani (mismo perfil) no prueba que esté cerca de subir; por eso su prob. baja a 45 % y se recomienda tope 29,700. (2) Los recién salidos de cantera se van a 40,000–250,000 (Mayeux 42,000+, Isidoro 51,000+, Plöckinger 59,000+, Tran 100,980, Vogt 252,000): subir el tope a 59,700 tampoco los alcanza con seguridad. (3) Kolczak y Johansen necesitan puesto del 100 %: Petri se vende y Sandbo (29 d, con margen) bajaría al 50 % dos semanas.
