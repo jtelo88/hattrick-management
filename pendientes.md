@@ -456,3 +456,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - En seguimiento (HT): Kolczak hoy 22:27 (25,700; 1 puja 1,000) · Johansen dom 07:17 (9,700) · Wegener dom 13:02 (40,400; 11,000) · Goicolejea dom 15:21 (33,700; 7,000) · Dinççınar dom 18:30 (40,400; 4,000) · Al-Meslmani dom 18:32 (29,700; 8,000) · Bogaers dom 19:13 (40,400; 4,000; nuevo).
 - ESPERA SÍ DE JOAN: Bucur (517095839), Jugadas 8 + Pases 6, 64 d, TSI 1,860, cierra dom 21:26 HT, 2,000 visto; tope propuesto 42,700. No pujar sin su sí.
 - Pendiente releer: Croce, Iglesias, Bjelkåsen, Jansse, Appen (cierran esta noche, solo-info).
+
+## Sáb 19-dic 21:30 HT — Bucur aprobado con tope 24,700; búsqueda dirigida a 41–76 días (precio ≤45,000)
+- Búsqueda nueva (añadir a los barridos): /World/Transfers/ con `window.__A={d0:41,d1:76,sk:8,m0:6,m1:8,tsi:0,bid:'45000',pmax:8}` (Pases) y `{d0:41,d1:76,sk:3,m0:7,m1:8,tsi:0,bid:'45000',pmax:8}` (Defensa 7+): 22 y 3 resultados, cubren ~3 días.
+- Añadidos a seguimiento (carácter limpio): Shuhabi dom 14:49 (11,700) · Visarion lun 05:42 (15,700) · Stagraczyński lun 12:40 (15,700) · Salemi lun 20:01 (15,700) · Bodos mar 13:39 (25,700) · Hatim Mohammed mar 20:09 (25,700). Bucur dom 21:26 (24,700).
+- ESPERA SÍ DE JOAN: Malezieux (PM8+P6, 48 d, lun 19:45 HT), tope propuesto 24,700.
+- Descartados: Grgičević (nasty; PM8+P6 TSI 2,980), Ward (controversial; PM8+P6 Technical).
+- Sigue valiendo UNA SOLA COMPRA.
