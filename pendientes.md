@@ -409,3 +409,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Fuera de filtro que se calentaron: Piedade 255,000, Hausberger 225,000.
 - Próximo barrido 11:50 UTC. CAZA 10:24 UTC (Croce).
 - 19-dic 11:25 HT: Croce superado (29,000 a T-10, tope 19,700); sin puja. Siguiente CAZA 12:03 UTC (Vogt 13:13 HT, Isidoro 14:03 HT).
+
+## Sáb 19-dic 12:55 HT — Barrido (34 nuevas; 14,819 conectados)
+- SUPERADOS antes de su cierre (sin puja): Vogt 252,000 · Isidoro 51,000 · Plöckinger 59,000 · Prates 49,000. Croce cerró ≥29,000. Leer precios finales en el barrido de la tarde.
+- Siguen bajo tope: Genovski 2,000 · Mayeux 6,000 · Dalmo 13,000 · Håkansson 1,000 · Kolczak sin pujas · Jansse 13,000 · Appen 3,000 · Tran 27,000 · Fröhlich 7,000 · Wegener 7,000 · Dinççınar 3,000.
+- Nuevos en seguimiento: Goicolejea (20-dic 15:21), Kolotilin (20-dic 19:15), Kemna (20-dic 19:48). Descartado: Trillo (controversial).
+- Lectura: los menores de 10 días con Pases se están yendo a 50,000–250,000 en las últimas horas; el precio de la víspera no dice nada.
+- Próxima CAZA: Genovski 16:49 HT (15:39 UTC), y Mayeux 17:13 / Dalmo 18:04 en la misma tanda.
