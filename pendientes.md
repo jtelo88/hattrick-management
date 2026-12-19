@@ -429,3 +429,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - En seguimiento con tope nuevo: Kolczak 25,700 (hoy 22:27 HT), Johansen 9,700 (dom 07:17 HT), Al-Meslmani 35,700 (dom 18:32 HT).
 - Los barridos ya NO dejan M/T/V en espera: ficha → carácter → watch-add y corregir el tope a mano según la tabla (la herramienta aplica la regla de edad vieja).
 - M y T necesitan puesto del 100 %: el primero comprado ocupa el de Petri (proponer a Joan listar a Petri); un segundo espera al 50 % hasta el 1-ene.
+
+## Sáb 19-dic 16:58 HT — ENFOQUE EN LOS MEJORES + 20 % (pedido por Joan)
+- NIVEL 1 (Pases 7, Defensa 7 o TSI ≥ p75 limpio): tope +20 % → 40,400 (antes 33,700) y TOPE DURO 42,700 (antes 35,700). Vigente YA: Dalmo 40,400 (hoy 18:04 HT), Wegener 40,400, Dinççınar 40,400, Al-Meslmani 42,700. Las tareas CAZA usan la columna tope_ganga; donde su texto diga "nunca más de 35,700" vale 42,700.
+- NIVEL 2 (Pases 6 sin TSI alto) sin cambio: Kolczak 25,700, Tran 35,700, Goicolejea 33,700, Johansen 9,700.
+- FUERA (solo-info, no se puja): Defensa 6 y TSI bajo → Håkansson, Appen, Jansse, Fröhlich, Kolotilin, Kemna. Los barridos ya no añaden Defensa 6 ni TSI < mediana.
+- PROPUESTO a Joan, SIN aprobar: tope 59,700 para el Nivel 1 de ≤40 días (ver respuesta del 19-dic). No aplicar sin su sí.
+- Mayeux iba en 42,000 a T-18 min (31 pujas).
