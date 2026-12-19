@@ -436,3 +436,9 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - FUERA (solo-info, no se puja): Defensa 6 y TSI bajo → Håkansson, Appen, Jansse, Fröhlich, Kolotilin, Kemna. Los barridos ya no añaden Defensa 6 ni TSI < mediana.
 - PROPUESTO a Joan, SIN aprobar: tope 59,700 para el Nivel 1 de ≤40 días (ver respuesta del 19-dic). No aplicar sin su sí.
 - Mayeux iba en 42,000 a T-18 min (31 pujas).
+
+## Sáb 19-dic 17:05 HT — OBJETIVO DE LA RONDA: UNA SOLA COMPRA (Joan: "solo vamos a comprar uno")
+- Sustituye el objetivo de 2. AL PRIMER COMPRADO SE DEJA DE PUJAR: los demás en `seguimiento` pasan a `solo-info` y no se programa más CAZA (los barridos siguen anotando precios). Donde el texto de una tarea diga "2 compras", vale 1.
+- Orden por cierre (HT): Dalmo hoy 18:04 (40,400) · Kolczak hoy 22:27 (25,700) · Johansen dom 07:17 (9,700) · Wegener dom 13:02 (40,400) · Goicolejea dom 15:21 (33,700) · Dinççınar dom 18:30 (40,400) · Al-Meslmani dom 18:32 (42,700; recomendado 29,700, sin respuesta de Joan).
+- El comprado ocupa el puesto del 100 % de Petri (amistoso mié 23-dic, MatchID 776504043, interior) y se propone a Joan la hora para listar a Petri. Sandbo NO se mueve.
+- Los barridos no añaden candidatos nuevos una vez hecha la compra.
