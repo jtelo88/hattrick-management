@@ -442,3 +442,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Orden por cierre (HT): Dalmo hoy 18:04 (40,400) · Kolczak hoy 22:27 (25,700) · Johansen dom 07:17 (9,700) · Wegener dom 13:02 (40,400) · Goicolejea dom 15:21 (33,700) · Dinççınar dom 18:30 (40,400) · Al-Meslmani dom 18:32 (42,700; recomendado 29,700, sin respuesta de Joan).
 - El comprado ocupa el puesto del 100 % de Petri (amistoso mié 23-dic, MatchID 776504043, interior) y se propone a Joan la hora para listar a Petri. Sandbo NO se mueve.
 - Los barridos no añaden candidatos nuevos una vez hecha la compra.
+- 19-dic 17:08 HT: Al-Meslmani tope 29,700 (Joan).
