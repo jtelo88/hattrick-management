@@ -113,3 +113,11 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - **A36 (corrección, 18-dic):** el 14-dic concluí que el tope duro de 35,700 estaba por debajo del mercado. Era prematuro: de 17 subastas seguidas, 8 cerraron por debajo de nuestro tope (6,000–32,000). Los topes sirven si se puja por todos.
 - **A37 (dato, 18-dic):** el precio a T−3 minutos no es el final (Basagot 38,000 → 138,720).
 - **A38 (costo de la pausa, 18-dic):** en cuatro días sin pujar cerraron 8 jugadores bajo tope, entre ellos Danino (Pases 6 Technical) en 15,000 y Amaro Manuel (Defensa 7) en 20,000.
+
+- **A39 (dato, 19-dic) — dos mercados distintos según la edad.** 41 cierres leídos (12–19 dic), Jugadas 7 con Pases/Defensa 6–7 y carácter limpio:
+  - Menores de 30 días: mediana ~150,000 (Heuss 40,000 · Isidoro 59,000 · Håkansson 70,380 con TSI 980 · Plöckinger 100,000 · Mayeux 198,000 · Moyo 213,180 · Dalmo 263,000 · Vogt 299,000 · Aubert 792,000 · Välitalo 1,170,000). Excepciones baratas: Høy 17,000, Danino 15,000.
+  - 30–58 días: muy disperso (6,000 a 147,900; mediana ~32,000).
+  - 59–76 días: mediana ~14,000 (Joorits 2,000 · Fauerby 4,000 · Heinen 9,999 · Polićević 13,000 · Nobre 14,000 · Viart 15,000 · Köhle 22,000 · Yanogo 33,000 · van den Brink 52,035 · Hughes 53,000 · Vu 58,140; fuera de rango Lhakpa Om 308,000 y Soares 384,000).
+  - Dos Pases 7 con TSI alto y 68–70 días se vendieron en 9,999 y 15,000 (Heinen TSI 2,040; Viart TSI 2,740), cuando PM8+Pases 7 se vende en 167,000–320,000 incluso con 80–107 días. Es la clase T: ahí está el margen, no en los recién salidos de cantera.
+  - Consecuencia: nuestra puja en Dalmo (38,000) estaba a 1/7 del cierre. No perseguir menores de 30 días salvo que a T−4 sigan bajo tope.
+- **A40 (dato, 19-dic):** el club retiene 87.45 % de una venta con 14 días de antigüedad del jugador (sube hasta 93 % a las 16 semanas), no 85 % fijo. La ficha propia muestra "Estimated Value" (Cociorvă PM8+D6: 261,800). La ficha de venta permite "Schedule Sale".

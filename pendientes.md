@@ -449,3 +449,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Deadline mar 22-dic 19:51 HT; Asking Price 1,000; 15,088 conectados al listar. El club retiene 87.45 % (no 85 %: sube con los días en el club, máx. 93 % a las 16 semanas). La ficha muestra "Estimated Value: 261,800 US$" [juego].
 - No estaba en ninguna alineación. Tarea "Cierre venta Cociorvă" mar 22-dic 19:05 UTC.
 - La ficha de venta tiene una opción "Schedule Sale" (programar la venta): sirve para cerrar en el día/hora que se quiera sin depender de una tarea; probar en la próxima venta.
+
+## Sáb 19-dic 21:20 HT — Barrido de la tarde + 29 cierres leídos (A39 en docs/aprendizajes.md)
+- Caja 229,001. Compras de la ronda: 0 (objetivo 1).
+- Cierres de hoy: Vogt 299,000 · Dalmo 263,000 · Mayeux 198,000 · Plöckinger 100,000 · Håkansson 70,380 · Isidoro 59,000 · Genovski 12,000 (pujamos 11,000). Croce: la ficha sigue en Maravillas FC, sin traspaso (releer). Prates iba en 183,000 y Tran en 130,560.
+- En seguimiento (HT): Kolczak hoy 22:27 (25,700; 1 puja 1,000) · Johansen dom 07:17 (9,700) · Wegener dom 13:02 (40,400; 11,000) · Goicolejea dom 15:21 (33,700; 7,000) · Dinççınar dom 18:30 (40,400; 4,000) · Al-Meslmani dom 18:32 (29,700; 8,000) · Bogaers dom 19:13 (40,400; 4,000; nuevo).
+- ESPERA SÍ DE JOAN: Bucur (517095839), Jugadas 8 + Pases 6, 64 d, TSI 1,860, cierra dom 21:26 HT, 2,000 visto; tope propuesto 42,700. No pujar sin su sí.
+- Pendiente releer: Croce, Iglesias, Bjelkåsen, Jansse, Appen (cierran esta noche, solo-info).
