@@ -408,3 +408,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Descartados: Vernière y Škarpa (nasty), Balboni (controversial).
 - Fuera de filtro que se calentaron: Piedade 255,000, Hausberger 225,000.
 - Próximo barrido 11:50 UTC. CAZA 10:24 UTC (Croce).
+- 19-dic 11:25 HT: Croce superado (29,000 a T-10, tope 19,700); sin puja. Siguiente CAZA 12:03 UTC (Vogt 13:13 HT, Isidoro 14:03 HT).
