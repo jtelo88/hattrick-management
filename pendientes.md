@@ -401,3 +401,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 ## Vie 18-dic 22:07 HT — SESIÓN RESTAURADA (login de Joan). Host www86, pestaña de fondo tab-1 (la activa `seed` es de Joan)
 - Scripts recreados en tab-1: SR, ROWS2, PG, CL, TH, ST, BID (R3 y RB no; no hacen falta).
 - Nada perdido: no hubo cierres en seguimiento durante la caída. Ronda de pujas del sáb 19-dic sigue en pie (CAZA 10:24 UTC), barrido 03:50 UTC, Cociorvă 18:50 UTC.
+
+## Sáb 19-dic 04:55 HT — Barrido (51 subastas nuevas, 1,919 conectados; host www86)
+- Precios vistos de la lista: Croce 9,000 · Vogt 7,000 · Isidoro 5,000 · Genovski 1,000 · **Plöckinger 30,000** · Mayeux 5,000 · Dalmo 8,000 · Håkansson 1,000 · Jansse 12,000.
+- Añadidos a seguimiento (carácter verificado): Kolczak (22:27, P6 45 d), Prates (22:34, P6 Quick 5 d, ya en 17,000), Appen (23:36, tope 9,700), Tran (20-dic 08:42, P6 Technical, ya en 25,000), Fröhlich (20-dic 09:22, D6 Technical), Wegener (20-dic 13:02, P7), Dinççınar (20-dic 18:30, D7 con TSI 1,830).
+- Descartados: Vernière y Škarpa (nasty), Balboni (controversial).
+- Fuera de filtro que se calentaron: Piedade 255,000, Hausberger 225,000.
+- Próximo barrido 11:50 UTC. CAZA 10:24 UTC (Croce).
