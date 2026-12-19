@@ -463,3 +463,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - ESPERA SÍ DE JOAN: Malezieux (PM8+P6, 48 d, lun 19:45 HT), tope propuesto 24,700.
 - Descartados: Grgičević (nasty; PM8+P6 TSI 2,980), Ward (controversial; PM8+P6 Technical).
 - Sigue valiendo UNA SOLA COMPRA.
+- 19-dic 21:35 HT (Joan): Bodos 33,700 · Hatim Mohammed 30,700 · Malezieux APROBADO con tope 49,700 como REVENTA (no cuenta para el cupo de "una compra para entrenar" ni ocupa puesto; si se compra, listar en ventana pico con salida 1,000). Bucur sigue en 24,700 (también reventa). Tope duro para estas dos reventas: el de su fila.
