@@ -443,3 +443,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - El comprado ocupa el puesto del 100 % de Petri (amistoso mié 23-dic, MatchID 776504043, interior) y se propone a Joan la hora para listar a Petri. Sandbo NO se mueve.
 - Los barridos no añaden candidatos nuevos una vez hecha la compra.
 - 19-dic 17:08 HT: Al-Meslmani tope 29,700 (Joan).
+- 19-dic 18:02 HT: Dalmo — pujamos hasta 38,000 (tope 40,400); reddogsteam 41,000 a T-3; retirada. Compras: 0. Siguiente CAZA 21:17 UTC (Kolczak 22:27 HT, tope 25,700).
