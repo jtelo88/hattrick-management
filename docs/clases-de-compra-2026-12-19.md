@@ -1,5 +1,5 @@
-# Clases de compra y topes — propuesta del 19-dic-2026 (pedida por Joan; PENDIENTE de su sí para los topes nuevos)
-Sustituye la regla de edad de tools/precios.py cuando Joan la apruebe. Tope duro 35,700 sin cambios. Carácter limpio siempre.
+# Clases de compra y topes — APROBADAS por Joan el 19-dic-2026 ("sí, acepto la clase nueva")
+Sustituye la regla de edad de tools/precios.py desde el 19-dic. Tope duro 35,700 sin cambios. Carácter limpio siempre.
 
 ## Lo aprendido que la motiva (lista 12–16 dic contra lista 19-dic)
 - Bajo tope el 12–16 dic: 8 de 19, todos de 23–58 días, TSI 880–1,800, cierres lun–mié. Menores de 10 días: 0 de 5 bajo tope (Heuss 40,000; Vogt 252,000, Isidoro 51,000, Plöckinger 59,000, Prates 49,000 vistos antes del cierre).

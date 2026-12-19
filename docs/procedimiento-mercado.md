@@ -6,6 +6,7 @@ Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO proc
 - Reglas de la casa (docs/operacion.md): la automatización está prohibida salvo autorización; borrador del mensaje de autorización entregado a Joan el 13-dic (lo envía él). Si Hattrick dice que no, todo esto se detiene.
 - Solo medio campo: 17 años con Jugadas 7–8.
 - Menores de 17 días: ENTRAN al programa con el tope normal de su perfil (aprobado por Joan el 18-dic).
+- Clases de compra vigentes desde el 19-dic: docs/clases-de-compra-2026-12-19.md (J joven, M edad media 41–55 d, T TSI alto 41–72 d, V viejo normal). Los topes de M, T y V salen de esa tabla y se escriben a mano en data/watchlist.csv (la herramienta aún aplica la regla de edad antigua).
 - Programa de compras: tope de la herramienta, tope duro 35,700, máximo 2 comprados sin puesto, caja ≥100,000, plantilla ≤30, carácter limpio (ni controversial ni nasty).
 
 ## 1. Barrido (3 al día, cada ~8 h: ~04:00, ~12:00 y ~20:00 UTC)

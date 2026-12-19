@@ -423,3 +423,9 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Barridos: además del filtro joven, buscar en los resultados Jugadas 7 de 41–72 d con precio visto ≤36,000 y TSI ≥ mediana (P6 1,370 · D6 1,320 · D7 1,780 · P7 2,035) con lateral y anotación ≤5; abrir ficha; clase M/T según TSI; estado `espera-aprobacion` hasta el sí.
 - Visto 16:29 HT: Genovski 2,000 · Mayeux 32,000 · Dalmo 22,000.
 - 19-dic 16:50 HT: Genovski cerró en 12,000 (Scarsenal67, autobid); nuestra última puja 11,000 (tope 11,700). Mayeux superado (34,000 > 33,700). Compras de la ronda: 0. Siguiente CAZA 16:54 UTC (Dalmo 18:04 HT, iba en 22,000).
+
+## Sáb 19-dic ~17:00 HT — CLASES M, T y V APROBADAS por Joan (docs/clases-de-compra-2026-12-19.md)
+- Topes: M (41–55 d, TSI ≥ mediana) P6 25,700 · D6 15,700 · D7/P7 33,700. T (41–72 d, TSI ≥ p75 limpio) P6 25,700 · D6 15,700 · D7/P7 35,700. V (56–70 d normal) P6 11,700 · D6 7,700 · D7/P7 19,700. Johansen queda en 9,700 (71 d, solo 2 entrenamientos).
+- En seguimiento con tope nuevo: Kolczak 25,700 (hoy 22:27 HT), Johansen 9,700 (dom 07:17 HT), Al-Meslmani 35,700 (dom 18:32 HT).
+- Los barridos ya NO dejan M/T/V en espera: ficha → carácter → watch-add y corregir el tope a mano según la tabla (la herramienta aplica la regla de edad vieja).
+- M y T necesitan puesto del 100 %: el primero comprado ocupa el de Petri (proponer a Joan listar a Petri); un segundo espera al 50 % hasta el 1-ene.
