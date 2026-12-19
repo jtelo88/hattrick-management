@@ -475,3 +475,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Watchlist: resto a `solo-info`; Bodos y Hatim Mohammed a `espera-aprobacion` (preguntar a Joan); siguen en `seguimiento` SOLO las reventas Bucur (dom 21:26 HT, 24,700) y Malezieux (lun 19:45 HT, 49,700).
 - Petri: venta aceptada por Joan "cuando haya reemplazo" → proponerle listar dom 20-dic ~19:50 HT (cierra mié 23-dic) o llevarlo a nivel 9; ESPERAR su respuesta antes de listar.
 - "Estimated Value" está en todas las fichas: usarlo desde ahora en cada candidato.
+- 19-dic 22:45 HT: Kolczak YA está en la plantilla (29 jugadores); caja 225,557. Amistoso 23-dic guardado y verificado: interiores Kolczak, Sandbo, Brunello; extremos TM Kijanowski, Heinloth. Petri fuera del once; si Joan decide NO venderlo, hay que devolverle un puesto antes del miércoles.
