@@ -483,3 +483,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Sirve de comparación con Cociorvă (cierra mar 22-dic 19:51 HT).
 - Sin respuesta de Joan: si se sigue pujando por Bodos / Hatim Mohammed (martes); siguen en `espera-aprobacion`.
 - 20-dic (Joan): Petri se lista a la hora acordada (mié 23-dic 20:30 HT) SIN pedirle confirmación de nuevo. Solo se le pregunta si no se pudo listar dentro de la franja 19:00–22:30 HT del miércoles (cambiaría el día de cierre).
+
+## Dom 20-dic 03:56 HT — Bodos y Hatim Mohammed EN SEGUIMIENTO (Joan: "si crees que son buen negocio puja por ellos")
+- Tope 42,700 cada uno (tope duro). Motivo: Pases 6 + Defensa 6; Estimated Value 211,660 y 174,150; Lhakpa Om (mismo combo, 67 d) cerró en 308,000.
+- Estimated Value leído: Bucur 170,682 (tope 24,700) · Malezieux 139,050 (tope 49,700) · Petri 177,480 · Kolczak 42,700 · Cociorvă 261,800. La fiabilidad se calibra el martes con el cierre de Cociorvă.
+- Cierres en seguimiento (HT): Bucur dom 21:26 · Malezieux lun 19:45 · Bodos mar 13:39 · Hatim mar 20:09.
+- LÍMITE DE PLANTILLA: hoy 29. Antes de CADA puja comprobar plantilla ≤30 después de la compra (Cociorvă sale el mar 22 a las 19:51 HT si se vende; Petri el sáb 26). Si una compra dejaría 31, no pujar y avisar a Joan.
+- Caja 225,557: mantener ≥100,000 después de cada compra.
