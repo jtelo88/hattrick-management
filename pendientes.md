@@ -518,3 +518,9 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - CAZA programada 20:16 UTC (Bucur). Próximo barrido 21:05 UTC (con cierres y resumen diario).
 - Cantera 20-dic hecha (ver docs/cantera-plantilla.md). Joan recibió evento "Pick a new winger": recomendado Bowen (17a27d, lateral 6) para revender; lo firma él. Si lo firma, plantilla 30.
 - 20-dic 21:16 HT: Bucur SUPERADO (60,000 de asfoot10 a T-10, 26 pujas; tope 24,700). Sin puja. Final se lee en el barrido de 21:05 UTC. Siguiente CAZA: lun 21-dic 09:51 UTC (Laurent 11:01 HT; a las 19:38 HT de hoy iba en 31,000).
+
+## Dom 20-dic 22:20 HT — Barrido de noche + cierres del día (11,705 conectados)
+- A y B, 4 páginas (cubre hasta mar 22-dic ~07:27 HT): 101 nuevas. Sin candidatos nuevos que cumplan (Yüksel 7 d P7 y Završki PM8 28 d descartados: perfiles que cierran >100,000).
+- CIERRES DOMINGO (final vs nuestro tope): Bucur 60,000 (24,700) · Al-Meslmani 306,000 (29,700) · Bogaers 293,000 (40,400) · Wegener 269,000 (40,400) · Fröhlich 309,000 (27,700) · Tran 254,000 (35,700) · Goicolejea 172,000 (33,700) · Kemna 132,600 (19,700) · Dinççınar 119,000 (40,400) · Kolotilin 24,000 (27,700; D6 18 d TSI 1,220, estaba en solo-info) · Shuhabi 7,000 (11,700; 65 d) · Johansen 7,000 (9,700; PM8? 72 d, cerró 07:17 HT). Sábado: Prates 1,189,000 · Jansse 101,000 · Appen 100,980. Kunčík (P6 33 d TSI 1,500) 60,000. Sin venta: Khadk (salida 40,000), Kakpo (50,000), Croce, Lesage.
+- LECTURA: el domingo paga 3–10× nuestros topes en <20 d y en P7; los únicos cierres bajo tope fueron de madrugada/mañana o de 65+ d. Kolotilin (24,000) habría entrado en tope: se perdió por estar en solo-info tras Kolczak.
+- Seguimiento vigente: Laurent lun 11:01 HT (iba 31,000; tope 42,700) · Maier lun 19:39 (0) · Malezieux lun 19:45 (2,000; tope 49,700) · Rochhausen lun 20:02 (0) · Bodos mar 13:39 · Hatim mar 20:09. CAZA programada lun 09:51 UTC.
