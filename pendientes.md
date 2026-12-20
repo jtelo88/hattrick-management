@@ -517,3 +517,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - A y B, 4 páginas cada una (cubre cierres hasta lun 21-dic ~10:37 HT). Sin candidatos nuevos que cumplan criterios. Bucur sigue en 2,000. Laurent (lun 11:01 HT) aún fuera de las 4 páginas.
 - CAZA programada 20:16 UTC (Bucur). Próximo barrido 21:05 UTC (con cierres y resumen diario).
 - Cantera 20-dic hecha (ver docs/cantera-plantilla.md). Joan recibió evento "Pick a new winger": recomendado Bowen (17a27d, lateral 6) para revender; lo firma él. Si lo firma, plantilla 30.
+- 20-dic 21:16 HT: Bucur SUPERADO (60,000 de asfoot10 a T-10, 26 pujas; tope 24,700). Sin puja. Final se lee en el barrido de 21:05 UTC. Siguiente CAZA: lun 21-dic 09:51 UTC (Laurent 11:01 HT; a las 19:38 HT de hoy iba en 31,000).
