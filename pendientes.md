@@ -504,3 +504,7 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Descartados hoy por carácter: Moua, Nisstad, Illig, Bérczes (controversial); Bancsó, Iriskul Uulu, Maça (nasty). Paksu (15 d, D6) cerró 149,000.
 - CONFLICTO DE PLANTILLA: 29 hoy. Bucur (dom) + Malezieux (lun) + 2 del plan = 33. Regla vigente ≤30. Por defecto: PRIORIDAD a compras de entrenamiento sobre reventas; si Bucur entra (30), no se puja más hasta que Joan responda si permite 32 temporal (salen Cociorvă mar, Petri sáb, Yangki/MacDonald al ser sustituidos). PREGUNTADO a Joan.
 - CAZA: orden de cierres = Bucur dom 21:26 → Laurent lun 11:01 → Maier lun 19:39 → Malezieux lun 19:45 → Rochhausen lun 20:02 → Bodos mar 13:39 → Hatim mar 20:09.
+
+## Dom 20-dic 04:20 HT — Joan PERMITE 32 JUGADORES (temporal)
+- Límite de plantilla para pujar: ≤32 (antes 30) hasta el sáb 26-dic; luego vuelve a 30. Donde una tarea CAZA diga "plantilla ≤30", vale 32. Caja ≥100,000 sigue igual.
+- Ya no hay bloqueo entre reventas (Bucur, Malezieux) y compras del plan 50 % (máx. 2 entre Laurent, Maier, Rochhausen, Bodos, Hatim).
