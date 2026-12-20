@@ -130,3 +130,11 @@ Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT f
 - Scout: ya había un prospecto presentado (alguien llamó al scout; no fui yo): **Steven Grove, 16 años, Jugadas 3/?, Anotación ?/5**, marcado como "selected". NO cumple el criterio (15 años + actual ≥5 / potencial ≥6 / especialidad). Pendiente: preguntar a Joan antes de declinar (pudo llamarlo él).
 - Alineación 19-dic (MatchID 147572938, casa vs Verts et pas mûrs) GUARDADA y verificada, 5-3-2, Play creatively: Mier; Updike, Chambón, Castro, Schönau, Barker; Henschel, **Turco** (único interior con potencial de Jugadas desconocido), Ocaña; Rossi, Ho. Suplentes Kalantzis, Shirley, Banker, Schaible. Sin suplente de medio a propósito.
 - Siguiente: 20-dic leer potencial de Jugadas de Turco; 26-dic misma jugada con Rossi; amistoso desde 21-dic; decisión 6-ene.
+
+## Cambios 20-dic-2026 (tras jornada 4, partido 19-dic MatchID 147572938)
+- "Reveal" pulsado. Revelado [juego]: **Turco Jugadas 3/3** (potencial poor) y Pases 3/3; Rossi Pases 3/?. Ningún potencial ≥6 → sin propuesta de cambio de entrenamiento.
+- El prospecto Grove (13-dic) ya no estaba: caducó sin reclutar.
+- Scout llamado 20-dic: **Josh Deacon**, 15a83d, Pases 5/?, Anotación ?/4. Cumple la regla (15 años + actual ≥5) → RECLUTADO (YouthPlayerID 444349185). 18 juveniles. Próxima llamada 27-dic.
+- Alineación 26-dic (MatchID 147572934, fuera vs New Kopist Young) GUARDADA y verificada ("Orders have been saved"), 5-3-2, Play creatively: Mier; Updike, Chambón, Castro, Schönau, Barker; Henschel, **Rossi** (único interior con potencial de Jugadas desconocido), Ocaña; Deacon, Ponte. Suplentes Kalantzis, Shirley, Schaible. Sin suplente de medio.
+- Amistoso juvenil: se puede reservar desde el 21-dic (pendiente para el 27-dic o antes).
+- Balance de Jugadas hasta hoy: Ocaña 4/5, Henschel 3/3, Turco 3/3; faltan Rossi (5/?), Banker (3/?), Deacon. Decisión de continuidad 6-ene.
