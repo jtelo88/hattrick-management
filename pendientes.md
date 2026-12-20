@@ -497,3 +497,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Candidatos limpios: Maier (22 d, lun 19:39 HT) y Rochhausen (25 d, lun 20:02 HT), sin pujas; Bodos (43 d, mar 13:39) y Hatim (51 d, mar 20:09) ya en seguimiento. Descartados: Illig y Bérczes (controversial), Iriskul Uulu y Maça (nasty).
 - Regla propuesta: máximo 2 compras entre esos cuatro; plantilla ≤30; al comprar, el nuevo toma el puesto de MacDonald (primero) o Yangki, y a esos dos se les lista con salida 1,000 o se decide despido con el sí de Joan.
 - Estimated Value NO es fiable todavía: Rochhausen (PM7 P6, 25 d) 365,282 contra Kolczak (mismo perfil, 45 d) 42,700.
+
+## Dom 20-dic 04:15 HT — PLAN PUESTOS 50 % APROBADO por Joan ("Aplica el plan"; pidió evaluar +10–20 % por caso)
+- Topes finales: Laurent 42,700 (nuevo; D6, 19 d, TSI 1,760, clase T nivel 1, limpio; lun 21-dic 11:01 HT) · Maier 29,700 (lun 19:39 HT) · Rochhausen 29,700 (lun 20:02 HT) · Bodos 42,700 (mar 13:39 HT) · Hatim 42,700 (mar 20:09 HT). MÁXIMO 2 COMPRAS entre estos cinco; al segundo, el resto pasa a solo-info.
+- Por qué +20 % y no más en Maier/Rochhausen: TSI 1,020 (forma 5) y 1,160 (forma 7), bajo la mediana P6 (1,370) = subnivel bajo. Comparables del mismo perfil 20–28 d: Witowski 13,000 (TSI 930, vie 23:37), Doumbia 20,000 (D6, sáb 20:13), Gustafsson 39,001 (TSI 1,290, lun 19:15). Lesage y Croce: sin venta registrada.
+- Descartados hoy por carácter: Moua, Nisstad, Illig, Bérczes (controversial); Bancsó, Iriskul Uulu, Maça (nasty). Paksu (15 d, D6) cerró 149,000.
+- CONFLICTO DE PLANTILLA: 29 hoy. Bucur (dom) + Malezieux (lun) + 2 del plan = 33. Regla vigente ≤30. Por defecto: PRIORIDAD a compras de entrenamiento sobre reventas; si Bucur entra (30), no se puja más hasta que Joan responda si permite 32 temporal (salen Cociorvă mar, Petri sáb, Yangki/MacDonald al ser sustituidos). PREGUNTADO a Joan.
+- CAZA: orden de cierres = Bucur dom 21:26 → Laurent lun 11:01 → Maier lun 19:39 → Malezieux lun 19:45 → Rochhausen lun 20:02 → Bodos mar 13:39 → Hatim mar 20:09.
