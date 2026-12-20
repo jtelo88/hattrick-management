@@ -476,3 +476,9 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Petri: venta aceptada por Joan "cuando haya reemplazo" → proponerle listar dom 20-dic ~19:50 HT (cierra mié 23-dic) o llevarlo a nivel 9; ESPERAR su respuesta antes de listar.
 - "Estimated Value" está en todas las fichas: usarlo desde ahora en cada candidato.
 - 19-dic 22:45 HT: Kolczak YA está en la plantilla (29 jugadores); caja 225,557. Amistoso 23-dic guardado y verificado: interiores Kolczak, Sandbo, Brunello; extremos TM Kijanowski, Heinloth. Petri fuera del once; si Joan decide NO venderlo, hay que devolverle un puesto antes del miércoles.
+
+## Dom 20-dic ~03:40 HT — VENTA DE PETRI PROGRAMADA (sí de Joan)
+- Listar mié 23-dic 20:30 HT (19:30 UTC; 14:30 Florida) con salida 1,000 → cierra SÁB 26-dic 20:30 HT. Tarea "Listar a Petri". Motivo: sábado es el día con más conectados (13,500–15,000) y cierre de fin de semana conviene al comprador que entrena.
+- Petri hoy: Jugadas 8, Pases 6, 45 d, forma excelente, Estimated Value 177,480; comprado 1-dic por 1,000; venta esperada 100,000–175,000. No juega ni entrena hasta venderse.
+- Sirve de comparación con Cociorvă (cierra mar 22-dic 19:51 HT).
+- Sin respuesta de Joan: si se sigue pujando por Bodos / Hatim Mohammed (martes); siguen en `espera-aprobacion`.
