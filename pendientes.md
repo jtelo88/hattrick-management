@@ -508,3 +508,7 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 ## Dom 20-dic 04:20 HT — Joan PERMITE 32 JUGADORES (temporal)
 - Límite de plantilla para pujar: ≤32 (antes 30) hasta el sáb 26-dic; luego vuelve a 30. Donde una tarea CAZA diga "plantilla ≤30", vale 32. Caja ≥100,000 sigue igual.
 - Ya no hay bloqueo entre reventas (Bucur, Malezieux) y compras del plan 50 % (máx. 2 entre Laurent, Maier, Rochhausen, Bodos, Hatim).
+
+## Dom 20-dic 04:58 HT — Barrido de madrugada (2,023 conectados, semana 6)
+- A y B, 4 páginas cada una (cubre cierres hasta lun 21-dic ~08:57 HT): 58 nuevas, 12 actualizadas (total 649). Sin candidatos nuevos que cumplan criterios.
+- Precios vistos en seguimiento: Bucur 2,000. Próximo barrido 12:03 UTC. Texto de la tarea CAZA actualizado al plan 50 % (máx. 2 compras, plantilla ≤32).
