@@ -490,3 +490,10 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Cierres en seguimiento (HT): Bucur dom 21:26 · Malezieux lun 19:45 · Bodos mar 13:39 · Hatim mar 20:09.
 - LÍMITE DE PLANTILLA: hoy 29. Antes de CADA puja comprobar plantilla ≤30 después de la compra (Cociorvă sale el mar 22 a las 19:51 HT si se vende; Petri el sáb 26). Si una compra dejaría 31, no pujar y avisar a Joan.
 - Caja 225,557: mantener ≥100,000 después de cada compra.
+
+## Dom 20-dic 04:10 HT — PLAN PARA LOS DOS PUESTOS DEL 50 % (Yangki, MacDonald) — PROPUESTO, espera sí de Joan
+- Idea: los puestos del 50 % son sala de espera hacia el 100 % (se liberan Choi 1-ene, Mascort y Brunello 8-ene, Lang al subir). Perfil: 20–45 días, Jugadas 7 + Pases 6 (o doble secundaria), carácter limpio, precio ≤ ~25,000.
+- Búsqueda usada: `{d0:18,d1:50,sk:8,m0:6,m1:8,tsi:0,bid:'30000',pmax:7}` → 9 resultados hasta el 22-dic.
+- Candidatos limpios: Maier (22 d, lun 19:39 HT) y Rochhausen (25 d, lun 20:02 HT), sin pujas; Bodos (43 d, mar 13:39) y Hatim (51 d, mar 20:09) ya en seguimiento. Descartados: Illig y Bérczes (controversial), Iriskul Uulu y Maça (nasty).
+- Regla propuesta: máximo 2 compras entre esos cuatro; plantilla ≤30; al comprar, el nuevo toma el puesto de MacDonald (primero) o Yangki, y a esos dos se les lista con salida 1,000 o se decide despido con el sí de Joan.
+- Estimated Value NO es fiable todavía: Rochhausen (PM7 P6, 25 d) 365,282 contra Kolczak (mismo perfil, 45 d) 42,700.
