@@ -482,3 +482,4 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - Petri hoy: Jugadas 8, Pases 6, 45 d, forma excelente, Estimated Value 177,480; comprado 1-dic por 1,000; venta esperada 100,000–175,000. No juega ni entrena hasta venderse.
 - Sirve de comparación con Cociorvă (cierra mar 22-dic 19:51 HT).
 - Sin respuesta de Joan: si se sigue pujando por Bodos / Hatim Mohammed (martes); siguen en `espera-aprobacion`.
+- 20-dic (Joan): Petri se lista a la hora acordada (mié 23-dic 20:30 HT) SIN pedirle confirmación de nuevo. Solo se le pregunta si no se pudo listar dentro de la franja 19:00–22:30 HT del miércoles (cambiaría el día de cierre).
