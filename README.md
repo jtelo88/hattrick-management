@@ -35,6 +35,8 @@ Control y documentación de **Satoshian FC** (Hattrick.org, TeamID 3524617, seri
 | `tools/proyeccion.py` + `data/estimacion-juego.csv` | Subnivel de cada jugador, fecha de subida al 100 % y al 50 %, y ojeador de candidatos |
 | `tools/tsi.py` | TSI esperado de un perfil y subnivel estimado por TSI |
 | `tools/puestos.py` + `data/plan-puestos.csv` | Reparto semanal de puestos de entrenamiento y valor esperado de la cartera |
+| `tools/psicotsi.py`, `tools/htms.py` | Subnivel por TSI (PsicoTSI) y puntos HTMS, portados de Foxtrick |
+| `tools/calificaciones.py` | Calificaciones por sector y mejor alineación, portado de Hattrick Organizer |
 | `tools/venta.py` | Neto de una venta, precio de tablas y hora de listado |
 | `tools/estadio.py` | Capacidad y reparto ideal del estadio |
 | `tools/aporte.py`, `tools/entrenamiento.py` | Aporte por puesto y fórmula de velocidad de entrenamiento |

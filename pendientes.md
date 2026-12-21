@@ -95,3 +95,10 @@
 - `puestos.py`: sin compras quedan puestos vacíos desde el 15-ene. Con Maier+Rochhausen por Yangki+MacDonald la cartera esperada sube de ~1,173,000 a ~1,386,000; con Bodos+Hatim, ~1,547,000 (valor objetivo de 200,000 para ellos es [inferencia]).
 - Estadio: tamaño correcto (594 socios → 11,880 ideal; tenemos 12,000). No tocar.
 - Sugerencia del planificador para el amistoso del 23-dic: Heinloth de interior (100 %) y Sandbo al 50 %; casi empate en prioridad, no se cambió.
+
+## Lun 21-dic ~07:40 HT — más herramientas (pedido de Joan): calificaciones, PsicoTSI, HTMS; comparativa de código abierto
+- `tools/calificaciones.py` (puerto del modelo de HO!): validado con la liga del 20-dic, 5 de 7 sectores dentro de ±0.2. `tools/psicotsi.py` y `tools/htms.py` (portados de Foxtrick). Fichas en `docs/herramientas/`; comparativa en `docs/herramientas/comparativa.md`.
+- PsicoTSI y tsi.py coinciden: **Kolczak ~7.40–7.49** (el juego asume 7.07–7.17) → puede subir 1–2 entrenamientos antes. Candidatos todos en subnivel ~0 (Laurent 7.19, Maier 7.03, Rochhausen 7.01, Bodos 7.05, Hatim 7.28; Malezieux 8.03).
+- HTMS actual: Bodos 488, Laurent 470, Hatim 463 (más competencia esperable) · Rochhausen 396, Maier 390.
+- Alineación sugerida por `optimizar` para liga: Gilland en vez de Atwood arriba y Peterson/Whitaker cambiados de lado; revisar el 25-dic al alinear el 27-dic.
+- Espíritu de equipo: composed. Confianza: decent. (para `calificaciones.py`: 4.5 y 4.5)

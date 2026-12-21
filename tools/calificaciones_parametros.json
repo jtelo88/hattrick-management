@@ -1,0 +1,977 @@
+{
+"fuente": "Hattrick Organizer, core/rating/RatingPredictionModel.java (commit 42716f8, 13-dic-2026); fórmulas de Schum. LGPL.",
+"parametros": [
+{
+"set": "SIDE_DEFENCE",
+"skill": "KEEPER",
+"sector": "Goal",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.61
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Goal",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.25
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.52
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.4
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.81
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "MIDDLE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.26
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "MIDDLE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.2
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.92
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.74
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 1.0
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.75
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.19
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.09
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.27
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.24
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "MIDDLE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.095
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "MIDDLE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.045
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "MIDDLE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.135
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.35
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.22
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.61
+},
+{
+"set": "SIDE_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.29
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "KEEPER",
+"sector": "Goal",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.87
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Goal",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.35
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 1.0
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.73
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "CentralDefence",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.67
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.38
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.35
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.43
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Back",
+"side": "NONE",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.7
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.4
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.16
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.58
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.33
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.2
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.13
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.25
+},
+{
+"set": "CENTRAL_DEFENCE",
+"skill": "DEFENDING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.25
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "CentralDefence",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.25
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "CentralDefence",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.4
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "CentralDefence",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.15
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Back",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.15
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Back",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.2
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Back",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.1
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Back",
+"side": "NONE",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.2
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 1.0
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.95
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.95
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.9
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.45
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.3
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.3
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.55
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.25
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.35
+},
+{
+"set": "MIDFIELD",
+"skill": "PLAYMAKING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.15
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.33
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.49
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.18
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.23
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.11
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.13
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.05
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "NONE",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.16
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.33
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.53
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.23
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "SCORING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.22
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "SCORING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.31
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "SCORING",
+"sector": "InnerMidfield",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.13
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 1.0
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.56
+},
+{
+"set": "CENTRAL_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.66
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "MIDDLE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.13
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "MIDDLE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.18
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "MIDDLE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.07
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.14
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.31
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": "Technical",
+"v": 0.41
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.26
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.36
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.14
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.31
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.26
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.29
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.21
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.15
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.21
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "PASSING",
+"sector": "Forward",
+"side": "OPPOSITE_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.06
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "CentralDefence",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.26
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.59
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 0.69
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.45
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Back",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.35
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "InnerMidfield",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.59
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.86
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "OFFENSIVE",
+"spec": null,
+"v": 1.0
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.69
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Wing",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_MIDDLE",
+"spec": null,
+"v": 0.74
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Forward",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.24
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.13
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Forward",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.64
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "WINGER",
+"sector": "Forward",
+"side": "OPPOSITE_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.21
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "NORMAL",
+"spec": null,
+"v": 0.27
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "NONE",
+"beh": "DEFENSIVE",
+"spec": null,
+"v": 0.13
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "OPPOSITE_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.19
+},
+{
+"set": "SIDE_ATTACK",
+"skill": "SCORING",
+"sector": "Forward",
+"side": "THIS_SIDE_ONLY",
+"beh": "TOWARDS_WING",
+"spec": null,
+"v": 0.51
+}
+]
+}
