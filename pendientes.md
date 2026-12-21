@@ -118,3 +118,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Límite del método: el TSI no separa el subnivel de Jugadas del de las secundarias; con muchas secundarias altas el rango se abre (Ramberg). Fiable con secundarias bajas (Acton, Rogaciov).
 - Compiten por los 2 puestos del 50 % con Laurent/Maier/Rochhausen/Bodos/Hatim (subnivel ~0, necesitan 5 al 100 %). Los de subnivel alto sí rinden al 50 %.
 - Reserva del mismo tipo que Acton: Geurts 518771254 (61 d, Head, P5 W6, ~7.9; cierra mié 23 08:30 HT). Helgesen 518755274 (64 d, D6, ~7.56) solo sirve al 100 %.
+
+## Lun 21-dic — Joan APRUEBA pujar por Saracco ("incluso paga más de ser necesario")
+- Saracco 518745718 pasa a `seguimiento`, tope duro **39,700** (subido desde 29,700 por su instrucción; no dio cifra, el número lo fijé yo: deja ~12,000 de margen sobre la venta neta esperada de ~51,700). Cierra mar 22-dic 20:00 HT (14:00 Florida).
+- Cuenta como una de las 2 compras del plan de puestos del 50 % (quedaría 1 entre Laurent/Maier/Rochhausen/Bodos/Hatim). Caja ≥100,000 tras cada puja; plantilla ≤32.
+- Si se gana: alinearlo de mediocampista en el amistoso del mié 23-dic, entrena vie 25-dic, y proponer listado ese mismo día si sube.
+- Ramberg y Acton: sin respuesta de Joan → NO pujar.
