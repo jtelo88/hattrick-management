@@ -84,3 +84,11 @@ Ferrán: comprado 11,000 (PM7 D6 Technical, 17a61d, TSI 1,240 con forma 5); subi
 4. **Al cambiar de plan, revisar los `solo-info`** de la watchlist que encajen en el plan nuevo antes del siguiente cierre. [A47]
 5. **Herramientas externas:** solo las del catálogo CHPP y solo si Joan las autoriza él mismo en `chpp.hattrick.org`. [`docs/herramientas-externas.md`]
 6. Los topes vigentes y el límite de plantilla del momento están en `pendientes.md`; las clases de compra, en `docs/clases-de-compra-2026-12-19.md`.
+
+## 10. Decidir con las herramientas (obligatorio desde el 21-dic-2026) [Joan]
+Ninguna propuesta de compra, venta o reparto de puestos se hace sin correr antes las herramientas propias. Detalle y uso: `docs/herramientas/README.md`.
+1. **Compra (tope):** mediana de Transfer Compare del candidato y del perfil al que llegaría → `tools/tsi.py` (índice TSI y subnivel) → `tools/proyeccion.py scout` (cuándo sube y con qué edad) → `tools/puestos.py --con …` (si hay puesto y cuánto suma a la cartera). El tope sale de ahí y se cita en la propuesta.
+2. **Venta:** mediana de Transfer Compare del día → `tools/venta.py listar` (hora) y `neto` (cuánto queda).
+3. **Puestos y alineaciones de la semana:** `tools/proyeccion.py equipo` y `tools/puestos.py`; se alinea según su tabla salvo motivo anotado.
+4. **Viernes tras el entrenamiento:** releer Training estimation, añadirla a `data/estimacion-juego.csv`, actualizar `data/plantilla.csv` y correr `proyeccion.py equipo`, `tsi.py equipo` y `puestos.py`.
+5. Si una herramienta falla o contradice al juego, se dice en el reporte y se anota en `docs/aprendizajes.md`.

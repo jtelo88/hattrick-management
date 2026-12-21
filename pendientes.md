@@ -87,3 +87,11 @@
 - Joan no quiere HO! en su Mac → `tools/proyeccion.py` (subnivel por rango y fechas de subida; modo `scout`).
 - Hallazgos de la herramienta: (1) **Kijanowski al 50 % subiría el 5-feb con 102 días: no llega**; necesita 4 entrenamientos al 100 % (15-ene, 81 d). (2) Kolczak, Petri y Sandbo tampoco llegan al 50 %. (3) Un Jugadas 7 comprado con 43–51 días (Bodos, Hatim) solo sirve al 100 %: al 50 % subiría con 110–118 días. (4) Maier (22 d) con plan 50,50,100 sube el 29-ene con 61 días.
 - Pendiente de proponer a Joan: reparto de puestos del 100 % desde el 1-ene (se liberan Choi y Lang) entre Kijanowski, Heinloth y las compras.
+
+## Lun 21-dic ~07:00 HT — herramientas clonadas de HO! y regla de uso obligatorio (pedido de Joan)
+- Nuevos: `tools/tsi.py`, `tools/puestos.py`, `tools/venta.py`, `tools/estadio.py` (+ `proyeccion.py`). Fichas en `docs/herramientas/`. Regla: `docs/reglas.md` §10.
+- **TODA tarea programada que proponga compra, venta o puestos debe correrlas y citar el resultado**, aunque su texto no lo diga.
+- Lecturas de hoy: índice TSI de los candidatos 13–27 % (Laurent 24 %, Maier 17 %, Rochhausen 13 %, Bodos 27 %, Hatim 24 %, Malezieux 18 %): todos recién subidos, subnivel ~0 → 5 entrenamientos al 100 % para subir. Kolczak índice 36 %: puede subir antes de lo que dice el juego.
+- `puestos.py`: sin compras quedan puestos vacíos desde el 15-ene. Con Maier+Rochhausen por Yangki+MacDonald la cartera esperada sube de ~1,173,000 a ~1,386,000; con Bodos+Hatim, ~1,547,000 (valor objetivo de 200,000 para ellos es [inferencia]).
+- Estadio: tamaño correcto (594 socios → 11,880 ideal; tenemos 12,000). No tocar.
+- Sugerencia del planificador para el amistoso del 23-dic: Heinloth de interior (100 %) y Sandbo al 50 %; casi empate en prioridad, no se cambió.

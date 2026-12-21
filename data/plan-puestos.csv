@@ -1,0 +1,13 @@
+jugador,player_id,estado,nivel_objetivo,valor_hoy,valor_objetivo,fuente_valor
+Choi,516944810,entrena,8,89500,200000,hoy: TC 21-dic PM7+D7+W; objetivo: PM8+D7 (280,000 el 1-dic) con descuento [inferencia]
+Lang,517853821,entrena,8,12500,59120,TC 21-dic PM7+D6+Sc → PM8+D6
+Mascort,518365491,entrena,9,165500,240000,hoy: TC 21-dic; objetivo: PM9+P6+Sc (393,500 el 4-dic) −40 % [inferencia]
+Brunello,518501083,entrena,8,139500,200000,hoy: TC 21-dic PM7+D7; objetivo: PM8+D7 con descuento [inferencia]
+Sandbo,518249626,entrena,9,129000,220000,hoy: TC 21-dic; objetivo: PM9+P6 (368,500 el 4-dic) −40 % [inferencia]
+Kolczak,518708919,entrena,8,16000,109750,TC 21-dic PM7+P6+W → PM8+P6+W
+Heinloth,518268771,entrena,8,12500,59120,TC 21-dic (sin contar Technical)
+Kijanowski,518378129,entrena,8,12500,59120,TC 21-dic PM7+D6 → PM8+D6
+Yangki,518180757,entrena,8,4300,13000,Estimated Value y mono PM8 (A27)
+MacDonald,518291831,entrena,8,4500,13000,Estimated Value y mono PM8 (A27)
+Petri,517914203,venta,8,129000,129000,se lista 23-dic
+Cociorvă,518217232,venta,8,59120,59120,en venta

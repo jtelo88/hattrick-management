@@ -69,6 +69,8 @@ Hattrick Organizer es de código abierto y su fórmula de entrenamiento (Schum) 
 - **`tools/proyeccion.py scout --nivel 7 --edad-dias 22 --plan 50,50,100 --perfil PM8+P6`** — para un candidato del mercado: cuándo subiría con cada plan de puestos y la mediana de venta del perfil al que llegaría.
 - Mantenimiento: cada viernes, tras el entrenamiento, se relee Training estimation y se añade a `data/estimacion-juego.csv`.
 
+Desde el 21-dic hay además `tsi.py`, `puestos.py`, `venta.py` y `estadio.py`. Inventario, fichas de uso y qué módulos de HO! faltan por clonar: `docs/herramientas/README.md`.
+
 Límites: para un jugador comprado que aún no subió con nosotros, el juego supone que nunca entrenó, así que el subnivel calculado es un mínimo. Afinarlo con el TSI es el siguiente paso (tenemos TSI antes y después de cada subida en `data/entrenamientos.csv`).
 
 Otra vía, sin evaluar: pedir una licencia de desarrollador CHPP para leer nuestros datos por la API en vez de por pantalla. Requiere solicitud y aprobación de Hattrick. [incierto]

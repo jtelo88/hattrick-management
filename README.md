@@ -8,6 +8,7 @@ Control y documentación de **Satoshian FC** (Hattrick.org, TeamID 3524617, seri
 2. `docs/reglas.md` — reglas vigentes. Manda sobre cualquier apunte viejo.
 3. `docs/precios.md` — cómo se decide cuánto pagar y en cuánto vender.
 4. `docs/guia-web-hattrick.md` — qué se puede hacer en la web del juego y dónde.
+5. `docs/herramientas/README.md` — herramientas propias y cuándo es obligatorio usarlas.
 
 ## Mapa del repositorio
 
@@ -30,7 +31,12 @@ Control y documentación de **Satoshian FC** (Hattrick.org, TeamID 3524617, seri
 | `docs/referencia/` | Base de conocimiento del juego por área (empezar por `00-indice-y-fuentes.md`) |
 | `tools/navegador-scripts.md` | Scripts de lectura para el navegador (búsqueda, fichas, pujas, Transfer Compare) |
 | `tools/mercado.py`, `tools/precios.py` | Ingesta de barridos, cierres, seguimiento, resúmenes |
+| `docs/herramientas/` | **Una ficha por script**: para qué sirve, cómo se usa, cómo leerlo y sus límites |
 | `tools/proyeccion.py` + `data/estimacion-juego.csv` | Subnivel de cada jugador, fecha de subida al 100 % y al 50 %, y ojeador de candidatos |
+| `tools/tsi.py` | TSI esperado de un perfil y subnivel estimado por TSI |
+| `tools/puestos.py` + `data/plan-puestos.csv` | Reparto semanal de puestos de entrenamiento y valor esperado de la cartera |
+| `tools/venta.py` | Neto de una venta, precio de tablas y hora de listado |
+| `tools/estadio.py` | Capacidad y reparto ideal del estadio |
 | `tools/aporte.py`, `tools/entrenamiento.py` | Aporte por puesto y fórmula de velocidad de entrenamiento |
 
 ### Estado del club

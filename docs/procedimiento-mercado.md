@@ -1,6 +1,7 @@
 # Procedimiento estándar de mercado — medios de 17 años
 Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO procedimiento vigente para datos de mercado, pujas y compra-venta. Sustituye a docs/historico/base-de-precios.md y a docs/historico/plan-pujas-baratas.md; los topes siguen saliendo de `tools/precios.py` (docs/historico/inteligencia-de-precios.md) y las clases de docs/historico/estrategia-subvalorados.md.
 
+> **Herramientas obligatorias** (`docs/reglas.md` §10): todo candidato nuevo pasa por `tools/tsi.py`, `tools/proyeccion.py scout` y `tools/puestos.py --con` antes de proponer su tope.
 > Antes de fijar un tope o un precio de venta: mediana de Transfer Compare del día (`docs/precios.md`). Límite de plantilla y topes del momento: `pendientes.md`.
 
 ## Límites que no se tocan
