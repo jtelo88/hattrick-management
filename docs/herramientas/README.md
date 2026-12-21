@@ -50,3 +50,7 @@ Toda propuesta a Joan que toque compras, ventas o puestos debe citar el resultad
 - Si un resultado de las herramientas contradice lo que luego pasa en el juego, se anota en `docs/aprendizajes.md` y se corrige la herramienta.
 
 Comparación con otros proyectos de código abierto (HO!, Foxtrick, pyCHPP…): [comparativa](comparativa.md).
+
+
+## Añadido 21-dic-2026
+- [`sueldo.py`](sueldo.md) — subnivel de Jugadas el día del cumpleaños a partir del sueldo (segundo estimador, independiente del TSI). **Uso obligatorio** en toda compra 'cerca de subir'.

@@ -148,3 +148,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Soykök (79,000) y Ramberg (52,700): NO aprobados, siguen en espera.
 - Verificado 16:14 HT: caja 222,581; plantilla 29. Peor caso (los 4 al tope): caja 110,781 (≥100,000 ok); plantilla 33 → solo cabe el 4º (Zanetti) si antes se vendió Cociorvă (mar 22 19:51) o Joan no fichó al extremo del secretario; comprobar antes de pujar por Zanetti.
 - Puestos: Saracco y Geurts toman los del 50 % de MacDonald y Yangki (amistoso mié 23 → entrenan vie 25). Malezieux juega el amistoso solo para poder listarse. Zanetti entra al puesto que libere la primera venta.
+
+## Lun 21-dic 19:15 HT — Codex + Manual no escrito leídos; cantera; amistosos (pedido de Joan)
+- Amistoso JUVENIL: retados Verts et pas mûrs, FC Mjuk Plast y New Kopist Young para mié 23-dic 12:00 HT (en casa, reglas normales) + equipo añadido al pool de amistosos (cualquier país; intervalo 22-dic 19:10 → 25-dic 10:00). PENDIENTE: ver cuál se confirma y poner alineación (misma lógica de revelar potenciales).
+- Amistoso del PRIMER EQUIPO: reservado mié 23-dic 23:20 (Great Swamp Soccer Association). El reingreso automático al pool es de Supporter (vence 23-dic) → desde el jue 24-dic comprobar a mano cada semana (regla nueva en `docs/reglas.md`).
+- Cantera: nadie es promovible hasta dentro de 85 días. Promociones sin límite semanal confirmado por editorial oficial. Entrenamiento (Pases + Jugadas) y ojeador ("cualquier tipo") ya estaban como recomienda la comunidad: sin cambios.
+- Herramienta nueva `tools/sueldo.py` (A53). Resultados en `docs/herramientas/sueldo.md`.
+- Para decidir Joan: (a) la regla de no comprar controversial/nasty solo protege el ánimo (47 %/69 % de riesgo de baja); (b) más ojeadores en cantera (+5,000/semana cada uno).

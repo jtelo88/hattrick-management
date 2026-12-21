@@ -26,3 +26,8 @@
 
 ## Nuestro estado [juego]
 Satoshian Academy, 15 jugadores, 1 scout (Randy Green, mediocampistas, Florida), liga Global Fun Academy (3 de 4 equipos), entrenamiento Playmaking + Passing. Detalle en `docs/cantera-plantilla.md`.
+
+
+## Correcciones 21-dic-2026
+- Promociones: ya NO hay límite de una por semana (editorial oficial 13-nov-2024) [oficial vía Manual no escrito].
+- Amistoso juvenil: entrena el 80 % de un partido de liga [comunidad, HT-Tasos]. Solo se puede jugar uno cada tres semanas → reservar siempre.

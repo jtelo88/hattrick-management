@@ -92,3 +92,6 @@ Ninguna propuesta de compra, venta o reparto de puestos se hace sin correr antes
 3. **Puestos y alineaciones de la semana:** `tools/proyeccion.py equipo` y `tools/puestos.py`; se alinea según su tabla salvo motivo anotado. En liga, el resto de puestos sale de `tools/calificaciones.py optimizar`, y después del partido se corre `predecir --real` para medir el error.
 4. **Viernes tras el entrenamiento:** releer Training estimation, añadirla a `data/estimacion-juego.csv`, actualizar `data/plantilla.csv` y correr `proyeccion.py equipo`, `tsi.py equipo` y `puestos.py`.
 5. Si una herramienta falla o contradice al juego, se dice en el reporte y se anota en `docs/aprendizajes.md`.
+
+- (21-dic) Compras 'cerca de subir': además de TSI y Transfer Compare, correr `tools/sueldo.py`; si el sueldo y el TSI no coinciden en subnivel alto, bajar el tope o descartar.
+- (21-dic) [Joan] **Siempre buscar amistoso**, del primer equipo y de la cantera: comprobar cada semana que hay uno reservado; si no, entrar al pool de amistosos y retar rivales. El reingreso automático al pool del primer equipo depende de Supporter (vence 23-dic): desde entonces, hacerlo a mano cada jueves.

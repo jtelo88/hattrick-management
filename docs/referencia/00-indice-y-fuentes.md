@@ -39,3 +39,4 @@ Cada dato lleva una etiqueta. **Si dos fuentes chocan, gana la de más arriba.**
 - No hay forma de confirmar los números de [comunidad] sin datos propios: se irán validando con "Predict ratings" y con las actualizaciones semanales.
 
 - `10-hattrick-codex.md` — revisión de hattrickcodex.com (21-dic-2026): hallazgos nuevos, confirmaciones y herramientas enlazadas.
+- `11-manual-no-escrito.md` — lectura del Manual no escrito del foro (21-dic-2026): traspasos y ánimo, reservas de la junta, cantera, sueldos, entrenador.
