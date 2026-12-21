@@ -129,3 +129,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - 145 pujas; ganó FK Kozara Gradiska (el mismo que iba ganando a Miró en 334,000). A las 10:51 HT ya iba en 391,000: nunca estuvo al alcance. Leído a 11:01:25 HT, la ficha aún no mostraba el traspaso [incierto si hubo una puja más].
 - Confirma A-nueva: los de <25 días con TSI alto se pagan 300,000+ aunque el subnivel estimado sea ~0 (PsicoTSI 7.19). No sirven ni como plan 50 % ni como flip.
 - Siguen en seguimiento: Maier 19:39, Malezieux 19:45, Rochhausen 20:02 (tarea 18:29 UTC); mar 22: Bodos 13:39, Saracco 20:00 (tarea propia), Hatim 20:09. Compras del plan: 0 de 2.
+
+## Lun 21-dic 11:35 HT — 2º barrido "cerca de subir" (pedido de Joan: optimizar ganancia/semana con flips de 1–2 semanas) — ESPERA SÍ
+- 98 subastas leídas (17 a, 25–95 d, Jugadas 7–8, Pases ≥5 o Defensa ≥6, TSI ≥1,500, puja ≤150,000) → `data/mercado-subastas.csv`. Subnivel con `psicotsi.py` + fórmula TSI en tres supuestos de secundarias (.99/.5/.0). Medianas destino en `data/medianas-perfil.csv` (A50).
+- Propuestos (watchlist `espera-aprobacion`): Geurts 7,700 (cierra mié 23 08:30 HT), Zanetti 14,700 (jue 24 03:30 HT), Soykök solo a 79,000 (mié 23 21:11 HT), Ramberg 52,700 (mié 23 11:46 HT). Saracco ya aprobado (39,700).
+- Descartados: Tompor (nasty), Marli/Gris (controversial), Järvistö (nasty); Ratsihoarana, Principato, Wurm (≥89 d); Schalsch (80 d y cierra tras el amistoso); Narducci (77 d, cerraba 12:20 HT sin tiempo de aprobación); Acton (ya en 16,000).
+- PREGUNTA ABIERTA a Joan: ¿los 2 puestos del 50 % pasan a flips (y se deja de pujar por Maier/Rochhausen/Bodos/Hatim, subnivel ~0)? La tarea de las 18:29 UTC puja por Maier/Rochhausen si no responde.
