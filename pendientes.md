@@ -180,3 +180,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Gris 518763560 → `seguimiento`, tope duro **29,700** (subido desde 24,700; el número lo fijé yo: con Saracco 39,700 + Gris 29,700 + Geurts 7,700 la caja queda en ~102,000, justo sobre el piso). Cierra mar 22-dic 21:24 HT (15:24 Florida). CONTROVERSIAL: 47 % de riesgo de baja de ánimo (Joan avisado).
 - Tarea propia programada mar 22-dic 20:10 UTC. Zanetti (14,700) queda condicionado a la caja tras estas compras y la venta de Cociorvă.
 - Pendiente de respuesta: listar a Malezieux el jue 24-dic ~17:00 HT con salida 49,700.
+
+## Lun 21-dic 21:15 HT — Barrido de noche NO HECHO: navegador integrado sin conexión
+- Las herramientas del navegador de la app de Claude dejaron de estar disponibles (~20:14 UTC): la app de escritorio de Joan parece cerrada, dormida o sin red. No se usó otro navegador (la sesión de Hattrick vive en el integrado). Joan avisado.
+- PENDIENTE al volver la conexión: barrido; cierres del día de la watchlist (Maier 19:39, Rochhausen 20:02, Acton 13:35, Włodarczak 18:24, Moua 17:46, Narducci 12:20: precio final); comprobar amistoso juvenil.
+- Las pujas de mañana (Saracco 18:44 UTC, Gris 20:10 UTC) y la venta de Cociorvă dependen de que la app esté abierta.
