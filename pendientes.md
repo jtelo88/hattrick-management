@@ -524,3 +524,7 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 - CIERRES DOMINGO (final vs nuestro tope): Bucur 60,000 (24,700) · Al-Meslmani 306,000 (29,700) · Bogaers 293,000 (40,400) · Wegener 269,000 (40,400) · Fröhlich 309,000 (27,700) · Tran 254,000 (35,700) · Goicolejea 172,000 (33,700) · Kemna 132,600 (19,700) · Dinççınar 119,000 (40,400) · Kolotilin 24,000 (27,700; D6 18 d TSI 1,220, estaba en solo-info) · Shuhabi 7,000 (11,700; 65 d) · Johansen 7,000 (9,700; PM8? 72 d, cerró 07:17 HT). Sábado: Prates 1,189,000 · Jansse 101,000 · Appen 100,980. Kunčík (P6 33 d TSI 1,500) 60,000. Sin venta: Khadk (salida 40,000), Kakpo (50,000), Croce, Lesage.
 - LECTURA: el domingo paga 3–10× nuestros topes en <20 d y en P7; los únicos cierres bajo tope fueron de madrugada/mañana o de 65+ d. Kolotilin (24,000) habría entrado en tope: se perdió por estar en solo-info tras Kolczak.
 - Seguimiento vigente: Laurent lun 11:01 HT (iba 31,000; tope 42,700) · Maier lun 19:39 (0) · Malezieux lun 19:45 (2,000; tope 49,700) · Rochhausen lun 20:02 (0) · Bodos mar 13:39 · Hatim mar 20:09. CAZA programada lun 09:51 UTC.
+
+## Lun 21-dic 05:14 HT — Barrido de madrugada (1,976 conectados, semana 7)
+- Sin candidatos nuevos que cumplan. Laurent 33,000 (tope 42,700; cierra 11:01 HT). Maier y Rochhausen siguen sin pujas. Malezieux 2,000. Bodos 3,000. Croce relistado con salida 390,000 (antes 9,000).
+- CAZA programada 09:51 UTC (Laurent). Próximo barrido 12:07 UTC.
