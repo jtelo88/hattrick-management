@@ -160,3 +160,11 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Regla nueva en `docs/reglas.md`: controversial/nasty permitidos para flips, SIEMPRE avisando del carácter y del riesgo de ánimo.
 - Reevaluados los descartados que siguen en venta (sueldo + TSI): **Gris** (tope propuesto 24,700; cierra mar 22 21:24 HT), **Valdés Correa** (52,700; pide 50,000; cierra mar 22 09:03 HT), **Marli** (29,700; cierra mar 22 21:40 HT). Los tres `espera-aprobacion` (nombres nuevos). Järvistö (nasty, pide 50,000, sueldo 7.34) y Verziaggi (7.27, sin Pases 6 ni Defensa 6): no propuestos.
 - Límite: caja. Si se ganan todos los aprobados al tope quedan ~110,800; cada nuevo resta su tope → priorizar según resultado de Malezieux (hoy 19:45 HT). Plantilla: 29 + 4 aprobados = 33 > 32.
+
+## Lun 21-dic 19:48 HT — MALEZIEUX GANADO en 43,000 (tope 49,700) — reventa pura
+- Valentin Malezieux 517890398, 17a50d, Jugadas 8 + Pases 6 + Lateral 5, sympathetic (0 % riesgo de ánimo). 32 pujas; rival Team 777 pujó a mano hasta 42,000; nuestra última 43,000 a las ~19:45:50; a las 19:50 la ficha mostraba el cierre vencido, sin campo de puja y nuestra puja como la más alta (traspaso aún sin procesar: VERIFICAR en /Club/Players/).
+- Mediana Transfer Compare PM8+P6+Lateral 3–5 (≥25 d): 109,750 → neto ~94,600 a 6 días → ganancia esperada ~51,000 [inferencia].
+- Plan: jugar minutos en el amistoso del mié 23-dic (regla: debe jugar 1 partido para poder listarse) SIN quitar puesto de entrenamiento a Saracco/Geurts; proponer a Joan listado con cierre el domingo 27-dic por la tarde HT.
+- Caja estimada: 222,581 − 43,000 = ~179,581. Plantilla 30.
+- **INCIDENTE 19:50 HT: Cloudflare mostró "Performing security verification" (HTTP 403) en tab-1 al abrir /Club/Finances/**, tras ~20 recargas de la ficha en 8 minutos durante la puja. NO se intentó saltar. Navegación de fondo EN PAUSA hasta que Joan pase la verificación en su navegador o desaparezca sola. Lección: en la vigilancia de un cierre, recargar cada ≥30 s, no cada 6–20 s.
+- Pendiente al recuperar acceso: verificar traspaso y caja; alineación del amistoso (Malezieux con minutos); decidir Valdés Correa/Gris si Joan aprueba.
