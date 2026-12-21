@@ -528,3 +528,7 @@ Queda sin atender mientras dure la pausa: cierres en seguimiento (Gustafsson, Sa
 ## Lun 21-dic 05:14 HT — Barrido de madrugada (1,976 conectados, semana 7)
 - Sin candidatos nuevos que cumplan. Laurent 33,000 (tope 42,700; cierra 11:01 HT). Maier y Rochhausen siguen sin pujas. Malezieux 2,000. Bodos 3,000. Croce relistado con salida 390,000 (antes 9,000).
 - CAZA programada 09:51 UTC (Laurent). Próximo barrido 12:07 UTC.
+
+## Lun 21-dic ~05:50 HT — Joan aprueba subir topes
+- Maier y Rochhausen: tope 40,400 (antes 29,700). Donde el texto de la tarea CAZA diga 29,700 vale 40,400 (manda la columna tope_ganga).
+- Joan pide usar el historial de transacciones de Hattrick para estimar precios de venta → investigar "Transfer Compare" en la ficha del jugador.
