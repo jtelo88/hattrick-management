@@ -5,7 +5,7 @@ Aquí se anota **todo** lo que vamos aprendiendo del juego: hipótesis, conclusi
 - Estados: **hipótesis** (idea por probar) · **en prueba** (se están juntando datos) · **confirmado** (pasa a `docs/reglas.md`) · **refutado** (se deja escrito para no repetirlo).
 - Flujo: aprendizaje nuevo → se anota aquí el mismo día → si se confirma con datos, se convierte en regla y se cita la sección → si falla, se marca refutado.
 - Aprendizajes de un jugador concreto: `docs/tesis-de-compras.md` (y se resumen aquí si son generales).
-- Datos de apoyo: `data/subastas-seguidas.csv` (cierres y precios), `data/trafico.csv` (conectados por hora), `data/tesis.csv`, `docs/base-de-precios.md` (comparables).
+- Datos de apoyo: `data/subastas-seguidas.csv` (cierres y precios), `data/trafico.csv` (conectados por hora), `data/tesis.csv`, `docs/historico/base-de-precios.md` (comparables).
 
 ## A. Mercado — comprar
 
@@ -92,7 +92,7 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - **B (venta, 11-dic) — corrección importante:** la especialidad explica gran parte de las medianas altas. PM9+P6 17a: con especialidad 265,000–500,000; sin especialidad 128,000–225,000 (salvo ≤50d: 430,440). PM8+P6 sin especialidad ≈ 100,000–175,000 y casi no cae con la edad (94–96d: 141,000–144,000). Regla: toda proyección se hace con ventas del MISMO estado de especialidad; al comprar, la especialidad vale dinero real.
 - **A22 (dato, 12-dic):** el TSI alto NO garantiza subida inmediata: Choi lleva 2 entrenamientos al 100 % con TSI en rango de PM8 (2,220 → 2,380) y sigue en PM7; Janahi (TSI 2,350) tampoco muestra subida tras cambiar de club. "Cerca de subir" significa 1–4 semanas, no 1–2. Para compras caras, exigir edad ≤65d (margen de 5 entrenamientos) y un perfil que conserve valor si no sube.
 
-## Revisión del 12-dic-2026 (detalle en docs/revision-2026-12-12.md)
+## Revisión del 12-dic-2026 (detalle en docs/historico/revision-2026-12-12.md)
 - **A23 (confirmado):** el retorno salió de compras baratas (1,000–11,000) con TSI alto; las de 42,000–73,000 solo han pagado en 1 de 4 hasta ahora.
 - **A24 (confirmado):** 8 subastas perdidas por ≤2,000 con topes en miles redondos. Regla: tope = valor objetivo + 5–10 %, terminado en cifra no redonda (p. ej. 34,700), y autobid puesto pronto (el empate lo gana el más antiguo).
 - **A25 (confirmado):** el perfil con más margen para nosotros es PM7 + Pases 6–7 (PM8+P6 ~120,000 sin especialidad; PM8+P7 ≥167,000). Defensa 6 solo si cuesta ≤11,000. Defensa 7: edad ≤65d.
@@ -122,9 +122,14 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
   - Consecuencia: nuestra puja en Dalmo (38,000) estaba a 1/7 del cierre. No perseguir menores de 30 días salvo que a T−4 sigan bajo tope.
 - **A40 (dato, 19-dic):** el club retiene 87.45 % de una venta con 14 días de antigüedad del jugador (sube hasta 93 % a las 16 semanas), no 85 % fijo. La ficha propia muestra "Estimated Value" (Cociorvă PM8+D6: 261,800). La ficha de venta permite "Schedule Sale".
 
-## A41 (21-dic-2026) — "Transfer Compare": el historial de ventas comparables del propio juego [juego]
-- Cada ficha tiene `/Club/Transfers/TransferCompare.aspx?playerId=ID`: las 10 últimas ventas de jugadores con las MISMAS habilidades (misma edad en años; tramo "≥25 días" o "≤24 días"), con edad, TSI, forma, especialidad, fecha y precio, más media y mediana. Sirve para cualquier jugador, propio o ajeno. "Show more transfers" amplía la lista.
-- **"Estimated Value" de la ficha = la MEDIA de esa tabla** (Petri y Sandbo 170,682; Bodos 211,660; Malezieux 139,050). Por eso no dependía de edad ni TSI. La media se dispara con uno o dos cierres altos: usar la MEDIANA.
-- Medianas leídas el 21-dic (≥25 días salvo indicación): PM8+P6 129,000 · PM8+P6+Sc 165,500 · PM8+P6+W 109,750 · PM8+D6 59,120 · PM7+D7 139,500 · PM7+D7+W 89,500 · PM7+P6+W 16,000 · PM7+D6+Sc 12,500 · PM7+P6+D6 102,000–126,450 · ≤24 días: PM7+P6 95,500, PM7+D6 149,500.
-- Consecuencias: (1) subir de Jugadas 7 a 8 con Pases 6 multiplica la mediana ~8× (16,000 → 129,000); (2) Pases 6 como secundaria paga el doble que Defensa 6 en nivel 8 (129,000 vs 59,120) → preferir Pases 6 al comprar; (3) los menores de 25 días van en otra tabla, mucho más cara.
-- Script TC en tools/navegador-scripts.md.
+## Aprendizajes del 20–21 dic-2026
+
+- **A41 (corrección propia, 21-dic) — Transfer Compare ya era regla y dejé de aplicarla.** La herramienta está documentada desde el 28-nov y `docs/reglas.md` §2.4 manda fijar el tope contra ella. Entre el 13 y el 20-dic propuse topes y precios de venta solo con nuestros cierres y con "Estimated Value". Regla reforzada: ningún tope ni precio de venta se propone sin leer la mediana de Transfer Compare ese mismo día. Cómo se abre y se lee: `docs/guia-web-hattrick.md` §2; método completo: `docs/precios.md`.
+- **A42 (dato, 21-dic):** "Estimated Value" de la ficha es la MEDIA de las 10 ventas de Transfer Compare (Petri y Sandbo 170,682; Bodos 211,660; Malezieux 139,050). Por eso no dependía de edad ni TSI. Usar la mediana.
+- **A43 (dato, 21-dic):** medianas ≥25 días: Jugadas 8+Pases 6 129,000 · Jugadas 8+Defensa 6 59,120 · Jugadas 7+Defensa 7 139,500 · Jugadas 7+Pases 6 16,000. Subir de 7 a 8 con Pases 6 multiplica por ocho; Pases 6 vale el doble que Defensa 6 en nivel 8. Serie completa en `data/medianas-perfil.csv`.
+- **A44 (dato, 21-dic):** las medianas de nivel 8 con secundaria 6 bajaron ~40 % entre el 28-nov y el 21-dic (Jugadas 8+Pases 6: 246,000 → 129,000). No proyectar ventas con medianas viejas.
+- **A45 (dato, 20-dic):** el domingo por la tarde paga 3–10 veces nuestros topes: Al-Meslmani (Pases 7, 69 d) 306,000; Bucur (65 d) pasó de 4,000 a 60,000 en las dos últimas horas. Es la mejor franja para vender y la peor para comprar.
+- **A46 (dato, 21-dic):** de 18 a 58 días el mercado se parte en dos (bajo 40,000 o sobre 130,000). Los cierres de lunes 17–20 h HT del perfil Jugadas 7+Pases 6 fueron 36,000–39,001: un tope de 29,700 pierde por poco; 40,400 los cubre.
+- **A47 (error propio, 20-dic):** Kolotilin (Defensa 6, 18 d) cerró en 24,000, bajo su tope de 27,700, y no pujamos porque había quedado en `solo-info` tras comprar a Kolczak. Al cambiar de plan hay que revisar los `solo-info` que encajan en el plan nuevo.
+- **A48 (regla del juego, 21-dic) [oficial]:** un jugador solo se puede listar si jugó al menos un partido con nosotros, y no más veces que partidos haya jugado. Afecta a las reventas: una compra para revender tiene que jugar un partido antes de listarse. Deuda máxima por pujas más sueldos: 200,000.
+- **A49 (dato, 21-dic):** la cuenta tiene Supporter Gold hasta el 23-dic-2026; no sabemos qué páginas dependen de él (`docs/guia-web-hattrick.md` §8).

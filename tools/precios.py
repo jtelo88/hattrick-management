@@ -21,7 +21,7 @@ WATCH = os.path.join(BASE, "watchlist.csv")
 WATCH_COLS = ["player_id","nombre","perfil","esp","edad_dias","tsi","cierre_ht","valor_salida_p25",
               "tope_ganga","estado","pujas_visitas","nuestra_puja","precio_final","ganador","nota"]
 
-# Regla del programa de gangas (docs/plan-pujas-baratas.md)
+# Regla del programa de gangas (docs/historico/plan-pujas-baratas.md)
 COMISION = 0.87          # lo que queda al vender (aprox.)
 FRACCION_GANGA = 0.25    # pagar como mucho el 25 % del neto conservador al subir
 TOPE_DURO = 35700        # nunca más que esto en el programa de gangas

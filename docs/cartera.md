@@ -1,5 +1,5 @@
-# Cartera de medios en entrenamiento — dom 20-dic-2026 (leído en el juego 03:55–04:10 HT)
-"Valor del juego" = Estimated Value de la ficha. Parece depender solo de las habilidades visibles, no de la edad ni del TSI (Sandbo, 31 d, y Bucur, 64 d, dan el mismo 170,682): usar como referencia gruesa. Venta esperada = comparables propios. El club retiene ~87–90 % según antigüedad.
+# Cartera de medios en entrenamiento (documento vivo; última lectura 21-dic-2026)
+"Valor del juego" = Estimated Value de la ficha = MEDIA de las 10 ventas de Transfer Compare del perfil (no depende de edad ni TSI). La referencia buena es la MEDIANA: tabla al final. Método: `docs/precios.md`. Tesis por jugador: `docs/tesis-de-compras.md`.
 | Jugador | Costo | Hoy | Puesto | Qué esperamos | Listar → cobrar | Venta esperada | Valor del juego |
 |---|---|---|---|---|---|---|---|
 | Cociorvă | 1,000 | PM8 D6, 43 d | en venta | cierre de subasta | cobra mar 22-dic | 60,000–100,000 | 261,800 |

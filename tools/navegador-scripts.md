@@ -40,8 +40,8 @@ Al guardarlos en sessionStorage usar String.raw para no escapar dos veces.
 const rows=(0,eval)('(()=>{'+sessionStorage.getItem('ROWS2')+'})()');const seen=JSON.parse(sessionStorage.getItem('SEEN')||'{}');const out=[];for(const r of rows){const p=r.split('|');const k=p[0]+'@'+p[17];if(k in seen){if(seen[k]!==p[18]){seen[k]=p[18];out.push(['U',p[0],p[17],p[18],p[19]].join('|'))}}else{seen[k]=p[18];out.push(r)}}sessionStorage.setItem('SEEN',JSON.stringify(seen));return rows.length+' filas, '+out.length+' con cambios\n'+out.join('\n')
 ```
 
-## Dato nuevo (19-dic): "Estimated Value"
-La ficha de CUALQUIER jugador (propio o ajeno) muestra "Estimated Value: N US$". Leerlo con `(document.body.innerText.match(/Estimated Value[^\n]*/)||[''])[0]` y guardarlo en la nota de la watchlist: Kolczak 42,700 (comprado en 3,000); Cociorvă 261,800.
+## Nota: "Estimated Value"
+Se lee con `(document.body.innerText.match(/Estimated Value[^\n]*/)||[''])[0]` en cualquier ficha. Es la media de Transfer Compare; para decidir usar la mediana (script TC).
 
 ## TC — resumen de Transfer Compare (abrir antes `/Club/Transfers/TransferCompare.aspx?playerId=ID&browseIds=`)
 ```js

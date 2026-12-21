@@ -1,5 +1,7 @@
 # Procedimiento estándar de mercado — medios de 17 años
-Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO procedimiento vigente para datos de mercado, pujas y compra-venta. Sustituye a docs/base-de-precios.md y a docs/plan-pujas-baratas.md; los topes siguen saliendo de `tools/precios.py` (docs/inteligencia-de-precios.md) y las clases de docs/estrategia-subvalorados.md.
+Aprobado por Joan el 13-dic-2026 (opción 2, versión ligera). Es el ÚNICO procedimiento vigente para datos de mercado, pujas y compra-venta. Sustituye a docs/historico/base-de-precios.md y a docs/historico/plan-pujas-baratas.md; los topes siguen saliendo de `tools/precios.py` (docs/historico/inteligencia-de-precios.md) y las clases de docs/historico/estrategia-subvalorados.md.
+
+> Antes de fijar un tope o un precio de venta: mediana de Transfer Compare del día (`docs/precios.md`). Límite de plantilla y topes del momento: `pendientes.md`.
 
 ## Límites que no se tocan
 - Volumen: SIN tope diario desde el 18-dic (Hattrick autorizó la navegación por correo a Joan, con la condición de usar navegador con pantalla, no headless; ver docs/operacion.md). Antes: ~45 páginas al día. Navegación normal, una página a la vez, sin fetch dentro de la página, sin saltar Cloudflare, sin técnicas para disfrazar la automatización.

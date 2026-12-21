@@ -34,7 +34,7 @@ Penalización por aglomeración en el centro [pack, no está en la wiki]: 2 cent
 - Hipótesis sin verificar: nacionalidad (demanda de selecciones Sub-21) explica los casos de más de 1 000 000.
 - El precio a horas del cierre no es el precio final; por eso se registran ambos en `data/subastas-seguidas.csv`.
 - Esta tabla sustituye a la del 26-nov temprano, que mezclaba subastas en curso con ventas reales.
-- Datos y método: `data/ventas.csv`, `docs/base-de-precios.md`.
+- Datos y método: `data/ventas.csv`, `docs/historico/base-de-precios.md`.
 
 ## Herramientas externas
 - Hattrick Organizer (HO) y similares son aplicaciones CHPP: requieren que Joan autorice su cuenta en Hattrick. Claude no ingresa credenciales. No son necesarias por ahora: el juego ya trae predicción de calificaciones y posiciones recomendadas.

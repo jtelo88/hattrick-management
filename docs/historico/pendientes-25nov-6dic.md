@@ -70,7 +70,7 @@
 | ~~Stanciu~~ | 517316972 | PM7+P6 | 1,400 | — | cerrada | perdido: 25,000 de ADO'67 (nuestro autobid tope 23,000) |
 | ~~Balakhnichev~~ | 518266902 | PM6+D7 | 1,820 | — | 30-nov 06:14 | descartado: va en 224,002 (65 pujas) |
 
-Son 6 pujas vivas = máximo. Reservas (docs/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
+Son 6 pujas vivas = máximo. Reservas (docs/historico/candidatos.md): Marto, Sigdel, Erick Gabriel, Plămadă, Aksinin.
 Perdidos: Sinkovits (30,000), van Turenhout (30,000), Bazaga (16,000), Šegarić (36,000+), Gil (235,000). Descartado: Mikić (75,000).
 
 ## Ideas a futuro (no aprobadas, solo anotadas)
@@ -125,7 +125,7 @@ Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los ci
 
 ## 3-dic 20:20 HT — estado
 - Sylvestre: superados a 13,000 (tope 12,000). No se persigue. Compras siguen en 6 de 8.
-- Barrido nuevo en docs/candidatos.md; topes propuestos PENDIENTES de aprobación de Joan (Avduievskyi 23,000 para 100%; uno solo de Leduc 7,000 / Bereziartu 6,000 / Cociorvă 7,000 para 50%).
+- Barrido nuevo en docs/historico/candidatos.md; topes propuestos PENDIENTES de aprobación de Joan (Avduievskyi 23,000 para 100%; uno solo de Leduc 7,000 / Bereziartu 6,000 / Cociorvă 7,000 para 50%).
 - 3-dic 22:01 HT: Sylvestre PERDIDO (dueño Asterion Athletic, >=13,000). Carmi lo compró KP Wicher Rabowice (>=34,000). Sin pujas vivas. Compras: 6 de 8. Falta 1 jugador de 50%.
 
 ## 3-dic 23:05 HT — decisión de Joan
@@ -134,7 +134,7 @@ Portero: **Carey solo en liga**; amistosos Nelson. Revisar el jueves tras los ci
 - Cuenta: 100% = Choi, Mascort, Lang, Petri, Heinloth (5 de 6, FALTA 1). 50% = Kijanowski, MacDonald, Yangki, Ferrán (4 de 4).
 - Semana próxima: liga dom 6-dic IM Choi, Mascort, Lang; extremos Kijanowski, MacDonald (sin cambios). Amistoso mié 9-dic IM Petri, Heinloth + compra nueva de 100% (si no hay, no entrenable); extremos Yangki, Ferrán.
 - Topes del barrido 3-dic siguen PENDIENTES de aprobación.
-- 3-dic 23:40 HT: barrido completo y topes nuevos PROPUESTOS (docs/candidatos.md): Savinen 43,000; Avduievskyi/Insch/Badea/Sandbo 33,000; 50%: Cociorvă 7,000, Leduc 7,000, Bereziartu 6,000. PENDIENTE aprobación de Joan. Aviso: Ferrán tiene 17a67d; al 50% no llega a PM8 con 17.
+- 3-dic 23:40 HT: barrido completo y topes nuevos PROPUESTOS (docs/historico/candidatos.md): Savinen 43,000; Avduievskyi/Insch/Badea/Sandbo 33,000; 50%: Cociorvă 7,000, Leduc 7,000, Bereziartu 6,000. PENDIENTE aprobación de Joan. Aviso: Ferrán tiene 17a67d; al 50% no llega a PM8 con 17.
 
 ## 3-dic 23:30 HT — TOPES APROBADOS POR JOAN (+20% donde tiene sentido) — FUENTE DE VERDAD
 Regla: comprar hasta 2 para el 100% y parar. Un solo autobid gratis a la vez.

@@ -15,7 +15,7 @@ Los aprendizajes se anotan primero en `docs/aprendizajes.md` (hipótesis → en 
 1. No comprar "controversial person" ni "nasty fellow", sin excepciones. [Joan, 27-nov]
 2. Nunca pujar ni poner topes en decenas de mil redondas (10,000, 20,000…): usar X3,000 / X7,000. [Joan, 29-nov]
 3. Un solo autobid gratis a la vez: ponerlo de una vez al tope en el objetivo prioritario y pasarlo al siguiente cuando cierre. Los rivales suelen tener autobid; con empate gana el autobid más antiguo. [lección: D'Angelo, Sigdel]
-4. El tope se fija contra ventas reales (Transfer Compare del propio jugador), no contra la puja visible. Las pujas tempranas no indican el precio final. [lección: Sylvestre 1,000 → 24,000; D'Angelo 8,000 → 309,060]
+4. **El tope y el precio de venta se fijan contra la mediana de Transfer Compare leída ese mismo día** (`docs/precios.md`), corregida por edad y hora de cierre; nunca contra la puja visible ni contra "Estimated Value" (que es la media). Las pujas tempranas no indican el precio final. [lección: Sylvestre 1,000 → 24,000; D'Angelo 8,000 → 309,060]
 5. Tope orientativo: puesto de 100% ≤ 35–40% de la reventa esperada; puesto de 50% ≤ 15–20%. Subir el tope solo si la reventa lo aguanta.
 6. Perfiles que más rinden: (a) PM7 con pases 6+ (PM8+P6 mediana 168,000; PM9+P6 a los 17 años mediana 393,500); (b) jugadores "a punto de subir" (ver 4).
 7. Prima de edad: los 17 años con menos de ~25 días se pagan carísimo y esa prima se pierde al entrenar; los de 25–75 días son la franja barata. Preferir la franja barata salvo que el joven pueda llegar a PM9.
@@ -76,3 +76,11 @@ Ferrán: comprado 11,000 (PM7 D6 Technical, 17a61d, TSI 1,240 con forma 5); subi
 2. La sesión se cae si se cierra el panel o si Joan entra desde otro dispositivo; avisar una sola vez por caída.
 3. Sin sesión se puede leer el dueño de un jugador en el título de su ficha pública.
 4. Registrar cada evento en el repo y hacer push; `pendientes.md` es el estado vivo.
+
+## 9. Añadidos del 20–21 dic-2026
+1. **Reventas y la regla de listado.** Solo se puede listar a quien jugó al menos un partido con nosotros (y no más veces que partidos jugados). Toda compra para revender se alinea una vez, en un puesto que no quite entrenamiento, antes de listarla. [oficial; A48]
+2. **Vender en fin de semana por la tarde** (sábado o domingo 18:00–22:00 HT); comprar lejos de esa franja. [A45]
+3. **Menores de 18 días: no se persiguen.** Solo se anotan sus cierres. [A39, `docs/precios.md` §4]
+4. **Al cambiar de plan, revisar los `solo-info`** de la watchlist que encajen en el plan nuevo antes del siguiente cierre. [A47]
+5. **Herramientas externas:** solo las del catálogo CHPP y solo si Joan las autoriza él mismo en `chpp.hattrick.org`. [`docs/herramientas-externas.md`]
+6. Los topes vigentes y el límite de plantilla del momento están en `pendientes.md`; las clases de compra, en `docs/clases-de-compra-2026-12-19.md`.

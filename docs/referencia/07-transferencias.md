@@ -45,7 +45,7 @@ La ficha de cada jugador muestra cuánto nos quedaría al venderlo [oficial]: **
 - El precio a horas del cierre no indica el precio final: Ibañez pasó de 12 000 a 186 000 en siete horas; Stas de 7 000 a 382 500.
 - Dentro del mismo nivel visible, el TSI alto y pocos días de edad multiplican el precio.
 - "Potencial de selección" es un factor oficial del valor: explica los precios de más de 1 000 000 en juveniles de ciertos países [inferencia].
-- Datos: `data/ventas.csv`, `data/subastas-seguidas.csv`, `docs/base-de-precios.md`.
+- Datos: `data/ventas.csv`, `data/subastas-seguidas.csv`, `docs/historico/base-de-precios.md`.
 
 ## Edad y precio [juego, Transfer Compare, 26-nov]
 - Jugadas 10 sin secundarias: mediana de 162 210 a los 18 años y de **48 000 a los 19**. El mismo jugador pierde unos dos tercios de su precio al cumplir 19.

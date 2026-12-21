@@ -6,7 +6,7 @@ Pedido de Joan: revisión general del mercado, prospectos "tipo Ferrán" y estra
 1. **La edad manda más que la habilidad.** El mismo perfil PM7 + Defensa 6 cerró en 36,000–1,224,000 con 3–7 días, 24,000–46,000 con 32–37 días y 11,000–22,000 con 53–64 días. El mercado paga por días de entrenamiento restantes.
 2. **Los baratos están entre 25 y 65 días**: ahí ganamos a Petri (26 d, 1,000), Cociorvă (28 d, 1,000), Kijanowski (36 d, 7,000) y Ferrán (64 d, 11,000).
 3. **El que sube joven se multiplica**: Pecho (PM7 D6 sin especialidad) se compró en 36,000 con 4 días y se revendió en 100,000 con 20 días ya en PM8. Ferrán: 11,000 → 63,240 en una semana.
-4. **La especialidad separa los precios** (ver docs/inteligencia-de-precios.md): Sylvestre (D6 Technical, 32 d) 24,000 vs Lamarche (D6 sin especialidad, 31 d) 13,000.
+4. **La especialidad separa los precios** (ver docs/historico/inteligencia-de-precios.md): Sylvestre (D6 Technical, 32 d) 24,000 vs Lamarche (D6 sin especialidad, 31 d) 13,000.
 5. **Perdimos por poco muchas veces**: Carmi 34,000 (tope 33,000), Sylvestre 24,000 (tope 12,000), Spanhaak 22,000 (tope 19,700), Gerolstein 46,000 (tope 23,000).
 
 ## Tres clases de compra

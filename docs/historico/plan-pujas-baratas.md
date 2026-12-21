@@ -2,7 +2,7 @@
 
 > **SUSTITUIDO el 13-dic-2026 por docs/procedimiento-mercado.md.** Se conserva como histórico.
 
-Propuesto el 12-dic-2026 a partir de `docs/revision-2026-12-12.md`. **Pendiente de aprobación de Joan** (las compras siguen en pausa hasta su sí).
+Propuesto el 12-dic-2026 a partir de `docs/historico/revision-2026-12-12.md`. **Pendiente de aprobación de Joan** (las compras siguen en pausa hasta su sí).
 
 ## Idea
 Pujar poco por todo jugador que cumpla nuestro perfil. Si nos superan, no importa; si ganamos, compramos barato algo que al subir vale 60,000–170,000. Evidencia propia: Petri (1,000 → PM8, ~120,000), Ferrán (11,000 → +43,196), Lang y Cociorvă (11,000 y 1,000, en curso).

@@ -1,7 +1,7 @@
 # Tesis de compras — qué esperamos de cada jugador y si acertamos
 
 Regla (Joan, 7-dic-2026): cada compra se registra aquí el mismo día con su **tesis** (por qué creemos que da dinero), la **expectativa** (nivel, precio y fecha de venta) y lo que la invalidaría. Al venderlo (o darlo de baja) se completa **resultado**, **¿acertamos?** y **aprendizaje**. Los aprendizajes que se repiten pasan a `docs/reglas.md`.
-Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/base-de-precios.md` (medianas de Transfer Compare, muestras de 10 ventas: orientativas).
+Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/historico/base-de-precios.md` (medianas de Transfer Compare, muestras de 10 ventas: orientativas).
 "Fecha límite" = día en que cumple 17a100d (regla: vender antes; a los 18 el precio cae).
 
 ## Cambio general de criterio (8-dic-2026)

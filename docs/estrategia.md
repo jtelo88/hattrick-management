@@ -32,7 +32,7 @@ Mezcla de ascenso y construcción de activos: subir de división mientras se for
 - Prioridad de secundarias para un interior, según la tabla: 1.º defensa (40–58% a la defensa central), 2.º pases (33–49% al ataque central), 3.º anotación (22–31%). La habilidad de extremo no aporta nada a un interior salvo con la orden hacia la banda.
 - Para extremos: pases (hasta 29% al ataque lateral) y defensa (35–61% a la defensa lateral).
 - Preferencia inicial por estadounidenses relajada: el recargo de extranjero (~70 US$/sem) es irrelevante frente al valor.
-- Lección del 26-nov: el TSI (subnivel oculto) y los días de edad pesan tanto como las habilidades visibles; la reventa depende de llegar a PM9–10 cerca de los 18 años. Ver `docs/base-de-precios.md`.
+- Lección del 26-nov: el TSI (subnivel oculto) y los días de edad pesan tanto como las habilidades visibles; la reventa depende de llegar a PM9–10 cerca de los 18 años. Ver `docs/historico/base-de-precios.md`.
 
 ## Plantilla
 - Bajas ejecutadas: Ollis, Pauken-Elliott, O'Connor (sin costo). Freeman en venta (2 000, cierra 29-nov 07:04 HT).
@@ -46,7 +46,7 @@ Mezcla de ascenso y construcción de activos: subir de división mientras se for
 - **Veteranos para puestos que no entrenan:** esperar la taquilla del 29-nov.
 
 ## Cantera
-- Cantera propia activa desde el 25-nov (reemplazó a la red de scouts, mismo costo semanal). Ver `docs/entrenamiento-y-cantera.md` y `docs/cantera-plantilla.md`.
+- Cantera propia activa desde el 25-nov (reemplazó a la red de scouts, mismo costo semanal). Ver `docs/historico/entrenamiento-y-cantera.md` y `docs/cantera-plantilla.md`.
 
 ## Staff
 - Entrenador nivel 3 (5 000/sem) + 2 asistentes nivel 3 (4 080 c/u, hasta 17-mar-2027) + médico nivel 2 (2 040).
@@ -69,7 +69,7 @@ Mezcla de ascenso y construcción de activos: subir de división mientras se for
 - **Formación:** siempre 3-5-2, en liga y amistoso (6 puestos al 100% y 4 al 50% por semana).
 - **Puestos al 100% (medios):** solo prospectos de venta con secundaria de defensa 6–7 (o PM7 + D5), desde que llegan hasta que se venden. Al venderse uno, entra una compra nueva.
 - **Puestos al 50% (extremos, "Toward Middle"):** PM6 + D7 de 17 años y ≤ 40 días; mientras no haya, los PM6 sin secundarias que ya tenemos.
-- **Perfiles de compra y salto esperado** (ver docs/base-de-precios.md): PM7+D6 → PM8+D6 (4,000 → 103,000); PM6+D7 → PM7+D7 (11,000 → 82,000); PM7+D5 → PM8+D5 (1,000 → 91,000–137,000, solo 2 ventas).
+- **Perfiles de compra y salto esperado** (ver docs/historico/base-de-precios.md): PM7+D6 → PM8+D6 (4,000 → 103,000); PM6+D7 → PM7+D7 (11,000 → 82,000); PM7+D5 → PM8+D5 (1,000 → 91,000–137,000, solo 2 ventas).
 - **Edad máxima:** 17a70d para puesto al 100%, 17a40d para puesto al 50% (ver docs/referencia/01).
 - **Personalidad:** no se compra "controversial person" ni "nasty fellow".
 - **Entrenador:** se mantiene el nivel 3; el nivel 4 solo acelera 8.7%.

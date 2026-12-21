@@ -2,7 +2,7 @@
 
 Búsquedas: 17 años, 25–65 días, jugadas 6–7 con (a) pases 6–7 y (b) defensa ≥ 6. Se revisaron las 4 páginas de cada búsqueda (100 jugadores por búsqueda, el máximo que muestra el juego; cubre cierres hasta el 1-dic). Filtrados: precio actual ≤ 40,000 y personalidad "pleasant" o mejor.
 
-Señales de precio final (de docs/base-de-precios.md): 0–2 visitas y sin pujas → 1,000–7,000; ≥ 5 visitas o ≥ 3 pujas → 16,000–35,000 o más; dueño que pagó caro → sube mucho.
+Señales de precio final (de docs/historico/base-de-precios.md): 0–2 visitas y sin pujas → 1,000–7,000; ≥ 5 visitas o ≥ 3 pujas → 16,000–35,000 o más; dueño que pagó caro → sube mucho.
 
 | # | Jugador | ID | Perfil | Edad | TSI | Personalidad | Origen | Precio / visitas / pujas | Cierra (HT) | Tope por regla | Precio final esperado |
 |---|---|---|---|---|---|---|---|---|---|---|---|

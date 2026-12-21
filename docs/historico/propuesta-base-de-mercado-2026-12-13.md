@@ -1,5 +1,5 @@
 # PROPUESTA (pendiente de aprobar por Joan) — base de datos de mercado y negocio de compra-venta de medios
-Fecha: 13-dic-2026. Sustituye, cuando se apruebe, a docs/base-de-precios.md y unifica docs/inteligencia-de-precios.md, docs/plan-pujas-baratas.md y docs/estrategia-subvalorados.md en un solo procedimiento.
+Fecha: 13-dic-2026. Sustituye, cuando se apruebe, a docs/historico/base-de-precios.md y unifica docs/historico/inteligencia-de-precios.md, docs/historico/plan-pujas-baratas.md y docs/historico/estrategia-subvalorados.md en un solo procedimiento.
 
 ## Bloqueo previo
 Las reglas de la casa prohíben automatizar partes del juego y escanear el sitio (docs/operacion.md, 13-dic). Opciones: (1) pedir autorización escrita a Hattrick; (2) versión ligera con el volumen actual; (3) versión completa aceptando el riesgo de baneo.

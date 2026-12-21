@@ -62,10 +62,14 @@ Fuente: https://www.hattrick.org/en-us/Help/Rules/HRBeh.aspx (leído vía resume
 - Prohíbe dejar que amigos o familiares entren a la cuenta.
 - Sanción: quien rompa las reglas puede ser baneado de inmediato; los GM deciden.
 - No menciona la compra-venta rápida (day trading); sí prohíbe comprar a amigos a precios inflados.
-Consecuencia: las pujas programadas y los barridos caen dentro de lo que la regla describe. El riesgo de baneo deja de ser "no verificado" y pasa a ser real. Claude NO aplica técnicas para disfrazar la automatización como humana (tiempos aleatorios para evadir detección, etc.); sí mantiene volumen bajo. Decisión de Joan pendiente (ver docs/propuesta-base-de-mercado.md).
+Consecuencia: las pujas programadas y los barridos caen dentro de lo que la regla describe. El riesgo de baneo deja de ser "no verificado" y pasa a ser real. Claude NO aplica técnicas para disfrazar la automatización como humana (tiempos aleatorios para evadir detección, etc.); sí mantiene volumen bajo. Decisión de Joan pendiente (ver docs/historico/propuesta-base-de-mercado-2026-12-13.md).
 
 ## Autorización de Hattrick — 18-dic-2026 [dicho por Joan; el correo no está en el repo]
 - Joan informó el 18-dic que Hattrick respondió a su correo: no tienen problema con la forma en que navegamos, **siempre que se use un navegador con pantalla y no un navegador headless**.
 - Cómo se cumple: todo se hace en el panel de navegador de la app de Claude en la Mac de Joan (ventana real, visible), con navegación normal página a página. No se usa fetch dentro de la página, ni scripts fuera del navegador, ni navegadores headless.
 - Efecto: se levanta el tope de ~45 páginas al día; se abren las fichas que haga falta para verificar (carácter, precios finales, historial).
 - Pendiente: pegar aquí el texto literal del correo para tener la condición exacta.
+
+## Supporter y herramientas (21-dic-2026)
+- Supporter Gold vence el 23-dic-2026. Renovar es compra de Joan. Qué puede dejar de funcionar: `docs/guia-web-hattrick.md` §8. El 24-dic hay que comprobar las páginas una por una.
+- Mapa de lo que se puede hacer en la web: `docs/guia-web-hattrick.md`. Herramientas externas y condiciones: `docs/herramientas-externas.md`.
