@@ -61,9 +61,21 @@ Hoy no usamos ninguna. Este documento dice cuáles existen, qué piden y cuáles
 
 Fuente de las reglas de automatización: `docs/operacion.md`.
 
-## 5. Recomendación
+## 5. Herramienta propia (decisión de Joan, 21-dic: no instalar HO! en su Mac)
 
-1. **HO! primero.** Es local, gratuita y resuelve nuestro mayor punto ciego: el subnivel real de cada jugador, que hoy decide si pagamos 3,000 o 40,000 por alguien.
+Hattrick Organizer es de código abierto y su fórmula de entrenamiento (Schum) ya estaba portada en `tools/entrenamiento.py`. Sobre eso construimos lo que necesitábamos de HO!, sin instalar nada ni pedir permisos:
+
+- **`tools/proyeccion.py equipo`** — cruza la estimación del juego (`data/estimacion-juego.csv`, leída de Training estimation) con la fórmula y devuelve el **subnivel de cada jugador como rango**, cuántos entrenamientos faltan al 100 % y al 50 %, la fecha de subida y la edad que tendrá. Avisa si pasaría de 100 días.
+- **`tools/proyeccion.py scout --nivel 7 --edad-dias 22 --plan 50,50,100 --perfil PM8+P6`** — para un candidato del mercado: cuándo subiría con cada plan de puestos y la mediana de venta del perfil al que llegaría.
+- Mantenimiento: cada viernes, tras el entrenamiento, se relee Training estimation y se añade a `data/estimacion-juego.csv`.
+
+Límites: para un jugador comprado que aún no subió con nosotros, el juego supone que nunca entrenó, así que el subnivel calculado es un mínimo. Afinarlo con el TSI es el siguiente paso (tenemos TSI antes y después de cada subida en `data/entrenamientos.csv`).
+
+Otra vía, sin evaluar: pedir una licencia de desarrollador CHPP para leer nuestros datos por la API en vez de por pantalla. Requiere solicitud y aprobación de Hattrick. [incierto]
+
+## 6. Recomendación
+
+1. **Herramienta propia en lugar de HO!** (§5): ya da subnivel y fechas de subida con datos del juego.
 2. **Mercattrick para la próxima venta** (Petri), como prueba medible: comparar su cierre con la mediana de Transfer Compare.
 3. Cantera: decidir después del 6-ene.
 

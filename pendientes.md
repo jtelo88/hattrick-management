@@ -81,3 +81,9 @@
 ## Lun 21-dic ~05:50 HT — Joan aprueba subir topes
 - Maier y Rochhausen: tope 40,400 (antes 29,700). Donde el texto de la tarea CAZA diga 29,700 vale 40,400 (manda la columna tope_ganga).
 - Joan pide usar el historial de transacciones de Hattrick para estimar precios de venta → investigar "Transfer Compare" en la ficha del jugador.
+
+## Lun 21-dic 06:40 HT — plantilla y presupuesto releídos; herramienta propia de proyección
+- `docs/plantilla.md`, `data/plantilla.csv` y `docs/presupuesto.md` actualizados con lectura del juego (29 jugadores; sueldos 14,686; semana de visitante −3,486; en casa ≈ +84,900).
+- Joan no quiere HO! en su Mac → `tools/proyeccion.py` (subnivel por rango y fechas de subida; modo `scout`).
+- Hallazgos de la herramienta: (1) **Kijanowski al 50 % subiría el 5-feb con 102 días: no llega**; necesita 4 entrenamientos al 100 % (15-ene, 81 d). (2) Kolczak, Petri y Sandbo tampoco llegan al 50 %. (3) Un Jugadas 7 comprado con 43–51 días (Bodos, Hatim) solo sirve al 100 %: al 50 % subiría con 110–118 días. (4) Maier (22 d) con plan 50,50,100 sube el 29-ene con 61 días.
+- Pendiente de proponer a Joan: reparto de puestos del 100 % desde el 1-ene (se liberan Choi y Lang) entre Kijanowski, Heinloth y las compras.

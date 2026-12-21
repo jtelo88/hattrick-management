@@ -30,7 +30,8 @@ Control y documentación de **Satoshian FC** (Hattrick.org, TeamID 3524617, seri
 | `docs/referencia/` | Base de conocimiento del juego por área (empezar por `00-indice-y-fuentes.md`) |
 | `tools/navegador-scripts.md` | Scripts de lectura para el navegador (búsqueda, fichas, pujas, Transfer Compare) |
 | `tools/mercado.py`, `tools/precios.py` | Ingesta de barridos, cierres, seguimiento, resúmenes |
-| `tools/aporte.py`, `tools/entrenamiento.py` | Aporte por puesto y registro de entrenamientos |
+| `tools/proyeccion.py` + `data/estimacion-juego.csv` | Subnivel de cada jugador, fecha de subida al 100 % y al 50 %, y ojeador de candidatos |
+| `tools/aporte.py`, `tools/entrenamiento.py` | Aporte por puesto y fórmula de velocidad de entrenamiento |
 
 ### Estado del club
 | Archivo | Contenido |
