@@ -124,3 +124,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Cuenta como una de las 2 compras del plan de puestos del 50 % (quedaría 1 entre Laurent/Maier/Rochhausen/Bodos/Hatim). Caja ≥100,000 tras cada puja; plantilla ≤32.
 - Si se gana: alinearlo de mediocampista en el amistoso del mié 23-dic, entrena vie 25-dic, y proponer listado ese mismo día si sube.
 - Ramberg y Acton: sin respuesta de Joan → NO pujar.
+
+## Lun 21-dic 11:01 HT — Laurent PERDIDO sin pujar: 399,000 (tope 42,700)
+- 145 pujas; ganó FK Kozara Gradiska (el mismo que iba ganando a Miró en 334,000). A las 10:51 HT ya iba en 391,000: nunca estuvo al alcance. Leído a 11:01:25 HT, la ficha aún no mostraba el traspaso [incierto si hubo una puja más].
+- Confirma A-nueva: los de <25 días con TSI alto se pagan 300,000+ aunque el subnivel estimado sea ~0 (PsicoTSI 7.19). No sirven ni como plan 50 % ni como flip.
+- Siguen en seguimiento: Maier 19:39, Malezieux 19:45, Rochhausen 20:02 (tarea 18:29 UTC); mar 22: Bodos 13:39, Saracco 20:00 (tarea propia), Hatim 20:09. Compras del plan: 0 de 2.
