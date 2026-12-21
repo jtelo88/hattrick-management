@@ -121,3 +121,10 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
   - Dos Pases 7 con TSI alto y 68–70 días se vendieron en 9,999 y 15,000 (Heinen TSI 2,040; Viart TSI 2,740), cuando PM8+Pases 7 se vende en 167,000–320,000 incluso con 80–107 días. Es la clase T: ahí está el margen, no en los recién salidos de cantera.
   - Consecuencia: nuestra puja en Dalmo (38,000) estaba a 1/7 del cierre. No perseguir menores de 30 días salvo que a T−4 sigan bajo tope.
 - **A40 (dato, 19-dic):** el club retiene 87.45 % de una venta con 14 días de antigüedad del jugador (sube hasta 93 % a las 16 semanas), no 85 % fijo. La ficha propia muestra "Estimated Value" (Cociorvă PM8+D6: 261,800). La ficha de venta permite "Schedule Sale".
+
+## A41 (21-dic-2026) — "Transfer Compare": el historial de ventas comparables del propio juego [juego]
+- Cada ficha tiene `/Club/Transfers/TransferCompare.aspx?playerId=ID`: las 10 últimas ventas de jugadores con las MISMAS habilidades (misma edad en años; tramo "≥25 días" o "≤24 días"), con edad, TSI, forma, especialidad, fecha y precio, más media y mediana. Sirve para cualquier jugador, propio o ajeno. "Show more transfers" amplía la lista.
+- **"Estimated Value" de la ficha = la MEDIA de esa tabla** (Petri y Sandbo 170,682; Bodos 211,660; Malezieux 139,050). Por eso no dependía de edad ni TSI. La media se dispara con uno o dos cierres altos: usar la MEDIANA.
+- Medianas leídas el 21-dic (≥25 días salvo indicación): PM8+P6 129,000 · PM8+P6+Sc 165,500 · PM8+P6+W 109,750 · PM8+D6 59,120 · PM7+D7 139,500 · PM7+D7+W 89,500 · PM7+P6+W 16,000 · PM7+D6+Sc 12,500 · PM7+P6+D6 102,000–126,450 · ≤24 días: PM7+P6 95,500, PM7+D6 149,500.
+- Consecuencias: (1) subir de Jugadas 7 a 8 con Pases 6 multiplica la mediana ~8× (16,000 → 129,000); (2) Pases 6 como secundaria paga el doble que Defensa 6 en nivel 8 (129,000 vs 59,120) → preferir Pases 6 al comprar; (3) los menores de 25 días van en otra tabla, mucho más cara.
+- Script TC en tools/navegador-scripts.md.

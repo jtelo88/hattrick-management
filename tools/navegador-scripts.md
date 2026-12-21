@@ -42,3 +42,9 @@ const rows=(0,eval)('(()=>{'+sessionStorage.getItem('ROWS2')+'})()');const seen=
 
 ## Dato nuevo (19-dic): "Estimated Value"
 La ficha de CUALQUIER jugador (propio o ajeno) muestra "Estimated Value: N US$". Leerlo con `(document.body.innerText.match(/Estimated Value[^\n]*/)||[''])[0]` y guardarlo en la nota de la watchlist: Kolczak 42,700 (comprado en 3,000); Cociorvă 261,800.
+
+## TC — resumen de Transfer Compare (abrir antes `/Club/Transfers/TransferCompare.aspx?playerId=ID&browseIds=`)
+```js
+const t=(document.querySelector('#mainBody')||document.body).innerText;const L=t.split('\n').map(s=>s.trim()).filter(Boolean);const rows=L.filter(s=>/^\d{9}\t/.test(s)).map(s=>{const c=s.split('\t');return c[1].replace('17 (','').replace(')','')+'d/'+c[2].replace(/\s/g,'')+'/'+c[5].slice(0,5)+'/'+c[6].replace(/[^\d]/g,'')});const g=k=>(L.find(s=>s.startsWith(k))||'').replace(/\t+/g,' ');const i=L.indexOf('Search criteria');return document.title.split(' » ')[1]+' | '+g('Average')+' | '+g('Median')+' | '+rows.join(' ; ')+' | CRIT '+L.slice(i+1,i+8).join(', ')
+```
+Devuelve: nombre | media | mediana | filas `edad/TSI/fecha/precio` | criterios.
