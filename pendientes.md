@@ -140,3 +140,11 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Búsquedas A (Pases ≥6) y B (Defensa ≥6), 4 páginas cada una: 55 subastas nuevas al CSV. Sin cambios en seguimiento: Maier y Rochhausen siguen sin pujas, Malezieux 2,000, Bodos 5,000, Saracco sin pujas.
 - Candidatos nuevos según criterios del plan viejo: solo menores de 25 días (Zangheri 14 d P6, Dadak 2 d D7, Tulba 3 d D7, Brouwers 9 d D7). NO se proponen: por A51 esos cierran en 300,000+ (Laurent 399,000). Nada nuevo de 25–90 d con TSI alto y precio razonable para flip.
 - Sigue abierta la pregunta a Joan (cambiar los 2 puestos del 50 % a flips; Geurts 7,700; Zanetti 14,700). Caza de las 18:29 UTC (Maier/Malezieux/Rochhausen) programada.
+
+## Lun 21-dic 16:15 HT — Joan: "Aplica el plan" (PLAN FLIPS) — VIGENTE, sustituye al plan de puestos 50 % del 20-dic
+- Regla nueva: cada puesto de entrenamiento solo para jugadores a 1–3 entrenamientos de subir (50 %: subnivel ≥0.8; 100 %: Pases 6 con subnivel ≥0.5). No comprar subnivel ~0 ni menores de 25 días. Vender el día que suben, cierre domingo tarde. Reventa pura como prueba (Malezieux).
+- **Se puja (seguimiento):** Malezieux 49,700 (hoy 19:45 HT; iba 2,000; mediana PM8+P6+W 109,750) · Saracco 39,700 (mar 22 20:00; sin pujas) · Geurts 7,700 (mié 23 08:30; sin pujas) · Zanetti 14,700 (jue 24 03:30; 1 puja 5,000).
+- **Ya NO se puja (solo-info):** Maier, Rochhausen, Bodos, Hatim. La tarea de caza de las 18:29 UTC solo debe pujar por Malezieux (la watchlist manda sobre el texto viejo de la tarea).
+- Soykök (79,000) y Ramberg (52,700): NO aprobados, siguen en espera.
+- Verificado 16:14 HT: caja 222,581; plantilla 29. Peor caso (los 4 al tope): caja 110,781 (≥100,000 ok); plantilla 33 → solo cabe el 4º (Zanetti) si antes se vendió Cociorvă (mar 22 19:51) o Joan no fichó al extremo del secretario; comprobar antes de pujar por Zanetti.
+- Puestos: Saracco y Geurts toman los del 50 % de MacDonald y Yangki (amistoso mié 23 → entrenan vie 25). Malezieux juega el amistoso solo para poder listarse. Zanetti entra al puesto que libere la primera venta.
