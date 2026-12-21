@@ -175,3 +175,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Margen sobre el piso: 79,161. Topes comprometidos: Saracco 39,700 + Geurts 7,700 + Zanetti 14,700 = 62,100 (quedarían 117,061). Con Gris 24,700: 92,361 → Zanetti solo si la caja lo permite (antes entra la venta de Cociorvă).
 - Amistoso mié 23-dic 23:20 HT (776504043): interiores al 100 % para las compras "cerca de subir" que se ganen (Saracco, Geurts, Gris si se aprueba); Malezieux con minutos (cualquier puesto) para poder listarlo. Verificar quién jugó la liga del 20-dic antes de mover puestos.
 - Vigilancia de cierres: recargar cada ≥30 s (lección Cloudflare).
+
+## Lun 21-dic — Joan APRUEBA Gris ("sí puja por Gris, quizás un poco más incluso")
+- Gris 518763560 → `seguimiento`, tope duro **29,700** (subido desde 24,700; el número lo fijé yo: con Saracco 39,700 + Gris 29,700 + Geurts 7,700 la caja queda en ~102,000, justo sobre el piso). Cierra mar 22-dic 21:24 HT (15:24 Florida). CONTROVERSIAL: 47 % de riesgo de baja de ánimo (Joan avisado).
+- Tarea propia programada mar 22-dic 20:10 UTC. Zanetti (14,700) queda condicionado a la caja tras estas compras y la venta de Cociorvă.
+- Pendiente de respuesta: listar a Malezieux el jue 24-dic ~17:00 HT con salida 49,700.
