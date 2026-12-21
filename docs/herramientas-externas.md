@@ -82,3 +82,7 @@ Otra vía, sin evaluar: pedir una licencia de desarrollador CHPP para leer nuest
 3. Cantera: decidir después del 6-ene.
 
 Nada de esto se instala ni se autoriza sin el sí de Joan.
+
+
+## Hattrick Codex y lo que enlaza (21-dic-2026)
+Ver `docs/referencia/10-hattrick-codex.md`. Sitio de referencia (no pide login). Enlaza TS Predictor, HT Portal, Hattrick Oracle; ninguno autorizado ni necesario por ahora.

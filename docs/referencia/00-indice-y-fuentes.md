@@ -37,3 +37,5 @@ Cada dato lleva una etiqueta. **Si dos fuentes chocan, gana la de más arriba.**
 - **Siguen siendo solo [comunidad]:** semanas por nivel de entrenamiento, eficiencia relativa del entrenador por nivel, coeficientes de local y de actitud, porcentajes exactos de la penalización por varios jugadores en el centro, fórmulas de ocasiones.
 - **[wiki] sin segunda fuente:** la tabla de contribución por puesto (dic-2019).
 - No hay forma de confirmar los números de [comunidad] sin datos propios: se irán validando con "Predict ratings" y con las actualizaciones semanales.
+
+- `10-hattrick-codex.md` — revisión de hattrickcodex.com (21-dic-2026): hallazgos nuevos, confirmaciones y herramientas enlazadas.
