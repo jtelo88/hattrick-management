@@ -135,3 +135,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Propuestos (watchlist `espera-aprobacion`): Geurts 7,700 (cierra mié 23 08:30 HT), Zanetti 14,700 (jue 24 03:30 HT), Soykök solo a 79,000 (mié 23 21:11 HT), Ramberg 52,700 (mié 23 11:46 HT). Saracco ya aprobado (39,700).
 - Descartados: Tompor (nasty), Marli/Gris (controversial), Järvistö (nasty); Ratsihoarana, Principato, Wurm (≥89 d); Schalsch (80 d y cierra tras el amistoso); Narducci (77 d, cerraba 12:20 HT sin tiempo de aprobación); Acton (ya en 16,000).
 - PREGUNTA ABIERTA a Joan: ¿los 2 puestos del 50 % pasan a flips (y se deja de pujar por Maier/Rochhausen/Bodos/Hatim, subnivel ~0)? La tarea de las 18:29 UTC puja por Maier/Rochhausen si no responde.
+
+## Lun 21-dic 13:08 HT — Barrido de mediodía (7,319 conectados, semana 7)
+- Búsquedas A (Pases ≥6) y B (Defensa ≥6), 4 páginas cada una: 55 subastas nuevas al CSV. Sin cambios en seguimiento: Maier y Rochhausen siguen sin pujas, Malezieux 2,000, Bodos 5,000, Saracco sin pujas.
+- Candidatos nuevos según criterios del plan viejo: solo menores de 25 días (Zangheri 14 d P6, Dadak 2 d D7, Tulba 3 d D7, Brouwers 9 d D7). NO se proponen: por A51 esos cierran en 300,000+ (Laurent 399,000). Nada nuevo de 25–90 d con TSI alto y precio razonable para flip.
+- Sigue abierta la pregunta a Joan (cambiar los 2 puestos del 50 % a flips; Geurts 7,700; Zanetti 14,700). Caza de las 18:29 UTC (Maier/Malezieux/Rochhausen) programada.
