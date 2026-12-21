@@ -185,3 +185,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Las herramientas del navegador de la app de Claude dejaron de estar disponibles (~20:14 UTC): la app de escritorio de Joan parece cerrada, dormida o sin red. No se usó otro navegador (la sesión de Hattrick vive en el integrado). Joan avisado.
 - PENDIENTE al volver la conexión: barrido; cierres del día de la watchlist (Maier 19:39, Rochhausen 20:02, Acton 13:35, Włodarczak 18:24, Moua 17:46, Narducci 12:20: precio final); comprobar amistoso juvenil.
 - Las pujas de mañana (Saracco 18:44 UTC, Gris 20:10 UTC) y la venta de Cociorvă dependen de que la app esté abierta.
+
+## Lun 21-dic 22:36 HT — SESIÓN DE HATTRICK CERRADA (caída nueva, avisada a Joan)
+- El navegador integrado volvió (panel recién abierto, sin pestañas ni scripts en sessionStorage) pero Hattrick pide login (ReturnUrl). Última actividad con sesión: 20:08 HT (~148 min antes). Causa probable: la app de escritorio se reinició.
+- Joan debe iniciar sesión él mismo en el navegador de la app. Al recuperar: recrear scripts desde tools/navegador-scripts.md; TAREAS PENDIENTES POR CAÍDA: barrido; precios finales de cierres del 21-dic (Maier, Rochhausen, Acton, Włodarczak, Moua, Narducci); confirmar amistoso juvenil.
+- En riesgo si no entra antes: venta Cociorvă (mar 19:51 HT, se cierra sola), pujas Saracco (mar 20:00 HT) y Gris (mar 21:24 HT).
