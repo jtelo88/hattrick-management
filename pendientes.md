@@ -102,3 +102,19 @@
 - HTMS actual: Bodos 488, Laurent 470, Hatim 463 (más competencia esperable) · Rochhausen 396, Maier 390.
 - Alineación sugerida por `optimizar` para liga: Gilland en vez de Atwood arriba y Peterson/Whitaker cambiados de lado; revisar el 25-dic al alinear el 27-dic.
 - Espíritu de equipo: composed. Confianza: decent. (para `calificaciones.py`: 4.5 y 4.5)
+
+## Lun 21-dic 06:45 HT — búsqueda de "cerca de subir" (pedido de Joan) — 3 opciones, ESPERA SÍ de Joan
+
+Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de dos búsquedas nuevas (17 a, 18–72 d, Jugadas 7, Pases/Defensa ≥5); carácter y Transfer Compare leídos en la ficha; `proyeccion.py scout` por opción.
+
+| Opción | Edad | Perfil | Subnivel estimado | Cierre HT | Precio hoy | Venta al subir (mediana) | Tope propuesto |
+|---|---|---|---|---|---|---|---|
+| Saracco 518745718 | 68 d | D6 P5 S5 | ≥0.9 (rango 7.42–8.89) | mar 22 20:00 | sin pujas (1,000) | PM8+D6 59,120 | 29,700 |
+| Ramberg 518770146 | 59 d | P6 D5 W5 S5 | ~0.6–0.7 (rango amplio) | mié 23 11:46 | pide 49,500 | PM8+P6 129,000 | 52,700 |
+| Acton 518731781 | 50 d | D4 P5 W5, Head | ~0.9 (rango 7.35–8.49) | lun 21 13:35 | sin pujas (1,000) | PM8 mono ~13,000 [inferencia] | 3,700 |
+
+- Descartados por carácter (regla): Moua, Valdés Correa (8.04), Marli, Gris, Verziaggi, Miró (controversial); Järvistö (nasty).
+- Los de <25 días no sirven para esto: se pagan 130,000+ (Miró iba en 334,000 con 47 pujas).
+- Límite del método: el TSI no separa el subnivel de Jugadas del de las secundarias; con muchas secundarias altas el rango se abre (Ramberg). Fiable con secundarias bajas (Acton, Rogaciov).
+- Compiten por los 2 puestos del 50 % con Laurent/Maier/Rochhausen/Bodos/Hatim (subnivel ~0, necesitan 5 al 100 %). Los de subnivel alto sí rinden al 50 %.
+- Reserva del mismo tipo que Acton: Geurts 518771254 (61 d, Head, P5 W6, ~7.9; cierra mié 23 08:30 HT). Helgesen 518755274 (64 d, D6, ~7.56) solo sirve al 100 %.
