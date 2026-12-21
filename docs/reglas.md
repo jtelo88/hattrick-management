@@ -95,3 +95,5 @@ Ninguna propuesta de compra, venta o reparto de puestos se hace sin correr antes
 
 - (21-dic) Compras 'cerca de subir': además de TSI y Transfer Compare, correr `tools/sueldo.py`; si el sueldo y el TSI no coinciden en subnivel alto, bajar el tope o descartar.
 - (21-dic) [Joan] **Siempre buscar amistoso**, del primer equipo y de la cantera: comprobar cada semana que hay uno reservado; si no, entrar al pool de amistosos y retar rivales. El reingreso automático al pool del primer equipo depende de Supporter (vence 23-dic): desde entonces, hacerlo a mano cada jueves.
+- (21-dic) [Joan] Carácter: se RELAJA la prohibición de comprar 'controversial'/'nasty' para flips ('relájala a ver qué sale pero siempre alértame'). Se pueden proponer y comprar, pero SIEMPRE avisando a Joan del carácter y del riesgo de ánimo (controversial 47 %, nasty 69 %) en la propuesta y al comprar. Esta línea sustituye a las menciones anteriores de 'no comprar controversial/nasty'.
+- (21-dic) [Joan] Cantera: no contratar más ojeadores por ahora ('esperemos mejor').

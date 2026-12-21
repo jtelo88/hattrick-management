@@ -155,3 +155,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Cantera: nadie es promovible hasta dentro de 85 días. Promociones sin límite semanal confirmado por editorial oficial. Entrenamiento (Pases + Jugadas) y ojeador ("cualquier tipo") ya estaban como recomienda la comunidad: sin cambios.
 - Herramienta nueva `tools/sueldo.py` (A53). Resultados en `docs/herramientas/sueldo.md`.
 - Para decidir Joan: (a) la regla de no comprar controversial/nasty solo protege el ánimo (47 %/69 % de riesgo de baja); (b) más ojeadores en cantera (+5,000/semana cada uno).
+
+## Lun 21-dic 19:20 HT — Joan relaja la regla de carácter ("relájala a ver qué sale pero siempre alértame") y aplaza más ojeadores
+- Regla nueva en `docs/reglas.md`: controversial/nasty permitidos para flips, SIEMPRE avisando del carácter y del riesgo de ánimo.
+- Reevaluados los descartados que siguen en venta (sueldo + TSI): **Gris** (tope propuesto 24,700; cierra mar 22 21:24 HT), **Valdés Correa** (52,700; pide 50,000; cierra mar 22 09:03 HT), **Marli** (29,700; cierra mar 22 21:40 HT). Los tres `espera-aprobacion` (nombres nuevos). Järvistö (nasty, pide 50,000, sueldo 7.34) y Verziaggi (7.27, sin Pases 6 ni Defensa 6): no propuestos.
+- Límite: caja. Si se ganan todos los aprobados al tope quedan ~110,800; cada nuevo resta su tope → priorizar según resultado de Malezieux (hoy 19:45 HT). Plantilla: 29 + 4 aprobados = 33 > 32.
