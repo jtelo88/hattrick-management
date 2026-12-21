@@ -168,3 +168,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Caja estimada: 222,581 − 43,000 = ~179,581. Plantilla 30.
 - **INCIDENTE 19:50 HT: Cloudflare mostró "Performing security verification" (HTTP 403) en tab-1 al abrir /Club/Finances/**, tras ~20 recargas de la ficha en 8 minutos durante la puja. NO se intentó saltar. Navegación de fondo EN PAUSA hasta que Joan pase la verificación en su navegador o desaparezca sola. Lección: en la vigilancia de un cierre, recargar cada ≥30 s, no cada 6–20 s.
 - Pendiente al recuperar acceso: verificar traspaso y caja; alineación del amistoso (Malezieux con minutos); decidir Valdés Correa/Gris si Joan aprueba.
+
+## Lun 21-dic ~20:08 HT — Cloudflare resuelto por Joan; Malezieux CONFIRMADO
+- Joan pasó la verificación. /Club/Players/: 30 jugadores, Malezieux en plantilla. Caja 179,161 [juego].
+- Joan: NO bajar el piso de 100,000. Con eso: Valdés Correa DESCARTADO por mi recomendación (bloquearía a Saracco); Gris sigue en espera del sí explícito de Joan (tope propuesto 24,700; cierra mar 22 21:24 HT).
+- Margen sobre el piso: 79,161. Topes comprometidos: Saracco 39,700 + Geurts 7,700 + Zanetti 14,700 = 62,100 (quedarían 117,061). Con Gris 24,700: 92,361 → Zanetti solo si la caja lo permite (antes entra la venta de Cociorvă).
+- Amistoso mié 23-dic 23:20 HT (776504043): interiores al 100 % para las compras "cerca de subir" que se ganen (Saracco, Geurts, Gris si se aprueba); Malezieux con minutos (cualquier puesto) para poder listarlo. Verificar quién jugó la liga del 20-dic antes de mover puestos.
+- Vigilancia de cierres: recargar cada ≥30 s (lección Cloudflare).
