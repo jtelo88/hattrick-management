@@ -248,3 +248,11 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - PRECIO FINAL PENDIENTE: leerlo en el barrido de las 20:50 UTC y correr `precios.py watch-close --id 518763560 --precio FINAL --nuestro 23000` + `mercado.py close`.
 - Dato: PM7+D6 controversial con subnivel ~7.8 pasó de 46,000 → el mercado paga el "cerca de subir" más de lo que supusimos (tope 34,000 sobre venta PM8+D6 59,120). Revisar topes de Geurts (7,700) y Zanetti (14,700): probablemente cortos.
 - Caja 201,898; plantilla 25.
+
+## Mar 22-dic 21:55 HT — Barrido nocturno (búsqueda A, 51 filas; B no se corrió) y cierres
+- **Gris se vendió en 116,000** (De Vettige Vaddertjes); nuestra última puja 23,000, tope 34,000. Coincide con la mediana del perfil destino PM8+D6+W3–5 (117,000): el mercado paga el "cerca de subir" casi a precio del perfil ya subido.
+- Cierres: **Hatim 213,000**, **Bodos 202,000** (PM7+P6, 45–54 d, TSI 1,870–1,980); **Maier 3,000**, **Rochhausen 7,000** (PM7+P6, <26 d, TSI ~1,000–1,160). Valdés Correa no se vendió (relistado, cierra 25-dic 18:28). Pendientes de leer: Acton, Włodarczak, Moua, Narducci.
+- A58: el precio lo mandan el TSI (subnivel) y los secundarios, no el nivel visible: mismo perfil PM7+P6 va de 3,000 a 213,000. Nuestros topes de 7,700–34,000 para jugadores a punto de subir con TSI alto están muy por debajo del mercado.
+- Candidatos nuevos en `espera-aprobacion`: **Seferoğlu** (PM7+P7 Quick, cierra mié 23-dic 11:45 HT, tope propuesto 44,700) y **Szombati** (PM7+P6+D6, cierra vie 25-dic 16:16 HT, tope propuesto 29,700).
+- Propuesta a Joan de subir topes: Geurts 7,700 → 14,700; Zanetti 14,700 → 24,700 (sin respuesta aún).
+- 940 conectados a las 21:50 HT. Caja 201,898; plantilla 25.
