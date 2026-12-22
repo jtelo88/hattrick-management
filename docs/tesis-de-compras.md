@@ -142,3 +142,6 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/historico/base-de
 - Subasta: cierre sáb 19-dic 22:27 HT (12,035 conectados); 3 pujas, 5 visitas; entramos a T−4 con 3,000 (tope 25,700) y nadie respondió. El juego le da "Estimated Value" 42,700.
 - Tesis: edad media que nadie mira (A39). Al 100 % desde el amistoso del 23-dic (puesto de Petri). Le caben 6 entrenamientos antes de los 90 días (25-dic … 29-ene). Venta esperada con nivel 8: 88,000–144,000. Fecha límite de listado: 2-feb (90 días) suba o no.
 - Riesgo: lateral 5 infla algo el TSI; si no sube, se vende por ~5,000 (pérdida mínima: costó 3,000).
+
+### Cociorvă — CERRADA 22-dic-2026
+Compra 1,000 (5-dic) → Jugadas 8 → venta 26,000 bruto, **22,737 neto** (87.45 %) a Hoàng Mai Gia Lai, mar 22-dic 19:51 HT. Ganancia 21,737 en 17 días. Quedó muy por debajo de lo esperado (60,000–100,000; mediana PM8+D6 59,120). Causas probables [inferencia]: salida 1,000, cierre en martes, Defensa 6 sin Pases. Ver A55.

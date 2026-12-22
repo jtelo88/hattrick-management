@@ -93,3 +93,5 @@ Señal "cerca de subir": TSI alto para el perfil SIN secundarias que lo inflen (
 | 11 | Vogt (518697548) | PM7 P6 Head | 2 d | 1,030 | sáb 19 13:13 | 2,000 | 33,700 | TSI bajo: subida lenta |
 | 12 | Håkansson (518697166) | PM7 P6 | 2 d | 980 | sáb 19 20:00 | 1,000 | 29,700 | TSI bajo |
 Falta: carácter de todos menos Croce y Genovski (3 de 6 fichas abiertas hoy eran controversial). Los de menos de 17 días esperan el sí de Joan.
+
+> **Resultado real 22-dic (primer dato propio de cierre en martes):** Cociorvă cerró en 26,000 (el juego mostraba "Estimated Value 261,800"; mediana Transfer Compare 59,120). El "Estimated Value" no sirve como previsión; la mediana tampoco se alcanza con salida 1,000 fuera de domingo.

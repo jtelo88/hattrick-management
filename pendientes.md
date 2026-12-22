@@ -215,7 +215,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Mar 22-dic 20:04 HT — Sesión restaurada por Joan (host nuevo: **www82**); revisión completa
 - Scripts recreados en tab-1 (SR, ROWS2, PG, ST, BID, TC). No tocar la pestaña `seed`.
 - **Saracco: vendido en 30,000** a Győri Ballábas Egyesület (30 pujas). Estaba dentro de nuestro tope (39,700): se perdió solo por la caída de sesión. Referencia de precio para "Jugadas 7 + Defensa 6 a punto de subir, 69 d": 30,000.
-- **Cociorvă: VENDIDO** a Hoàng Mai Gia Lai; ingreso neto por ventas esta semana 22,737 [juego, Finanzas] (precio bruto por leer en el historial; mediana de su perfil PM8+D6 era 59,120 → salió a menos de la mitad; cierre martes 19:51 HT con salida 1,000).
+- **Cociorvă: VENDIDO** a Hoàng Mai Gia Lai; ingreso neto por ventas esta semana 22,737 [juego, Finanzas] (precio bruto 26,000 [juego, historial]; mediana de su perfil PM8+D6 era 59,120 → salió a menos de la mitad; cierre martes 19:51 HT con salida 1,000).
 - **Caja 201,898. Plantilla 29.** Margen sobre el piso: 101,898.
 - Gris: sin pujas, cierra 21:24 HT, tope 29,700 (tarea 20:10 UTC). Con Saracco perdido la caja ya no limita: Zanetti (14,700) y Geurts (7,700) caben; Belderok (reventa, 49,700) cabría pero espera el sí de Joan.
 - Lección de venta (A55): salida 1,000 con cierre en martes a media tarde HT dio 26,000 aprox. para un perfil de mediana 59,120 → usar precio de salida cercano al punto de equilibrio y cierre en domingo.
