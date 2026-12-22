@@ -220,3 +220,12 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Gris: sin pujas, cierra 21:24 HT, tope 29,700 (tarea 20:10 UTC). Con Saracco perdido la caja ya no limita: Zanetti (14,700) y Geurts (7,700) caben; Belderok (reventa, 49,700) cabría pero espera el sí de Joan.
 - Lección de venta (A55): salida 1,000 con cierre en martes a media tarde HT dio 26,000 aprox. para un perfil de mediana 59,120 → usar precio de salida cercano al punto de equilibrio y cierre en domingo.
 - **PETRI EN ESPERA (22-dic 20:10 HT):** tras el resultado de Cociorvă propuse a Joan cambiar el listado de Petri (salida 59,700 en vez de 1,000; listar jueves ~17:00 HT para cerrar domingo tarde). La tarea "Listar a Petri" del mié 23-dic 19:30 UTC NO debe listar si Joan no ha respondido: solo recordárselo. Si Joan confirma las condiciones viejas (salida 1,000, cierre sábado), listar como estaba.
+
+## Mar 22-dic 20:10 HT — Respuestas de Joan y reevaluación de reventas
+- **Gris: tope 34,000** (Joan: "súbelo a 34000"). La tarea de las 20:10 UTC dice 29,700 en su texto: rige 34,000 (watchlist).
+- **Malezieux: listado APROBADO** ("me parece bien"): jue 24-dic ~17:00 HT, salida 49,700 → cierra dom 27-dic ~17:00 HT. Antes debe jugar el amistoso del mié 23. Tarea programada jue 16:00 UTC.
+- **Belderok: evaluado, espera sí.** Las medianas están cayendo (PM8+P6 129,000 → 97,500 en un día; perfil de Malezieux 109,750 → 71,250) y los comparables de TSI ~1,750–1,860 cerraron en 60,000–62,000. Venta realista ~60,000 → neto ~51,700. Tope propuesto 24,700 (no 49,700).
+- **Malezieux, expectativa corregida [inferencia]:** con venta realista de ~60,000 la ganancia es ~+8,700, no +50,000. La salida de 49,700 cubre el punto de equilibrio (49,900 bruto).
+- **Regla para reventas:** no usar la mediana a secas; mirar en Transfer Compare los comparables de TSI y edad parecidos. Tope de compra ≤ 50 % de esa venta realista.
+- **Plantilla:** 29 hoy; con Gris + Geurts + Zanetti serían 32 y el límite baja a 30 el sáb 26-dic, pero Petri y Malezieux cierran el dom 27 → un día por encima. Consultado a Joan.
+- Petri: sigue EN ESPERA (propuesta revisada: salida 39,700, listar jue para cerrar dom).

@@ -35,3 +35,5 @@ fecha,perfil,tramo_edad,mediana,media,min,max,n,fuente
 2026-12-21,PM8+D6+W3-5,>=25d,117000,131449,31000,280500,10,TC via Velicu
 2026-12-21,PM7+P6 (mono),>=25d,19000,38500,4000,102000,10,TC via Soykök
 2026-12-21,PM7+P5+W3-5+Sc3-5,>=25d,4500,87400,1000,641000,10,TC via Tompor
+2026-12-22,PM8+P6 (mono),>=25d,97500,140400,5000,389000,10,TC via Belderok/Petri (era 129000 el 21-dic)
+2026-12-22,PM8+P6+W3-5,>=25d,71250,89250,5000,175000,9,TC via Malezieux (era 109750 el 21-dic)
