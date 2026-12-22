@@ -229,3 +229,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Regla para reventas:** no usar la mediana a secas; mirar en Transfer Compare los comparables de TSI y edad parecidos. Tope de compra ≤ 50 % de esa venta realista.
 - **Plantilla:** 29 hoy; con Gris + Geurts + Zanetti serían 32 y el límite baja a 30 el sáb 26-dic, pero Petri y Malezieux cierran el dom 27 → un día por encima. Consultado a Joan.
 - Petri: sigue EN ESPERA (propuesta revisada: salida 39,700, listar jue para cerrar dom).
+
+## Mar 22-dic 20:25 HT — Joan aprueba Belderok y Petri; revisión de despidos
+- **Belderok APROBADO** hasta 24,700 → `seguimiento` (cierra vie 25-dic 00:48 HT = jue 23:48 UTC). Lo toma la cadena "Caza" después de Zanetti; si la cadena no lo tiene programado, crear tarea a las 23:35 UTC del jue 24.
+- **Petri APROBADO**: salida 39,700, listar jue 24-dic 19:00 HT (tarea 18:00 UTC) → cierra dom 27 ~19:00 HT. Tarea vieja del mié 23 (salida 1,000) DESACTIVADA.
+- **Despidos (Joan: "vamos a revisar qué jugadores deberíamos despedir, y lo hacemos")** — PROPUESTA, espera sí por nombre: Watson (518180449), Elsner (518180453), Moak (518180450), Freeman (518180455). Los cuatro son de la plantilla original, sin rol desde nov (docs/plantilla.md), Freeman no tuvo ni una visita a 2,000. Ahorro 1,490/sem. Plantilla 29 → 25; con las 4 compras 29; tras vender Petri y Malezieux 27.
+- Segunda tanda posible (NO propuesta todavía): Simes y Atwood; hoy son los suplentes de defensa y delantera.
+- Sin despidos NO hay cupo para Belderok (sería el 33.º): las pujas respetan plantilla ≤32.
