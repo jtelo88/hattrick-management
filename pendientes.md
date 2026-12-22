@@ -260,3 +260,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Mar 22-dic 23:36 HT — SESIÓN CAÍDA (3.ª vez); avisado a Joan
 - El panel del navegador se reinició: tab-1 desapareció y la pestaña seed pide login (ReturnUrl). Última actividad con sesión: ~21:55 HT (barrido). Scripts de sessionStorage perdidos: recrear tras el login.
 - En riesgo: Geurts (mié 08:30 HT), Seferoğlu si Joan lo aprueba (mié 11:45 HT), alineación del amistoso (mié 23:20 HT; Malezieux debe jugar para poder listarse).
+
+## Mar 22-dic 23:54 HT — Sesión RESTAURADA (Joan hizo login); scripts recreados
+- Host www82; tab-1 nueva; SR/ROWS2/PG/ST/BID/TC recreados (por base64 del JSON de tools/navegador-scripts.md: evita errores de escape) y verificados.
+- Joan dice que él no cierra la pestaña; causa del reinicio del panel desconocida. Regla: NUNCA navegar sin comprobar antes con tabs_context que tab-1 existe (si no, la navegación cae en seed).
+- Siguen sin respuesta: Seferoğlu (44,700), topes Geurts (14,700) y Zanetti (24,700). Sin sí: Geurts 7,700, Zanetti 14,700, Seferoğlu no se puja.
