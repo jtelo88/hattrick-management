@@ -255,4 +255,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - A58: el precio lo mandan el TSI (subnivel) y los secundarios, no el nivel visible: mismo perfil PM7+P6 va de 3,000 a 213,000. Nuestros topes de 7,700–34,000 para jugadores a punto de subir con TSI alto están muy por debajo del mercado.
 - Candidatos nuevos en `espera-aprobacion`: **Seferoğlu** (PM7+P7 Quick, cierra mié 23-dic 11:45 HT, tope propuesto 44,700) y **Szombati** (PM7+P6+D6, cierra vie 25-dic 16:16 HT, tope propuesto 29,700).
 - Propuesta a Joan de subir topes: Geurts 7,700 → 14,700; Zanetti 14,700 → 24,700 (sin respuesta aún).
-- 940 conectados a las 21:50 HT. Caja 201,898; plantilla 25.
+- Conectados no leídos con fiabilidad en este barrido. Caja 201,898; plantilla 25.
