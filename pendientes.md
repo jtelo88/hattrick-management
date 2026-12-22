@@ -242,3 +242,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Procedimiento: ficha → [id$=ucOwnerActions_lnkSack] → confirmación en la página → [id$=ucOwnerActions_btnSackConfirm] (sin diálogo del navegador).
 - Plantilla 25 → hay cupo para Gris, Geurts, Zanetti y Belderok (29). Ahorro 1,490/sem.
 - Ojo alineaciones: ya no están como suplentes; revisar banquillo en amistoso mié 23 y liga dom 27.
+
+## Mar 22-dic 21:30 HT — Gris PERDIDO (superó el tope de 34,000)
+- Pujamos 8,000 → 10,700 → 15,000 → 17,000 → 19,000 → 21,000 → 23,000 (última nuestra, 21:28:43 HT). A las 21:29:23 HT iba en 46,000 (De Vettige Vaddertjes; antes Pajackoti), mínimo 47,000 > tope. No se persiguió.
+- PRECIO FINAL PENDIENTE: leerlo en el barrido de las 20:50 UTC y correr `precios.py watch-close --id 518763560 --precio FINAL --nuestro 23000` + `mercado.py close`.
+- Dato: PM7+D6 controversial con subnivel ~7.8 pasó de 46,000 → el mercado paga el "cerca de subir" más de lo que supusimos (tope 34,000 sobre venta PM8+D6 59,120). Revisar topes de Geurts (7,700) y Zanetti (14,700): probablemente cortos.
+- Caja 201,898; plantilla 25.
