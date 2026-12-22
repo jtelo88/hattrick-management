@@ -196,3 +196,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Estado [juego]: Cociorvă 1 puja de 1,000 (cierra hoy 19:51 HT). Saracco sin pujas (20:00 HT, ya tiene 69 d). Gris sin pujas (21:24 HT). Geurts sin pujas (mié 08:30 HT). Zanetti 5,000 (jue 03:30 HT).
 - Amistoso juvenil HOY 22:10 HT reservado por el pool; alineación guardada (ver docs/cantera-plantilla.md).
 - Siguen pendientes por la caída: barrido (tarea 12:05 UTC) y precios finales de los cierres del 21-dic (barrido de 20:00 UTC).
+
+## Mar 22-dic 13:06 HT — Barrido de mediodía (6,930 conectados, semana 7)
+- Búsqueda A (Pases ≥5, 25–95 d, TSI ≥1,500, puja ≤150,000): 65 subastas, 18 nuevas. Búsqueda B no corrida (se hará en el barrido de 20:00 UTC).
+- Sin candidatos nuevos "cerca de subir" en que coincidan sueldo y TSI. Los mejores siguen siendo los ya aprobados (Saracco, Geurts, Zanetti) y Gris.
+- Los de subnivel ~0 que dejamos de perseguir se fueron caros: Hatim 105,060 y Bodos 37,000 con horas por delante [juego] → confirma que esos topes de 42,700 no alcanzaban.
+- Candidato nuevo de REVENTA: Belderok 518808403 (Jugadas 8 + Pases 6, 68 d, va en 5,000, cierra jue 25-dic 00:48 HT). En `espera-aprobacion`; depende de la caja.
+- Tareas de puja comprobadas: Saracco 18:44 UTC, Gris 20:10 UTC, Geurts mié 07:20 UTC (encadena Zanetti).
