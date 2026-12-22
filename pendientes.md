@@ -219,3 +219,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Caja 201,898. Plantilla 29.** Margen sobre el piso: 101,898.
 - Gris: sin pujas, cierra 21:24 HT, tope 29,700 (tarea 20:10 UTC). Con Saracco perdido la caja ya no limita: Zanetti (14,700) y Geurts (7,700) caben; Belderok (reventa, 49,700) cabría pero espera el sí de Joan.
 - Lección de venta (A55): salida 1,000 con cierre en martes a media tarde HT dio 26,000 aprox. para un perfil de mediana 59,120 → usar precio de salida cercano al punto de equilibrio y cierre en domingo.
+- **PETRI EN ESPERA (22-dic 20:10 HT):** tras el resultado de Cociorvă propuse a Joan cambiar el listado de Petri (salida 59,700 en vez de 1,000; listar jueves ~17:00 HT para cerrar domingo tarde). La tarea "Listar a Petri" del mié 23-dic 19:30 UTC NO debe listar si Joan no ha respondido: solo recordárselo. Si Joan confirma las condiciones viejas (salida 1,000, cierre sábado), listar como estaba.
