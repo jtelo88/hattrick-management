@@ -204,3 +204,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Candidato nuevo de REVENTA: Belderok 518808403 (Jugadas 8 + Pases 6, 68 d, va en 5,000, cierra jue 25-dic 00:48 HT). En `espera-aprobacion`; depende de la caja.
 - Tareas de puja comprobadas: Saracco 18:44 UTC, Gris 20:10 UTC, Geurts mié 07:20 UTC (encadena Zanetti).
 - Mar 22-dic 13:35 HT — Amistosos comprobados: primer equipo reservado mié 23-dic 23:20 HT y con reingreso automático al pool (mientras dure Supporter); cantera juega hoy 22:10 HT con alineación guardada. Próxima revisión jue 24-dic 12:30 UTC.
+
+## Mar 22-dic 19:44–19:58 HT — SARACCO PERDIDO POR CAÍDA DE SESIÓN (segunda caída del día)
+- A las 19:44 HT el panel del navegador se había reiniciado (tab-1 desapareció, sessionStorage vacío) y Hattrick pedía login en www89. Última actividad con sesión: 18:41 HT (63 min antes). Joan avisado 19:45 HT con SendUserMessage; sin login hasta las 19:58:32 HT → no se pujó. Tope aprobado 39,700; a las 13:06 HT no tenía pujas.
+- PENDIENTE al recuperar sesión: (1) leer en la ficha/historial si Saracco se vendió y a cuánto, o si quedó sin vender (si lo relistan, sigue aprobado hasta 39,700); (2) precio final de Cociorvă (cerraba 19:51 HT; iba en 4,000 a las 18:41 HT) y caja; (3) cierres del 21-dic sin precio; (4) barrido B.
+- EN RIESGO: Gris (21:24 HT, tope 29,700; tarea 20:10 UTC), Geurts (mié 08:30 HT), alineación del amistoso (mié), Zanetti (jue 03:30 HT).
+- Causa raíz: el navegador integrado pierde el login de Hattrick cada vez que se reinicia la app/panel (21-dic ~21:14 HT y 22-dic entre 18:41 y 19:44 HT). Proponer a Joan: no cerrar la app de Claude ni dejar dormir el equipo en las horas de cierre; marcar "recordarme" al entrar si el juego lo ofrece.
+- Regla nueva: no navegar la pestaña `seed` (es donde Joan escribe el login); sondear en tab-1.
