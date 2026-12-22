@@ -203,3 +203,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Los de subnivel ~0 que dejamos de perseguir se fueron caros: Hatim 105,060 y Bodos 37,000 con horas por delante [juego] → confirma que esos topes de 42,700 no alcanzaban.
 - Candidato nuevo de REVENTA: Belderok 518808403 (Jugadas 8 + Pases 6, 68 d, va en 5,000, cierra jue 25-dic 00:48 HT). En `espera-aprobacion`; depende de la caja.
 - Tareas de puja comprobadas: Saracco 18:44 UTC, Gris 20:10 UTC, Geurts mié 07:20 UTC (encadena Zanetti).
+- Mar 22-dic 13:35 HT — Amistosos comprobados: primer equipo reservado mié 23-dic 23:20 HT y con reingreso automático al pool (mientras dure Supporter); cantera juega hoy 22:10 HT con alineación guardada. Próxima revisión jue 24-dic 12:30 UTC.
