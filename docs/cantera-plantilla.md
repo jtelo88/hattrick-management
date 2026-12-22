@@ -138,3 +138,8 @@ Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT f
 - Alineación 26-dic (MatchID 147572934, fuera vs New Kopist Young) GUARDADA y verificada ("Orders have been saved"), 5-3-2, Play creatively: Mier; Updike, Chambón, Castro, Schönau, Barker; Henschel, **Rossi** (único interior con potencial de Jugadas desconocido), Ocaña; Deacon, Ponte. Suplentes Kalantzis, Shirley, Schaible. Sin suplente de medio.
 - Amistoso juvenil: se puede reservar desde el 21-dic (pendiente para el 27-dic o antes).
 - Balance de Jugadas hasta hoy: Ocaña 4/5, Henschel 3/3, Turco 3/3; faltan Rossi (5/?), Banker (3/?), Deacon. Decisión de continuidad 6-ene.
+
+## Cambios 22-dic-2026 — amistoso juvenil (primer amistoso por el pool)
+- El pool reservó amistoso: **mar 22-dic 22:10 HT, fuera vs SuperGiovani SaNanna (Italia)**, MatchID 147908550. Los tres retos a rivales de la serie quedaron sin efecto.
+- Alineación GUARDADA y verificada ("Orders have been saved"), 5-3-2, Play creatively: Mier; Updike, Chambón, Castro, Schönau, Barker; Henschel, **Deacon** (único interior con potencial de Jugadas desconocido; 15 años, Pases 5), Ocaña; Banker, Ho. Suplentes Kalantzis, Shirley, Schaible. Sin suplente de medio.
+- El amistoso entrena al 80 % de un partido de liga. Siguiente amistoso posible: ~12-ene (cada tres semanas). El 26-dic sigue la jugada con Rossi.

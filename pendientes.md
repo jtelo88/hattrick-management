@@ -190,3 +190,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - El navegador integrado volvió (panel recién abierto, sin pestañas ni scripts en sessionStorage) pero Hattrick pide login (ReturnUrl). Última actividad con sesión: 20:08 HT (~148 min antes). Causa probable: la app de escritorio se reinició.
 - Joan debe iniciar sesión él mismo en el navegador de la app. Al recuperar: recrear scripts desde tools/navegador-scripts.md; TAREAS PENDIENTES POR CAÍDA: barrido; precios finales de cierres del 21-dic (Maier, Rochhausen, Acton, Włodarczak, Moua, Narducci); confirmar amistoso juvenil.
 - En riesgo si no entra antes: venta Cociorvă (mar 19:51 HT, se cierra sola), pujas Saracco (mar 20:00 HT) y Gris (mar 21:24 HT).
+
+## Mar 22-dic 09:56 HT — Sesión restaurada por Joan (host nuevo: **www89**)
+- Scripts recreados en la pestaña de fondo tab-1 (SR, ROWS2, PG, ST, BID, TC; faltan CL/TH/RF: recrear si hacen falta). Banner de cookies: "Reject All".
+- Estado [juego]: Cociorvă 1 puja de 1,000 (cierra hoy 19:51 HT). Saracco sin pujas (20:00 HT, ya tiene 69 d). Gris sin pujas (21:24 HT). Geurts sin pujas (mié 08:30 HT). Zanetti 5,000 (jue 03:30 HT).
+- Amistoso juvenil HOY 22:10 HT reservado por el pool; alineación guardada (ver docs/cantera-plantilla.md).
+- Siguen pendientes por la caída: barrido (tarea 12:05 UTC) y precios finales de los cierres del 21-dic (barrido de 20:00 UTC).
