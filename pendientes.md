@@ -256,3 +256,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Candidatos nuevos en `espera-aprobacion`: **Seferoğlu** (PM7+P7 Quick, cierra mié 23-dic 11:45 HT, tope propuesto 44,700) y **Szombati** (PM7+P6+D6, cierra vie 25-dic 16:16 HT, tope propuesto 29,700).
 - Propuesta a Joan de subir topes: Geurts 7,700 → 14,700; Zanetti 14,700 → 24,700 (sin respuesta aún).
 - Conectados no leídos con fiabilidad en este barrido. Caja 201,898; plantilla 25.
+
+## Mar 22-dic 23:36 HT — SESIÓN CAÍDA (3.ª vez); avisado a Joan
+- El panel del navegador se reinició: tab-1 desapareció y la pestaña seed pide login (ReturnUrl). Última actividad con sesión: ~21:55 HT (barrido). Scripts de sessionStorage perdidos: recrear tras el login.
+- En riesgo: Geurts (mié 08:30 HT), Seferoğlu si Joan lo aprueba (mié 11:45 HT), alineación del amistoso (mié 23:20 HT; Malezieux debe jugar para poder listarse).
