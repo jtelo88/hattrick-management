@@ -236,3 +236,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Despidos (Joan: "vamos a revisar qué jugadores deberíamos despedir, y lo hacemos")** — PROPUESTA, espera sí por nombre: Watson (518180449), Elsner (518180453), Moak (518180450), Freeman (518180455). Los cuatro son de la plantilla original, sin rol desde nov (docs/plantilla.md), Freeman no tuvo ni una visita a 2,000. Ahorro 1,490/sem. Plantilla 29 → 25; con las 4 compras 29; tras vender Petri y Malezieux 27.
 - Segunda tanda posible (NO propuesta todavía): Simes y Atwood; hoy son los suplentes de defensa y delantera.
 - Sin despidos NO hay cupo para Belderok (sería el 33.º): las pujas respetan plantilla ≤32.
+
+## Mar 22-dic 20:35 HT — Despidos ejecutados (sí de Joan por nombre: "sí despide esos 4")
+- Despedidos: Watson (518180449), Elsner (518180453), Moak (518180450), Freeman (518180455). Verificado en /Club/Players/: "Your 25 Players", ninguno aparece.
+- Procedimiento: ficha → [id$=ucOwnerActions_lnkSack] → confirmación en la página → [id$=ucOwnerActions_btnSackConfirm] (sin diálogo del navegador).
+- Plantilla 25 → hay cupo para Gris, Geurts, Zanetti y Belderok (29). Ahorro 1,490/sem.
+- Ojo alineaciones: ya no están como suplentes; revisar banquillo en amistoso mié 23 y liga dom 27.
