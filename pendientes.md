@@ -265,3 +265,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Host www82; tab-1 nueva; SR/ROWS2/PG/ST/BID/TC recreados (por base64 del JSON de tools/navegador-scripts.md: evita errores de escape) y verificados.
 - Joan dice que él no cierra la pestaña; causa del reinicio del panel desconocida. Regla: NUNCA navegar sin comprobar antes con tabs_context que tab-1 existe (si no, la navegación cae en seed).
 - Siguen sin respuesta: Seferoğlu (44,700), topes Geurts (14,700) y Zanetti (24,700). Sin sí: Geurts 7,700, Zanetti 14,700, Seferoğlu no se puja.
+
+## Mié 23-dic 05:25 HT — Barrido de madrugada (búsqueda B, 21 filas)
+- Sesión OK (www82). Candidato nuevo en `espera-aprobacion`: **Schalsch** (PM7, Defensa 6, Anotación 6; controversial; sueldo 7.77 y TSI 7.96 coinciden: a 1 entrenamiento), cierra mié 23:57 HT, tope propuesto 14,700. Tucci en `solo-info`.
+- Tan (PM8+D6 Quick, 50 d, TSI 2,270) sale sin precio, cierra sáb 26 02:39 HT: mirar como reventa en el barrido de mediodía.
+- Sin respuesta de Joan a: despedir Yangki/MacDonald; Seferoğlu 44,700 (cierra 11:45 HT); topes Geurts 14,700 / Zanetti 24,700. Rige: Geurts 7,700, Zanetti 14,700, Seferoğlu NO.
+- Pendiente: cierres de Acton, Włodarczak, Moua, Narducci.
