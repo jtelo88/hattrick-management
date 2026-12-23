@@ -313,3 +313,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Mié 23-dic 21:41 HT — Barrido de la tarde NO REALIZADO (navegador integrado sigue sin estar disponible)
 - PENDIENTE por caída (correr en el primer barrido con sesión): búsquedas A y B, ficha+TC de Wojno, Tan, cierres de Acton/Włodarczak/Moua/Narducci, resultado del amistoso y si Malezieux jugó.
 - Schalsch (23:57 HT) en riesgo: faltan ~2 h; Joan avisado dos veces (20:15 y 21:41 HT).
+
+## Mié 23-dic 23:46 HT — Schalsch: SIN PUJAR (navegador integrado no disponible desde ~19:00 HT)
+- A 11 min del cierre las herramientas del navegador siguen sin aparecer. No se pujó. PRECIO FINAL PENDIENTE (id 518789548) para el primer barrido con sesión.
+- Siguiente: Zanetti jue 03:30 HT (tarea 02:18 UTC), tope 24,700. Joan avisado en cada comprobación.
