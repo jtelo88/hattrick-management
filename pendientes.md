@@ -317,3 +317,16 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Mié 23-dic 23:46 HT — Schalsch: SIN PUJAR (navegador integrado no disponible desde ~19:00 HT)
 - A 11 min del cierre las herramientas del navegador siguen sin aparecer. No se pujó. PRECIO FINAL PENDIENTE (id 518789548) para el primer barrido con sesión.
 - Siguiente: Zanetti jue 03:30 HT (tarea 02:18 UTC), tope 24,700. Joan avisado en cada comprobación.
+
+## Jue 24-dic ~00:10 HT — Sesión RESTAURADA con tarjeta de inicio de sesión; LOGIN GUARDADO; host nuevo www84
+- Joan pidió abrir el navegador; se abrió el panel (pestaña seed en login), se usó browser_form_request → Joan entró y ELIGIÓ GUARDAR el login (password_accepted=true reportado). Host: **www84**. tab-1 nueva.
+- **CAMBIO IMPORTANTE: tras el llenado, `javascript_tool` queda RECHAZADO en hattrick.org** (puede durar hasta reiniciar la app). Los scripts de sessionStorage (SR/ROWS2/PG/ST/BID/TC) NO se pueden usar. Método alternativo que SÍ funciona:
+  - Leer: `get_page_text` (tabId tab-1) y `find` (p. ej. "Deadline", "Highest Bid", "US$").
+  - Pujar: `find` "bid" → ref de la caja de puja y del botón; `form_input` (valor) y `computer left_click` por ref; verificar con get_page_text/find.
+  - Historial de traspasos: `find` "transfer" → link "Transfers" con btnViewTransferHistory → click por ref → `find` "US$".
+  - Alineaciones: `form_input` sobre los selects por ref y click en el botón de guardar por ref.
+  - Búsqueda de mercado: rellenar el formulario con form_input por ref y leer la tabla con get_page_text (probar en el próximo barrido).
+- No tocar ni cerrar la pestaña seed (es la que se llenó); no intentar saltarse el bloqueo de JS.
+- **Schalsch se vendió en 10,000** (Liverpool Bulgaria), tope 14,700: perdido por la caída del navegador, no por precio.
+- Malezieux: su ficha aún no muestra el partido del 23-dic (amistoso quizá en curso); verificar antes de listarlo el jueves.
+- Caja 201,898.
