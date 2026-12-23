@@ -292,3 +292,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - A 11 minutos del cierre iba en 44,001 (jægerpiloterne, 33 pujas); mínimo 46,000 > tope 44,700. No se pujó. PRECIO FINAL PENDIENTE (leer en el barrido de 12:40 UTC y correr watch-close/mercado close, id 518775254).
 - Siguiente: Schalsch 23:57 HT (tarea 22:45 UTC, tope 14,700, primera puja mínimo+700). Caja 201,898; plantilla 25.
 - Patrón de hoy: Gris 116,000, Geurts 14,000, Seferoğlu ≥44,001: todos por encima de nuestros topes. Revisar con Joan si subimos topes hacia los comparables o cambiamos de tipo de objetivo.
+
+## Mié 23-dic 13:15 HT — Alineación del amistoso (776504043, 23:20 HT) GUARDADA y verificada
+- 3-5-2 Normal: Nelson; Simes, Parker, Manning; Kijanowski (ext. TM), Kolczak, Heinloth, Brunello, Sandbo (ext. TM); Gilland, **Malezieux** (delantero: minutos para poder listarlo el jueves, sin quitar puesto de entrenamiento). Suplentes: Hausmann (del.), Whitaker (def.).
+- Sin compras ganadas esta semana (Saracco, Gris, Geurts, Seferoğlu perdidos). "Orders have been saved."
+- Página: /Club/Matches/MatchOrder/Simple.aspx?MatchID=…&SourceSystem=Hattrick&teamId=3524617 (selects ddl<Puesto>; guardar con [id$=buttonSaveLineup]).
