@@ -283,3 +283,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Piso de caja 100,000: si se ganan todos, caja ~78,000 → dejar fuera a Belderok (último en cerrar, no entrena) o bajar su tope efectivo. Comprobar caja antes de CADA puja.
 - La cadena "Caza" debe encadenar: Geurts 07:20 UTC → Seferoğlu 10:35 UTC → Schalsch 22:45 UTC → Zanetti jue 02:20 UTC → Belderok jue 23:35 UTC.
 - Cuando haya 2 sustitutos comprados, pedir a Joan el sí para despedir a Yangki y MacDonald.
+
+## Mié 23-dic 08:38 HT — Geurts PERDIDO en 14,000 (Tptp Crew II); nuestra última 13,000, tope 14,700
+- Tptp Crew II igualó cada puja a mano; tras su 14,000 el mínimo era 15,000 > tope. A59: con pasos de 1,000, un tope "X,700" equivale a X,000 si entramos en miles cerrados; para que el tope rinda, pujar mínimo+700 desde el principio (así el rival necesita un paso más) o fijar topes pensando en quién tiene la paridad.
+- Siguiente: Seferoğlu 11:45 HT (tarea 10:33 UTC), tope 44,700. Caja 201,898; plantilla 25.
