@@ -271,3 +271,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Tan (PM8+D6 Quick, 50 d, TSI 2,270) sale sin precio, cierra sáb 26 02:39 HT: mirar como reventa en el barrido de mediodía.
 - Sin respuesta de Joan a: despedir Yangki/MacDonald; Seferoğlu 44,700 (cierra 11:45 HT); topes Geurts 14,700 / Zanetti 24,700. Rige: Geurts 7,700, Zanetti 14,700, Seferoğlu NO.
 - Pendiente: cierres de Acton, Włodarczak, Moua, Narducci.
+
+## Mié 23-dic 06:45 HT — Respuestas de Joan al plan "sacar plata más rápido"
+- 1) Yangki y MacDonald: NO despedir todavía; primero conseguir sustitutos (compras a punto de subir) y entonces pedirle el sí para despedirlos.
+- 2) **Seferoğlu APROBADO** ("dale vamos a hacerlo"): tope 44,700, cierra mié 11:45 HT → `seguimiento`; lo toma la cadena "Caza" tras Geurts (si no, crear tarea 10:35 UTC). Si se gana: interior al 100 % en el amistoso de hoy en lugar de Heinloth.
+- 3) y 4) de acuerdo: no vender antes de subir a Choi/Mascort/Brunello; todas las ventas con precio de salida y cierre en domingo.
+- Topes de Geurts (7,700) y Zanetti (14,700): Joan NO respondió a la subida → siguen igual; vuelto a preguntar. Schalsch sin respuesta.
