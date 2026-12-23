@@ -309,3 +309,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Las herramientas del navegador integrado desaparecieron de la sesión (ToolSearch no las encuentra). Última actividad con sesión: 18:38 HT (keep-alive).
 - En riesgo: Schalsch (23:57 HT, tope 14,700), Zanetti (jue 03:30 HT, 24,700), barrido 20:40 UTC. La alineación del amistoso (23:20 HT) YA está guardada.
 - Al volver: tabs_context, crear tab-1 si falta, comprobar login y recrear scripts (base64).
+
+## Mié 23-dic 21:41 HT — Barrido de la tarde NO REALIZADO (navegador integrado sigue sin estar disponible)
+- PENDIENTE por caída (correr en el primer barrido con sesión): búsquedas A y B, ficha+TC de Wojno, Tan, cierres de Acton/Włodarczak/Moua/Narducci, resultado del amistoso y si Malezieux jugó.
+- Schalsch (23:57 HT) en riesgo: faltan ~2 h; Joan avisado dos veces (20:15 y 21:41 HT).
