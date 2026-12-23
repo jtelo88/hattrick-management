@@ -287,3 +287,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Mié 23-dic 08:38 HT — Geurts PERDIDO en 14,000 (Tptp Crew II); nuestra última 13,000, tope 14,700
 - Tptp Crew II igualó cada puja a mano; tras su 14,000 el mínimo era 15,000 > tope. A59: con pasos de 1,000, un tope "X,700" equivale a X,000 si entramos en miles cerrados; para que el tope rinda, pujar mínimo+700 desde el principio (así el rival necesita un paso más) o fijar topes pensando en quién tiene la paridad.
 - Siguiente: Seferoğlu 11:45 HT (tarea 10:33 UTC), tope 44,700. Caja 201,898; plantilla 25.
+
+## Mié 23-dic 11:34 HT — Seferoğlu: SIN PUJAR (ya sobre el tope)
+- A 11 minutos del cierre iba en 44,001 (jægerpiloterne, 33 pujas); mínimo 46,000 > tope 44,700. No se pujó. PRECIO FINAL PENDIENTE (leer en el barrido de 12:40 UTC y correr watch-close/mercado close, id 518775254).
+- Siguiente: Schalsch 23:57 HT (tarea 22:45 UTC, tope 14,700, primera puja mínimo+700). Caja 201,898; plantilla 25.
+- Patrón de hoy: Gris 116,000, Geurts 14,000, Seferoğlu ≥44,001: todos por encima de nuestros topes. Revisar con Joan si subimos topes hacia los comparables o cambiamos de tipo de objetivo.
