@@ -304,3 +304,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Propuesta a Joan: tolerancia de UN paso sobre el tope (hasta +2,000) cuando esa puja nos deja primeros; y primera puja mínimo+700 (A59).
 - Candidato nuevo `espera-aprobacion`: **Wojno** (PM7, Pases 6, Anotación 6, Defensa 5; 26 d; sueldo 7.68), cierra sáb 26 10:24 HT, tope provisional 34,700 (falta ficha y TC).
 - Pendiente del barrido de las 20:40 UTC: búsqueda B, ficha+TC de Wojno, Tan (reventa PM8+D6), cierres de Acton/Włodarczak/Moua/Narducci, resumen diario.
+
+## Mié 23-dic 20:15 HT — NAVEGADOR INTEGRADO NO DISPONIBLE (app de escritorio desconectada); avisado a Joan
+- Las herramientas del navegador integrado desaparecieron de la sesión (ToolSearch no las encuentra). Última actividad con sesión: 18:38 HT (keep-alive).
+- En riesgo: Schalsch (23:57 HT, tope 14,700), Zanetti (jue 03:30 HT, 24,700), barrido 20:40 UTC. La alineación del amistoso (23:20 HT) YA está guardada.
+- Al volver: tabs_context, crear tab-1 si falta, comprobar login y recrear scripts (base64).
