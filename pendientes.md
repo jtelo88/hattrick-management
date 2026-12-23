@@ -277,3 +277,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - 2) **Seferoğlu APROBADO** ("dale vamos a hacerlo"): tope 44,700, cierra mié 11:45 HT → `seguimiento`; lo toma la cadena "Caza" tras Geurts (si no, crear tarea 10:35 UTC). Si se gana: interior al 100 % en el amistoso de hoy en lugar de Heinloth.
 - 3) y 4) de acuerdo: no vender antes de subir a Choi/Mascort/Brunello; todas las ventas con precio de salida y cierre en domingo.
 - Topes de Geurts (7,700) y Zanetti (14,700): Joan NO respondió a la subida → siguen igual; vuelto a preguntar. Schalsch sin respuesta.
+
+## Mié 23-dic 06:55 HT — Joan sube topes y aprueba Schalsch
+- Geurts tope **14,700** (cierra 08:30 HT); Zanetti tope **24,700** (cierra jue 03:30 HT); **Schalsch APROBADO** hasta 14,700 (cierra hoy 23:57 HT; controversial → avisar al reportar). Seferoğlu 44,700 (11:45 HT); Belderok 24,700 (vie 00:48 HT).
+- Piso de caja 100,000: si se ganan todos, caja ~78,000 → dejar fuera a Belderok (último en cerrar, no entrena) o bajar su tope efectivo. Comprobar caja antes de CADA puja.
+- La cadena "Caza" debe encadenar: Geurts 07:20 UTC → Seferoğlu 10:35 UTC → Schalsch 22:45 UTC → Zanetti jue 02:20 UTC → Belderok jue 23:35 UTC.
+- Cuando haya 2 sustitutos comprados, pedir a Joan el sí para despedir a Yangki y MacDonald.
