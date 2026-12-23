@@ -297,3 +297,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - 3-5-2 Normal: Nelson; Simes, Parker, Manning; Kijanowski (ext. TM), Kolczak, Heinloth, Brunello, Sandbo (ext. TM); Gilland, **Malezieux** (delantero: minutos para poder listarlo el jueves, sin quitar puesto de entrenamiento). Suplentes: Hausmann (del.), Whitaker (def.).
 - Sin compras ganadas esta semana (Saracco, Gris, Geurts, Seferoğlu perdidos). "Orders have been saved."
 - Página: /Club/Matches/MatchOrder/Simple.aspx?MatchID=…&SourceSystem=Hattrick&teamId=3524617 (selects ddl<Puesto>; guardar con [id$=buttonSaveLineup]).
+
+## Mié 23-dic 13:45 HT — Barrido de mediodía (búsqueda A, 57 filas; solo las 7 nuevas ingeridas)
+- **Seferoğlu se vendió en 44,001** (jægerpiloterne): nadie más pujó. Con 46,000 (1,300 sobre el tope) era nuestro.
+- Balance real de las 4 perdidas: Saracco 30,000 (tope 39,700; sesión caída), Geurts 14,000 (tope 14,700; escalera de miles), Seferoğlu 44,001 (tope 44,700; mínimo 46,000), Gris 116,000 (tope 34,000). Solo Gris estaba lejos: las otras tres se perdieron por mecánica, no por precio. CORRIGE lo dicho a Joan a las 11:34 HT ("más demanda de la calculada").
+- Propuesta a Joan: tolerancia de UN paso sobre el tope (hasta +2,000) cuando esa puja nos deja primeros; y primera puja mínimo+700 (A59).
+- Candidato nuevo `espera-aprobacion`: **Wojno** (PM7, Pases 6, Anotación 6, Defensa 5; 26 d; sueldo 7.68), cierra sáb 26 10:24 HT, tope provisional 34,700 (falta ficha y TC).
+- Pendiente del barrido de las 20:40 UTC: búsqueda B, ficha+TC de Wojno, Tan (reventa PM8+D6), cierres de Acton/Włodarczak/Moua/Narducci, resumen diario.
