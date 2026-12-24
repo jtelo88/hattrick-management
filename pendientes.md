@@ -343,3 +343,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Zanetti: fuera de alcance** — a 1 h del cierre va en 125,250 con 44 pujas (tope 24,700). No se puja; leer precio final después.
 - **Malezieux JUGÓ el amistoso del 23-dic** (ficha muestra 12-23-2026 y enlace "Sell" disponible) → se puede listar el jueves 17:00 HT (salida 49,700). Listado sin JS: click en "Sell" por ref → form_input del precio → botón de venta por ref → verificar "Asking Price".
 - Pendiente por caída: barrido (A y B), ficha+TC de Wojno, Tan, cierres de Acton/Włodarczak/Moua/Narducci, resultado del amistoso.
+
+## Jue 24-dic 03:20 HT — SESIÓN CAÍDA otra vez (~50 min después del login de las 02:27 HT); Zanetti sin precio final
+- tab-1 (www88) muestra vista pública y /Club/Finances/ redirige al login. La pestaña seed ya no existe (solo queda tab-1) y la app indica que el usuario hizo clic/tecleó en la pestaña entre medias.
+- Dos caídas seguidas a los 45–50 min de entrar. Hipótesis [inferencia]: (a) Hattrick solo mantiene UNA sesión por cuenta y un login de Joan en otro dispositivo/navegador (teléfono, Chrome) expulsa esta; (b) la limpieza de pestañas tras el login guardado. Preguntado a Joan.
+- NO pedir la tarjeta de login hasta que Joan diga que está delante. Tarea de Belderok programada (jue 23:34 UTC, sin JS).
+- Zanetti iba en 125,250 a 1 h del cierre (tope 24,700): no se pujó; precio final pendiente.
