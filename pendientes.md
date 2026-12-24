@@ -358,3 +358,6 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Jue 24-dic 17:01 HT — Listado de Malezieux NO REALIZADO (sesión caída)
 - Hattrick pide login. PENDIENTE por caída: listar a Malezieux (517890398) con salida 49,700 en cuanto haya sesión (aprobado por Joan el 22-dic). Si se lista más tarde, el cierre se corre 72 h exactas desde el listado: preferir que caiga dom 27 por la tarde/noche HT; si ya no se puede (después de ~jue 23:00 HT), consultar a Joan antes de listar para cerrar lunes.
 - Petri (tarea 18:00 UTC) depende de lo mismo.
+
+## Jue 24-dic 19:01 HT — Listado de Petri NO REALIZADO (sesión caída)
+- PENDIENTE por caída: listar a Petri (517914203) con salida 39,700 y a Malezieux (517890398) con salida 49,700, en cuanto haya sesión. Sin JS: find "Sell" → click por ref → form_input del precio → botón de venta por ref → verificar "Asking Price" y Deadline con get_page_text. Si la sesión vuelve después de ~jue 23:00 HT, preguntar a Joan antes de listar (cerraría lunes).
