@@ -379,3 +379,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Vie 25-dic 00:36 HT — Belderok: SIN PUJAR (sesión caída desde ~21:30 HT)
 - A 12 min del cierre Hattrick pide login; Joan avisado dos veces, sin respuesta. No se pujó (iba en 14,000 a las 20:10 HT; tope 24,700). PRECIO FINAL PENDIENTE (id 518808403).
 - No queda ningún jugador en `seguimiento` con cierre próximo salvo lo que diga watch-list. En `espera-aprobacion`: Wojno (sáb 26 10:24 HT), Szombati (vie 25 16:16 HT), Marli/Ramberg/Soykök vencidos.
+
+## Vie 25-dic 00:40 HT — Sesión RESTAURADA con LOGIN MANUAL de Joan en tab-1 (host **www83**); JS VUELVE A FUNCIONAR
+- Joan tecleó el login él mismo en la pestaña (~00:35 HT). `javascript_tool` responde de nuevo en hattrick.org → se pueden recrear los scripts de sessionStorage (método base64) cuando hagan falta. MEDIR cuánto dura esta sesión (hipótesis: la tarjeta de login guardado daba sesiones de <80 min).
+- Caja 207,970 (−2,000 por las dos tarifas de listado).
+- **Belderok: fuera de alcance** — a 8 min del cierre va en 72,420 (tope 24,700). No se pujó. Precio final pendiente.
+- Corrección: a las 23:36 UTC dije a Joan que no había podido pujar por la sesión; con sesión tampoco se habría podido (72,420).
