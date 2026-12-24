@@ -361,3 +361,12 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 
 ## Jue 24-dic 19:01 HT — Listado de Petri NO REALIZADO (sesión caída)
 - PENDIENTE por caída: listar a Petri (517914203) con salida 39,700 y a Malezieux (517890398) con salida 49,700, en cuanto haya sesión. Sin JS: find "Sell" → click por ref → form_input del precio → botón de venta por ref → verificar "Asking Price" y Deadline con get_page_text. Si la sesión vuelve después de ~jue 23:00 HT, preguntar a Joan antes de listar (cerraría lunes).
+
+## Jue 24-dic 20:10 HT — Sesión restaurada (Joan aprobó la tarjeta; host www84) y TODO LO PENDIENTE HECHO sin JS
+- **Malezieux LISTADO**: salida 49,700, Deadline dom 27-dic 20:09 HT, retención 85.41 % (3 días en el club). Verificado en su ficha ("Asking Price: 49 700 US$").
+- **Petri LISTADO**: salida 39,700, Deadline dom 27-dic 20:09 HT, retención 88.43 % (23 días). Verificado ("Asking Price: 39 700 US$"). Quedaron con el mismo minuto de cierre (no se escalonaron 2 h por el riesgo de otra caída).
+- **Amistoso mié 30-dic RESERVADO** por el pool: fuera vs RRVFC (IV), 22:50 HT.
+- Caja 209,970. Belderok va en 14,000 (tope 24,700), cierra vie 00:48 HT; tarea 23:34 UTC.
+- Procedimiento de listado sin JS (probado): find "Sell" → click ref → find "textbox" (la caja de precio es la de type=text junto a "Asking Price") → form_input → zoom para leer el % de retención → click en button "Sell" → find "Deadline"/"Asking Price".
+- Tarea de lectura de cierres: dom 27-dic 19:25 UTC.
+- Pendiente aún: barrido, precio final de Zanetti, Wojno, Tan, cierres viejos, resultado del amistoso del 23.
