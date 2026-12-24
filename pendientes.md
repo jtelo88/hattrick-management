@@ -330,3 +330,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Schalsch se vendió en 10,000** (Liverpool Bulgaria), tope 14,700: perdido por la caída del navegador, no por precio.
 - Malezieux: su ficha aún no muestra el partido del 23-dic (amistoso quizá en curso); verificar antes de listarlo el jueves.
 - Caja 201,898.
+
+## Jue 24-dic ~01:00 HT — SESIÓN CAÍDA otra vez (~45 min después del login guardado); tarjeta de inicio de sesión EXPIRÓ sin respuesta
+- En tab-1 (www84) una ficha salió en vista pública (/en-us/…) y /Club/Finances/ redirigió al login (ReturnUrl). Se pidió la entrada con browser_form_request sobre tab-1; el login guardado está en "Ask every time" (pide aprobación de Joan) y la petición expiró sin respuesta. NO volver a pedirla hasta que Joan lo diga.
+- Causa probable [inferencia]: al rellenar el login la app recarga/limpia las pestañas del sitio; la sesión no sobrevivió. No está claro.
+- En riesgo: Zanetti (03:30 HT), listados de Malezieux (jue 17:00 HT) y Petri (19:00 HT), Belderok (vie 00:48 HT). Resultado del amistoso sin leer.
+- Para que el re-login funcione sin Joan delante haría falta "Always allow" en el login guardado (Settings > Capabilities > Saved logins) — decisión de Joan.
