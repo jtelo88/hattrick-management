@@ -385,3 +385,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Caja 207,970 (−2,000 por las dos tarifas de listado).
 - **Belderok: fuera de alcance** — a 8 min del cierre va en 72,420 (tope 24,700). No se pujó. Precio final pendiente.
 - Corrección: a las 23:36 UTC dije a Joan que no había podido pujar por la sesión; con sesión tampoco se habría podido (72,420).
+
+## Vie 25-dic 00:50 HT — Barrido completo con scripts (A: 29 filas, B: 13) y propuesta a Joan
+- Sesión con login manual sigue viva (www83). Scripts SR/ROWS2/PG/TC recreados.
+- Mejores candidatos (sueldo + TSI + ficha + TC), esperan sí de Joan: **Tucci** (vie 13:23 HT, tope 14,700, sympathetic), **Vandervorst** (sáb 16:13 HT, tope hasta 73,700 por piso de caja, pleasant; el más cerca de subir: sueldo 7.90 + TSI 7.99), **Soykök** (sáb 21:31 HT, tope 19,700, pleasant). Wojno y Tompor son NASTY → solo-info. Szombati descartado.
+- Caja 207,970; si se ganan los tres: 207,970 − 108,100 = 99,870 ≈ piso (ajustar el último tope para quedar ≥100,000).
+- Pendiente: precios finales de Belderok y Zanetti; cierres viejos.
