@@ -354,3 +354,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Hattrick pide login; Joan avisado en cada comprobación; no se pide la tarjeta sin que él esté delante.
 - Reprogramado: barrido 20:30 UTC (incluye amistosos), revisión de amistosos vie 25-dic 13:00 UTC.
 - EN RIESGO HOY: listar Malezieux (17:00 HT, tarea 16:00 UTC) y Petri (19:00 HT, tarea 18:00 UTC); Belderok (vie 00:48 HT). Amistoso del mié 30-dic sin reservar (Supporter vencido: no hay reingreso automático al pool).
+
+## Jue 24-dic 17:01 HT — Listado de Malezieux NO REALIZADO (sesión caída)
+- Hattrick pide login. PENDIENTE por caída: listar a Malezieux (517890398) con salida 49,700 en cuanto haya sesión (aprobado por Joan el 22-dic). Si se lista más tarde, el cierre se corre 72 h exactas desde el listado: preferir que caiga dom 27 por la tarde/noche HT; si ya no se puede (después de ~jue 23:00 HT), consultar a Joan antes de listar para cerrar lunes.
+- Petri (tarea 18:00 UTC) depende de lo mismo.
