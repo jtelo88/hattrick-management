@@ -375,3 +375,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Tercera caída seguida a los 45–80 min de entrar CON LA TARJETA de login guardado (00:10, 02:27 y 19:55 HT). Antes del 24-dic, con Joan tecleando el login en la propia pestaña, las sesiones duraban muchas horas (hasta que el Mac se bloqueaba). Hipótesis principal [inferencia]: el login hecho con la tarjeta no deja una sesión duradera (cookie de sesión corta o limpieza de la app tras el llenado). Propuesto a Joan: volver a entrar tecleando él mismo en la pestaña del navegador integrado, marcando "recordarme" si existe.
 - Los listados de Malezieux y Petri y el amistoso del 30 YA están hechos (no dependen de la sesión). En riesgo: Belderok (vie 00:48 HT, va en 14,000, tope 24,700).
 - Pendiente: barrido, Zanetti final, Wojno, Tan, cierres viejos, amistoso del 23.
+
+## Vie 25-dic 00:36 HT — Belderok: SIN PUJAR (sesión caída desde ~21:30 HT)
+- A 12 min del cierre Hattrick pide login; Joan avisado dos veces, sin respuesta. No se pujó (iba en 14,000 a las 20:10 HT; tope 24,700). PRECIO FINAL PENDIENTE (id 518808403).
+- No queda ningún jugador en `seguimiento` con cierre próximo salvo lo que diga watch-list. En `espera-aprobacion`: Wojno (sáb 26 10:24 HT), Szombati (vie 25 16:16 HT), Marli/Ramberg/Soykök vencidos.
