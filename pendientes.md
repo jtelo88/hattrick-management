@@ -349,3 +349,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Dos caídas seguidas a los 45–50 min de entrar. Hipótesis [inferencia]: (a) Hattrick solo mantiene UNA sesión por cuenta y un login de Joan en otro dispositivo/navegador (teléfono, Chrome) expulsa esta; (b) la limpieza de pestañas tras el login guardado. Preguntado a Joan.
 - NO pedir la tarjeta de login hasta que Joan diga que está delante. Tarea de Belderok programada (jue 23:34 UTC, sin JS).
 - Zanetti iba en 125,250 a 1 h del cierre (tope 24,700): no se pujó; precio final pendiente.
+
+## Jue 24-dic 13:31 HT — Barrido de mediodía y revisión de amistosos NO REALIZADOS (sesión caída desde las 03:20 HT)
+- Hattrick pide login; Joan avisado en cada comprobación; no se pide la tarjeta sin que él esté delante.
+- Reprogramado: barrido 20:30 UTC (incluye amistosos), revisión de amistosos vie 25-dic 13:00 UTC.
+- EN RIESGO HOY: listar Malezieux (17:00 HT, tarea 16:00 UTC) y Petri (19:00 HT, tarea 18:00 UTC); Belderok (vie 00:48 HT). Amistoso del mié 30-dic sin reservar (Supporter vencido: no hay reingreso automático al pool).
