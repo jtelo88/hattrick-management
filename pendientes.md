@@ -370,3 +370,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Procedimiento de listado sin JS (probado): find "Sell" → click ref → find "textbox" (la caja de precio es la de type=text junto a "Asking Price") → form_input → zoom para leer el % de retención → click en button "Sell" → find "Deadline"/"Asking Price".
 - Tarea de lectura de cierres: dom 27-dic 19:25 UTC.
 - Pendiente aún: barrido, precio final de Zanetti, Wojno, Tan, cierres viejos, resultado del amistoso del 23.
+
+## Jue 24-dic 21:32 HT — SESIÓN CAÍDA otra vez (≤80 min tras el login de las 19:55 HT); barrido no realizado
+- Tercera caída seguida a los 45–80 min de entrar CON LA TARJETA de login guardado (00:10, 02:27 y 19:55 HT). Antes del 24-dic, con Joan tecleando el login en la propia pestaña, las sesiones duraban muchas horas (hasta que el Mac se bloqueaba). Hipótesis principal [inferencia]: el login hecho con la tarjeta no deja una sesión duradera (cookie de sesión corta o limpieza de la app tras el llenado). Propuesto a Joan: volver a entrar tecleando él mismo en la pestaña del navegador integrado, marcando "recordarme" si existe.
+- Los listados de Malezieux y Petri y el amistoso del 30 YA están hechos (no dependen de la sesión). En riesgo: Belderok (vie 00:48 HT, va en 14,000, tope 24,700).
+- Pendiente: barrido, Zanetti final, Wojno, Tan, cierres viejos, amistoso del 23.
