@@ -336,3 +336,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Causa probable [inferencia]: al rellenar el login la app recarga/limpia las pestañas del sitio; la sesión no sobrevivió. No está claro.
 - En riesgo: Zanetti (03:30 HT), listados de Malezieux (jue 17:00 HT) y Petri (19:00 HT), Belderok (vie 00:48 HT). Resultado del amistoso sin leer.
 - Para que el re-login funcione sin Joan delante haría falta "Always allow" en el login guardado (Settings > Capabilities > Saved logins) — decisión de Joan.
+
+## Jue 24-dic 02:30 HT — Sesión RESTAURADA (Joan aprobó la tarjeta; el Mac estaba bloqueado antes); host **www88**
+- Causa de las caídas de hoy: el Mac Studio bloqueado/en reposo deja el navegador integrado sin servicio (la app lo dice al pedir login: "this computer is locked").
+- Caja **209,460** (entró taquilla del amistoso, 7,562). JS sigue rechazado en hattrick.org; se trabaja con get_page_text / find / form_input / click por ref (funciona: leídas finanzas y fichas).
+- **Zanetti: fuera de alcance** — a 1 h del cierre va en 125,250 con 44 pujas (tope 24,700). No se puja; leer precio final después.
+- **Malezieux JUGÓ el amistoso del 23-dic** (ficha muestra 12-23-2026 y enlace "Sell" disponible) → se puede listar el jueves 17:00 HT (salida 49,700). Listado sin JS: click en "Sell" por ref → form_input del precio → botón de venta por ref → verificar "Asking Price".
+- Pendiente por caída: barrido (A y B), ficha+TC de Wojno, Tan, cierres de Acton/Włodarczak/Moua/Narducci, resultado del amistoso.
