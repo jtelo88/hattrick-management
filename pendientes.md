@@ -448,3 +448,6 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Login manual de Joan 06:50 UTC → viva en todos los pulsos hasta 13:49 UTC → a las 14:15 UTC redirige a /en-us/?ReturnUrl. Duró ~7 h (entre 6 h 59 y 7 h 25).
 - La caída llegó 26 min después del último pulso (y con actividad intensa del barrido a 13:40–13:49) → NO fue por inactividad. [inferencia] El keep-alive sí evita la caducidad corta de ~45–100 min de ayer, pero hay otro límite: o una duración máxima de sesión (~7 h) o un reinicio del panel/app. Sin confirmar.
 - Pendiente hoy con sesión: LISTAR A LANG 19:00 UTC (14:00 Florida, 59,700). Mañana: Vandervorst 15:13 UTC, Soykök 20:31 UTC. Avisado a Joan. Keep-alive pasa a 100 min hasta nuevo login.
+
+## Vie 25-dic 20:00 HT — Lang NO listado (sin sesión) → PENDIENTE
+- A las 19:00 UTC Hattrick pide login (sesión caída desde ~14:00 UTC). Listado de Lang (517853821, salida 59,700) queda PENDIENTE: hacerlo en cuanto Joan entre; cierra 72 h después del listado. Evitar que el cierre caiga de madrugada HT: si Joan entra muy tarde, preguntar/posponer a una hora con cierre entre 18:00–22:00 HT.
