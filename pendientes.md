@@ -451,3 +451,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 
 ## Vie 25-dic 20:00 HT — Lang NO listado (sin sesión) → PENDIENTE
 - A las 19:00 UTC Hattrick pide login (sesión caída desde ~14:00 UTC). Listado de Lang (517853821, salida 59,700) queda PENDIENTE: hacerlo en cuanto Joan entre; cierra 72 h después del listado. Evitar que el cierre caiga de madrugada HT: si Joan entra muy tarde, preguntar/posponer a una hora con cierre entre 18:00–22:00 HT.
+- Vie 25-dic 21:16 HT: barrido de las 20:15 UTC NO hecho (sin sesión). Próximo 04:10 UTC. Resumen diario dado a Joan.
