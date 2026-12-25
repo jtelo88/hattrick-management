@@ -408,3 +408,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Precios finales: **Belderok 93,000**, **Zanetti 125,250** (topes 24,700): muy fuera de alcance.
 - Pendiente: TeamEstimation + proyeccion/tsi/puestos; alineación del amistoso mié 30 (interiores Kolczak, Heinloth, Sandbo; extremo Kijanowski + un puesto libre al 50 %); cierres viejos (Acton, Włodarczak, Moua, Narducci).
 - sessionStorage es por pestaña: en tab-2 no están los scripts (se usó JS en línea).
+
+## Vie 25-dic 05:32 HT — SESIÓN CAÍDA con el panel ABIERTO (seed y tab-2 seguían ahí) → nueva hipótesis: caducidad por INACTIVIDAD
+- La sesión del login manual de ~04:00 HT murió antes de las 05:31 HT sin que el panel se cerrara. Tabla de caídas desde el 24-dic (minutos sin actividad antes de encontrarla muerta): 45, 49, 80, 98, 84. Antes del 24-dic las sesiones aguantaban huecos de 90–110 min entre keep-alives.
+- Lo que cambió el 24-dic: **venció Supporter (23-dic)**. Hipótesis [inferencia]: sin Supporter la sesión caduca tras ~30–45 min de inactividad. PRUEBA: en el próximo login, keep-alive cada 25 min y ver si aguanta.
+- Amistoso mié 30-dic: MatchID **776600104** (RRVFC - Satoshian FC). Alineación pendiente.
+- Tucci (13:23 HT) sin aprobación de Joan; barrido ligero no realizado (sin sesión).
