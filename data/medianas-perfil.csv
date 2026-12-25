@@ -40,3 +40,4 @@ fecha,perfil,tramo_edad,mediana,media,min,max,n,fuente
 2026-12-22,PM8+P7 (mono),>=25d,247500,287300,47000,875000,10,TC via Hovad
 2026-12-22,PM7+P7 (mono),>=25d,49000,64200,26000,198000,10,TC via Seferoğlu
 2026-12-22,PM7+P6+D3-7,>=25d,81500,155660,1000,714000,10,TC via Szombati
+2026-12-25,PM8+D6+Sc3-7,>=25d,133140,170088,16000,510000,10,TC via Lang; comps TSI 2180-3020: 100000-183600

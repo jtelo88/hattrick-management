@@ -400,3 +400,11 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 
 ## Vie 25-dic 03:46 HT — Revisión del entrenamiento NO REALIZADA (sesión caída)
 - PENDIENTE por caída (hacer en cuanto haya sesión): leer /Club/Players/ (subidas de Jugadas, TSI), TeamEstimation, correr proyeccion/tsi/puestos, y poner alineación de liga dom 27-dic (775625021, fuera vs Utah Gurus: 3 interiores al 100 % + 2 extremos TM al 50 %; Petri y Malezieux en venta NO juegan) y del amistoso mié 30-dic (vs RRVFC). Reprogramada la revisión semanal para el vie 1-ene 02:45 UTC.
+
+## Vie 25-dic 04:10 HT — Sesión restaurada (login manual de Joan, www84; trabajo en tab-2) y revisión del entrenamiento
+- **LANG SUBIÓ a Jugadas 8** (PM8, Defensa 6, Anotación 6, TSI 2,610, 53 d). Nadie más subió: Choi 7 (TSI 2,570, forma 5), Brunello 7 (2,300), Kolczak 7 (1,450), Kijanowski 7 (1,300), Heinloth 7 (1,030), Yangki 7 (1,090), MacDonald 7 (650, forma 4); Mascort 8 (3,070), Sandbo 8 (1,640).
+- TC de Lang (PM8+D6+Sc): mediana 133,140; comparables de TSI parecido: 90d/2550 → 100,000; 91d/3020 → 116,280; 110d/2180 → 183,600; el bajo 94d/1720 → 16,000. Venta realista ~100,000 [inferencia]. Propuesto a Joan: listar con salida 59,700; espera su sí.
+- **Alineación de liga dom 27-dic (775625021) GUARDADA y verificada**: Carey; Peterson, Coppock, Whitaker; Yangki (ext. TM), Mascort, Choi, Brunello, MacDonald (ext. TM); Sanders, Gilland. Suplentes Nelson, Manning, Kijanowski, Atwood, Parker. Petri, Malezieux y Lang fuera.
+- Precios finales: **Belderok 93,000**, **Zanetti 125,250** (topes 24,700): muy fuera de alcance.
+- Pendiente: TeamEstimation + proyeccion/tsi/puestos; alineación del amistoso mié 30 (interiores Kolczak, Heinloth, Sandbo; extremo Kijanowski + un puesto libre al 50 %); cierres viejos (Acton, Włodarczak, Moua, Narducci).
+- sessionStorage es por pestaña: en tab-2 no están los scripts (se usó JS en línea).
