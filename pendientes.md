@@ -443,3 +443,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Solo-info (no proponer): Petschnig 518487649 (90 d, 7.70/7.71, pleasant, Def 2 → comparables de TSI parecido 2,000–4,000; cierra 28-dic 11:41 HT); Rathmanner 518615404 (67 d, TSI 2,450, promovido 12-dic con sueldo 7.01 → ~7.2 real, controversial 47 %; cierra 28-dic 10:42 HT); Bechtiger 518831294 (7.62/7.46, pleasant, ya en 30,000); Valdés 518258876 (33 d, 7.07/7.99, controversial, 20,000, cierra hoy 18:28 HT); Wojno y Tompor siguen (nasty).
 - Narducci (516880435) vuelve a estar listado (cierra hoy 22:14 HT, 1 US$): cierre viejo sigue pendiente.
 - Próximo barrido 20:15 UTC (con resumen diario).
+
+## Vie 25-dic 15:15 HT — CAYÓ la sesión (resultado de la prueba de keep-alive)
+- Login manual de Joan 06:50 UTC → viva en todos los pulsos hasta 13:49 UTC → a las 14:15 UTC redirige a /en-us/?ReturnUrl. Duró ~7 h (entre 6 h 59 y 7 h 25).
+- La caída llegó 26 min después del último pulso (y con actividad intensa del barrido a 13:40–13:49) → NO fue por inactividad. [inferencia] El keep-alive sí evita la caducidad corta de ~45–100 min de ayer, pero hay otro límite: o una duración máxima de sesión (~7 h) o un reinicio del panel/app. Sin confirmar.
+- Pendiente hoy con sesión: LISTAR A LANG 19:00 UTC (14:00 Florida, 59,700). Mañana: Vandervorst 15:13 UTC, Soykök 20:31 UTC. Avisado a Joan. Keep-alive pasa a 100 min hasta nuevo login.
