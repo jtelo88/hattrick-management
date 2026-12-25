@@ -391,3 +391,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Mejores candidatos (sueldo + TSI + ficha + TC), esperan sí de Joan: **Tucci** (vie 13:23 HT, tope 14,700, sympathetic), **Vandervorst** (sáb 16:13 HT, tope hasta 73,700 por piso de caja, pleasant; el más cerca de subir: sueldo 7.90 + TSI 7.99), **Soykök** (sáb 21:31 HT, tope 19,700, pleasant). Wojno y Tompor son NASTY → solo-info. Szombati descartado.
 - Caja 207,970; si se ganan los tres: 207,970 − 108,100 = 99,870 ≈ piso (ajustar el último tope para quedar ≥100,000).
 - Pendiente: precios finales de Belderok y Zanetti; cierres viejos.
+
+## Vie 25-dic 02:30 HT — SESIÓN CAÍDA: el PANEL del navegador se cerró/reinició (sin pestañas) <2 h después del login manual
+- tabs_context: browserOpen=false, 0 pestañas. Al reabrir, Hattrick pide login. La sesión manual duró entre 15 min y 1 h 55 (última actividad con sesión 00:50 HT).
+- Conclusión [inferencia]: la sesión NO sobrevive al cierre/reinicio del panel del navegador (cookie de sesión), sea cual sea el método de login. Lo que hay que evitar es que el panel se cierre: Mac bloqueado/en reposo, app reiniciada, o el panel lateral cerrado.
+- No hay opción visible de "recordarme" en el formulario (campos: Email or Login, Password, LOG IN).
+- En riesgo: Tucci (vie 13:23 HT) si Joan lo aprueba; entrenamiento de las 03:30 HT (lectura, no urgente); alineación de liga dom 27.
