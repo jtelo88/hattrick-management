@@ -397,3 +397,6 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Conclusión [inferencia]: la sesión NO sobrevive al cierre/reinicio del panel del navegador (cookie de sesión), sea cual sea el método de login. Lo que hay que evitar es que el panel se cierre: Mac bloqueado/en reposo, app reiniciada, o el panel lateral cerrado.
 - No hay opción visible de "recordarme" en el formulario (campos: Email or Login, Password, LOG IN).
 - En riesgo: Tucci (vie 13:23 HT) si Joan lo aprueba; entrenamiento de las 03:30 HT (lectura, no urgente); alineación de liga dom 27.
+
+## Vie 25-dic 03:46 HT — Revisión del entrenamiento NO REALIZADA (sesión caída)
+- PENDIENTE por caída (hacer en cuanto haya sesión): leer /Club/Players/ (subidas de Jugadas, TSI), TeamEstimation, correr proyeccion/tsi/puestos, y poner alineación de liga dom 27-dic (775625021, fuera vs Utah Gurus: 3 interiores al 100 % + 2 extremos TM al 50 %; Petri y Malezieux en venta NO juegan) y del amistoso mié 30-dic (vs RRVFC). Reprogramada la revisión semanal para el vie 1-ene 02:45 UTC.
