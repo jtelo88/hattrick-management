@@ -434,3 +434,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Tucci (518815286): a 14 min del cierre iba en 21,000 (Selimto), 12 pujas, mínimo 22,000 → por encima del tope 14,700 y de la tolerancia de un paso (16,700). NO se pujó. [juego]
 - Pendiente: leer precio final y comprador en el barrido de las 13:40 UTC y cerrar con watch-close / mercado close.
 - Otro caso A58: sueldo 7.40 / TSI 7.90 con especialidad → el mercado paga el subnivel aunque el "Estimated Value" marque 12,700.
+- Vie 25-dic 13:32 HT: Tucci cerró en 24,000 → Geen idee, Wel Bier (tope 14,700; sin puja). Sesión viva 5 h 42 min.
