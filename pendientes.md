@@ -436,3 +436,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Otro caso A58: sueldo 7.40 / TSI 7.90 con especialidad → el mercado paga el subnivel aunque el "Estimated Value" marque 12,700.
 - Vie 25-dic 13:32 HT: Tucci cerró en 24,000 → Geen idee, Wel Bier (tope 14,700; sin puja). Sesión viva 5 h 42 min.
 - Vie 25-dic 14:01 HT: revisión de amistosos — primer equipo OK (Booked: RRVFC fuera, mié 30-dic 22:50 HT, 776600104, alineación ya guardada); cantera: no toca hasta ~12-ene. Próxima revisión jue 31-dic 12:30 UTC (amistoso del 6-ene).
+
+## Vie 25-dic 14:41 HT — Barrido (43 subastas, 13 nuevas) — sin candidatos nuevos para pujar
+- Búsquedas A (Pases ≥5) y B (Defensa ≥6), 17 a, 25–95 d, Jugadas 7, TSI ≥1,400, puja ≤60,000 → ingestadas (total 1,018). sueldo.py + tsi.py a las 43.
+- Siguen siendo los mejores los ya aprobados: Vandervorst (sueldo 7.89 / TSI 7.99; asking 40,000, sin pujas) y Soykök (7.05 / 7.74; 1,000).
+- Solo-info (no proponer): Petschnig 518487649 (90 d, 7.70/7.71, pleasant, Def 2 → comparables de TSI parecido 2,000–4,000; cierra 28-dic 11:41 HT); Rathmanner 518615404 (67 d, TSI 2,450, promovido 12-dic con sueldo 7.01 → ~7.2 real, controversial 47 %; cierra 28-dic 10:42 HT); Bechtiger 518831294 (7.62/7.46, pleasant, ya en 30,000); Valdés 518258876 (33 d, 7.07/7.99, controversial, 20,000, cierra hoy 18:28 HT); Wojno y Tompor siguen (nasty).
+- Narducci (516880435) vuelve a estar listado (cierra hoy 22:14 HT, 1 US$): cierre viejo sigue pendiente.
+- Próximo barrido 20:15 UTC (con resumen diario).
