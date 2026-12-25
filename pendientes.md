@@ -429,3 +429,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Piso de caja 100,000 sigue: caja 207,970 → antes de cada puja, tope efectivo = min(tope, caja − 100,000 − compras ya ganadas).
 - Vie 25-dic 10:04 HT: sesión viva 2 h 14 min tras el login (pulsos cada 25 min) → la hipótesis de caducidad por inactividad sin Supporter se sostiene.
 - Vie 25-dic 12:14 HT: sesión viva 4 h 24 min tras el login (pulsos cada 25 min).
+
+## Vie 25-dic 13:09 HT — Tucci fuera de alcance (sin puja)
+- Tucci (518815286): a 14 min del cierre iba en 21,000 (Selimto), 12 pujas, mínimo 22,000 → por encima del tope 14,700 y de la tolerancia de un paso (16,700). NO se pujó. [juego]
+- Pendiente: leer precio final y comprador en el barrido de las 13:40 UTC y cerrar con watch-close / mercado close.
+- Otro caso A58: sueldo 7.40 / TSI 7.90 con especialidad → el mercado paga el subnivel aunque el "Estimated Value" marque 12,700.
