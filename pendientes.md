@@ -435,3 +435,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Pendiente: leer precio final y comprador en el barrido de las 13:40 UTC y cerrar con watch-close / mercado close.
 - Otro caso A58: sueldo 7.40 / TSI 7.90 con especialidad → el mercado paga el subnivel aunque el "Estimated Value" marque 12,700.
 - Vie 25-dic 13:32 HT: Tucci cerró en 24,000 → Geen idee, Wel Bier (tope 14,700; sin puja). Sesión viva 5 h 42 min.
+- Vie 25-dic 14:01 HT: revisión de amistosos — primer equipo OK (Booked: RRVFC fuera, mié 30-dic 22:50 HT, 776600104, alineación ya guardada); cantera: no toca hasta ~12-ene. Próxima revisión jue 31-dic 12:30 UTC (amistoso del 6-ene).
