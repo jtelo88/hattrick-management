@@ -414,3 +414,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Lo que cambió el 24-dic: **venció Supporter (23-dic)**. Hipótesis [inferencia]: sin Supporter la sesión caduca tras ~30–45 min de inactividad. PRUEBA: en el próximo login, keep-alive cada 25 min y ver si aguanta.
 - Amistoso mié 30-dic: MatchID **776600104** (RRVFC - Satoshian FC). Alineación pendiente.
 - Tucci (13:23 HT) sin aprobación de Joan; barrido ligero no realizado (sin sesión).
+
+## Vie 25-dic 07:55 HT — Sesión restaurada (login manual de Joan ~07:50 HT, www83, tab-2) y PRUEBA de keep-alive cada 25 min en marcha
+- Keep-alive nuevo (25 min) armado a las 06:53 UTC. El keep-alive viejo de 100 min (08:14 UTC) NO se re-arma cuando llegue (un solo hilo).
+- **Alineación del amistoso mié 30-dic (776600104, fuera vs RRVFC) GUARDADA y verificada**: Nelson; Simes, Parker, Manning; Kijanowski (ext. TM), Kolczak, Heinloth, Sandbo, Hausmann (ext. normal, puesto del 50 % LIBRE para una compra); Gilland, Atwood. Suplentes Whitaker, Sanders.
+- Caja 207,970. Tucci va en 11,000 (2 pujas), mínimo 12,000, cierra 13:23 HT; SIN aprobación de Joan todavía.
