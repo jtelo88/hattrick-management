@@ -419,3 +419,11 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Keep-alive nuevo (25 min) armado a las 06:53 UTC. El keep-alive viejo de 100 min (08:14 UTC) NO se re-arma cuando llegue (un solo hilo).
 - **Alineación del amistoso mié 30-dic (776600104, fuera vs RRVFC) GUARDADA y verificada**: Nelson; Simes, Parker, Manning; Kijanowski (ext. TM), Kolczak, Heinloth, Sandbo, Hausmann (ext. normal, puesto del 50 % LIBRE para una compra); Gilland, Atwood. Suplentes Whitaker, Sanders.
 - Caja 207,970. Tucci va en 11,000 (2 pujas), mínimo 12,000, cierra 13:23 HT; SIN aprobación de Joan todavía.
+
+## Vie 25-dic 08:05 HT — Joan dice SÍ a las 4 preguntas
+- **Tucci** (518815286): pujar hasta 14,700; cierra hoy 13:23 HT (12:23 UTC). Tarea 12:08 UTC.
+- **Lang** (517853821): LISTAR hoy 20:00 HT (19:00 UTC = 14:00 Florida) con salida 59,700 → cierra lun 28-dic 20:00 HT. Tarea 19:00 UTC.
+- **Vandervorst** (518767684): hasta 73,700; cierra sáb 26 16:13 HT (15:13 UTC). Tarea 14:58 UTC.
+- **Soykök** (517248560): hasta 19,700; cierra sáb 26 21:31 HT (20:31 UTC). Tarea 20:16 UTC.
+- **REGLA NUEVA (aprobada)**: se puede pasar el tope en UN solo paso de puja, hasta +2,000, únicamente si esa puja nos deja como mejor postor; nunca un segundo paso.
+- Piso de caja 100,000 sigue: caja 207,970 → antes de cada puja, tope efectivo = min(tope, caja − 100,000 − compras ya ganadas).
