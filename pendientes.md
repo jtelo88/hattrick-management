@@ -427,3 +427,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Soykök** (517248560): hasta 19,700; cierra sáb 26 21:31 HT (20:31 UTC). Tarea 20:16 UTC.
 - **REGLA NUEVA (aprobada)**: se puede pasar el tope en UN solo paso de puja, hasta +2,000, únicamente si esa puja nos deja como mejor postor; nunca un segundo paso.
 - Piso de caja 100,000 sigue: caja 207,970 → antes de cada puja, tope efectivo = min(tope, caja − 100,000 − compras ya ganadas).
+- Vie 25-dic 10:04 HT: sesión viva 2 h 14 min tras el login (pulsos cada 25 min) → la hipótesis de caducidad por inactividad sin Supporter se sostiene.
