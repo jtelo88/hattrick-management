@@ -452,3 +452,13 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Vie 25-dic 20:00 HT — Lang NO listado (sin sesión) → PENDIENTE
 - A las 19:00 UTC Hattrick pide login (sesión caída desde ~14:00 UTC). Listado de Lang (517853821, salida 59,700) queda PENDIENTE: hacerlo en cuanto Joan entre; cierra 72 h después del listado. Evitar que el cierre caiga de madrugada HT: si Joan entra muy tarde, preguntar/posponer a una hora con cierre entre 18:00–22:00 HT.
 - Vie 25-dic 21:16 HT: barrido de las 20:15 UTC NO hecho (sin sesión). Próximo 04:10 UTC. Resumen diario dado a Joan.
+
+## Sáb 26-dic 06:40 HT — Joan entró (www85). Pujas tempranas de cobertura
+- Login manual de Joan ~05:35 UTC, host www85, en tab-2 (única pestaña). Caja 207,970. [juego]
+- Ventas: Malezieux (49,700) 1 visita, 0 pujas; Petri (39,700) 2 visitas, 0 pujas; cierran dom 27-dic 20:09 HT. Poca tracción → si llegan sin pujas, proponer relistado más bajo.
+- DECISIÓN (dentro de lo aprobado, topes sin cambio): como la sesión dura ~7 h y los cierres caen fuera de esa ventana, se puso YA la primera puja para no depender de tener sesión al cierre:
+  - Vandervorst 518767684: 40,700 → "Highest Bid: 40 700 by Satoshian FC" (3 visitas, sin otros postores). Tope sigue 73,700. Dato nuevo: promovido de cantera el 20-dic → su sueldo (510) es de hace 6 días → Jugadas 7.89 entonces; TSI 7.99 → muy cerca de subir.
+  - Soykök 517248560: 1,700 → "Highest Bid: 1 700 by Satoshian FC" (2 visitas). Tope sigue 19,700.
+- Las tareas de puja al cierre (15:13 y 20:31 UTC) siguen: defender hasta el tope si hay sesión.
+- Lang: listar hoy 17:30 UTC (18:30 HT) → cierre mar 29-dic 18:30 HT (12:30 Florida). Tarea programada.
+- Keep-alive a 25 min reactivado.
