@@ -148,3 +148,8 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - Regla de Joan: una venta se lista únicamente si su cierre (72 h exactas) cae en sábado o domingo entre 18:00 y 22:00 HT. Si la fecha aprobada se corre, se pregunta antes de listar; nunca "listar en cuanto haya sesión".
 - Una subasta propia sin pujas se puede cancelar desde el juego (lo hizo Joan con Lang). [juego]
 - Cuando la sesión no está garantizada al cierre de una compra aprobada, poner la primera puja (mínimo+700) con horas de margen: Vandervorst se ganó así con una sola puja (40,700; tope 73,700).
+
+## A61 — Topes en miles redondos (regla de Joan, 26-dic-2026)
+- Los topes se fijan en miles redondos (21,000; 23,000; 33,000), nunca en decenas de miles exactas (20,000 → 21,000) y ya no en X,700. Corrige A59 en lo que toca a topes.
+- Al responder una puja se usa el mínimo que pide el juego; no se suma 700.
+- Antes de proponer un tope, comparar con los comparables de la MISMA franja de edad, no con la mediana del perfil (Scigliano: mediana 76,220 pero los de 67–110 días cerraron 30,000–79,000 → 39,700 no era ganga).
