@@ -481,3 +481,7 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - A52/A59 confirmado al revés: una puja temprana a mínimo+700 en un jugador con pocas visitas se lo llevó sin competencia → nuevo aprendizaje A60 (pendiente de escribir en docs/aprendizajes.md): cuando la sesión no está garantizada al cierre, poner la primera puja temprano.
 - Si se gana Soykök (20:31 UTC) ya serían 2 compras → pedir a Joan el sí para despedir a Yangki y MacDonald.
 - Sesión viva 9 h 45 min.
+
+## Sáb 26-dic 16:42 HT — CAYÓ la sesión (duró ~10 h)
+- Viva a 15:16 UTC, caída a 15:42 UTC (login 05:35 UTC → ~9 h 41–10 h 07). El 25-dic cayó entre 13:49 y 14:15 UTC tras ~7 h. Duraciones distintas → no es un límite fijo; ambas caídas son a media mañana de Florida (8:49–9:15 y 10:16–10:42). [inferencia] Hipótesis nueva: Joan abre Hattrick en otro dispositivo/app a esa hora y Hattrick invalida esta sesión (sesión única). Preguntado a Joan.
+- Pendiente con sesión: listar a Lang (17:30 UTC; franja 18:00–22:00 HT) y defender Soykök (cierra 20:31 UTC; somos primeros con 1,700).
