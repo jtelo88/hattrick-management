@@ -503,3 +503,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Joan: Lang no debe jugar más; no gastar puestos en subniveles bajos de un jugador que se va a vender. Lang, Petri y Malezieux ya estaban fuera de liga (27-dic) y amistoso (30-dic).
 - Amistoso 30-dic (776600104) cambiado y GUARDADO: Heinloth pasa a extremo derecho "Toward Middle" (50 %) en lugar de Hausmann (delantero, no entrenaba). Queda: Nelson; Simes, Parker, Manning; Kijanowski (TM), Kolczak, Vandervorst, Sandbo, Heinloth (TM); Gilland, Atwood.
 - Propuesto a Joan: si se gana Soykök, entra de extremo TM en la liga del dom 27 en lugar de MacDonald (TSI 650).
+
+## Sáb 26-dic ~20:50 HT — Joan: "Sí a estas 4 preguntas" (aprobaciones)
+1. Amistoso 30-dic (776600104): Kijanowski a interior derecho (100 %) y Sandbo a extremo izq. "Toward Middle" (50 %) → HECHO, "Orders have been saved". Queda: Nelson; Simes, Parker, Manning; Sandbo (TM), Kolczak, Vandervorst, Kijanowski, Heinloth (TM); Gilland, Atwood.
+2. Soykök por MacDonald en la liga del dom 27 si se gana hoy; MacDonald se lista jue 31-dic a 2,700 (NO despedir). Yangki se queda (2–4 entrenamientos de subir).
+3. Jue 31-dic 18:30 UTC: listar Lang 59,700, Choi 89,700, Vandervorst 59,700 (si ya jugó el amistoso) y MacDonald 2,700 → cierran dom 3-ene. Tarea única programada (sustituye a la de Lang).
+4. Scigliano: aprobado tope 39,700. Puja temprana puesta: "Highest Bid: 1 700 by Satoshian FC" (1 visita). Tarea de cierre mar 29-dic 11:19 UTC.
+- Análisis de los 10 medios dado a Joan (subniveles: estimación del juego del 21-dic + entrenamiento del 25 + tsi.py): Vandervorst/Choi 7.9–8.0, Brunello 7.7–7.8, Mascort 8.6–8.8, Yangki 7.7–7.8, Heinloth 7.2–7.7, Kijanowski 7.0–7.5, Kolczak 7.3–7.4, Sandbo 8.0–8.3, MacDonald 7.2–7.5.
