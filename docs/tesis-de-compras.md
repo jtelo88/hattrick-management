@@ -128,6 +128,12 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/historico/base-de
 - Venta esperada: 90,000–150,000 tras subir (listar con cierre en domingo, salida ≈60 % de comparables). Límite 17 a 100 d: 24-ene-2027.
 - Cómo se ganó: única puja (40,700 = mínimo+700), puesta 9 h antes del cierre para no depender de la sesión; 5 visitas, nadie más pujó.
 
+### Soykök (517248560) — comprado 26-dic-2026 por 4,700
+- Perfil: 17 a 60 d, Jugadas 7, Pases 6, Defensa 3, TSI 1,570. Carácter pleasant (30 % de riesgo de ánimo).
+- Tesis: subnivel 7.05 (sueldo, al promoverlo el 27-oct) a 7.74 (TSI) → 2–3 entrenamientos. Toma el puesto de MacDonald (extremo "Toward Middle", 50 %); pasa al 100 % cuando Choi/Vandervorst se vendan.
+- Venta esperada: 60,000–100,000 como Jugadas 8 + Pases 6; cierre en fin de semana. Límite 17 a 100 d: 4-feb-2027.
+- Cómo se ganó: puja temprana 1,700; un rival subió a 3,000; respuesta 4,700 a 3 min del cierre; 3 pujas en total.
+
 ## Cerradas
 
 ### David Ferrán — comprado 30-nov-2026 por 11,000 → vendido 6-dic-2026 por 63,240

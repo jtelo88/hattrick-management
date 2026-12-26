@@ -510,3 +510,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 3. Jue 31-dic 18:30 UTC: listar Lang 59,700, Choi 89,700, Vandervorst 59,700 (si ya jugó el amistoso) y MacDonald 2,700 → cierran dom 3-ene. Tarea única programada (sustituye a la de Lang).
 4. Scigliano: aprobado tope 39,700. Puja temprana puesta: "Highest Bid: 1 700 by Satoshian FC" (1 visita). Tarea de cierre mar 29-dic 11:19 UTC.
 - Análisis de los 10 medios dado a Joan (subniveles: estimación del juego del 21-dic + entrenamiento del 25 + tsi.py): Vandervorst/Choi 7.9–8.0, Brunello 7.7–7.8, Mascort 8.6–8.8, Yangki 7.7–7.8, Heinloth 7.2–7.7, Kijanowski 7.0–7.5, Kolczak 7.3–7.4, Sandbo 8.0–8.3, MacDonald 7.2–7.5.
+
+## Sáb 26-dic 21:31 HT — COMPRADO Soykök por 4,700
+- Un rival (diedreifragezeichen95) subió a 3,000; respondí 4,700 a las 21:28 HT; "Bidding is finished", 3 pujas, 6 visitas. Tope 19,700. [juego]
+- Caja 160,514 (incluye los 1,000 del listado cancelado de Lang, que NO se devuelven, y ~440 de cargos). Plantilla 27.
+- Liga dom 27-dic (775625021) GUARDADA: Soykök extremo derecho "Toward Middle" en lugar de MacDonald. Queda: Carey; Peterson, Coppock, Whitaker; Yangki (TM), Mascort, Choi, Brunello, Soykök (TM); Sanders, Gilland. MacDonald fuera de los dos partidos; se lista jue 31-dic a 2,700.
+- Pleasant ×2 esta semana (Vandervorst y Soykök): 30 % de riesgo de ánimo cada uno; avisado a Joan.
+- Semana: 2 compras (45,400 en total). Sustitutos de Yangki/MacDonald conseguidos; Yangki se queda (decisión del 26-dic).
