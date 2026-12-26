@@ -122,6 +122,12 @@ Datos en tabla: `data/tesis.csv`. Precios de referencia: `docs/historico/base-de
 - Resultado / ¿acertamos? / aprendizaje: PENDIENTE.
 - **Bitácora 11-dic:** primer entrenamiento: TSI 1,690 → 1,880. No subió.
 
+### Vandervorst (518767684) — comprado 26-dic-2026 por 40,700
+- Perfil: 17 a 71 d, Jugadas 7, Pases 6, Defensa 5, TSI 2,070, sin especialidad. Carácter pleasant (30 % de riesgo de ánimo).
+- Tesis: a 1–2 entrenamientos de Jugadas 8 (sueldo 510 fijado al promoverlo el 20-dic → 7.89; TSI → 7.99). Entrena al 100 % (interior) en amistoso 30-dic y liga.
+- Venta esperada: 90,000–150,000 tras subir (listar con cierre en domingo, salida ≈60 % de comparables). Límite 17 a 100 d: 24-ene-2027.
+- Cómo se ganó: única puja (40,700 = mínimo+700), puesta 9 h antes del cierre para no depender de la sesión; 5 visitas, nadie más pujó.
+
 ## Cerradas
 
 ### David Ferrán — comprado 30-nov-2026 por 11,000 → vendido 6-dic-2026 por 63,240

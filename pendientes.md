@@ -472,3 +472,12 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Otros (solo-info): Esparon 518883133 (90 d, 7.53/7.90, Support, asking 0, 29-dic 12:39), Rodil 518864369 (77 d, 7.52/7.60, asking 0, 28-dic 17:52), Nourn 518876205 (25 d, 7.50/7.66, asking 0, 29-dic 10:07) — recién promovidos (sueldo = foto reciente) pero a ~4 entrenamientos.
 - Vandervorst 40,700 (nuestra) y Soykök 1,700 (nuestra) siguen sin rival en la tabla.
 - Sáb 26-dic 14:05 HT: sesión viva 7 h 30 min → supera la del 25-dic (cayó a ~7 h–7 h 25). No hay límite fijo de ~7 h; la caída del 25 tuvo otra causa (sin identificar; coincidió con el final del barrido de las 13:40–13:49 UTC).
+
+## Sáb 26-dic 16:13 HT — COMPRADO Vandervorst por 40,700 (única puja)
+- Cierre 16:13 HT: "Bidding is finished!", Highest Bid 40 700 by Satoshian FC; 1 puja, 5 visitas. Tope era 73,700. [juego]
+- Caja tras la compra: 166,658 (207,970 − 40,700 − 612 de cargos). Plantilla 26.
+- Amistoso mié 30-dic (776600104): Vandervorst de interior central (100 %) en lugar de Heinloth → "Orders have been saved". Resto igual (Nelson; Simes, Parker, Manning; Kijanowski TM, Kolczak, Vandervorst, Sandbo, Hausmann; Gilland, Atwood).
+- Pleasant: 30 % de riesgo de baja de ánimo (avisado a Joan).
+- A52/A59 confirmado al revés: una puja temprana a mínimo+700 en un jugador con pocas visitas se lo llevó sin competencia → nuevo aprendizaje A60 (pendiente de escribir en docs/aprendizajes.md): cuando la sesión no está garantizada al cierre, poner la primera puja temprano.
+- Si se gana Soykök (20:31 UTC) ya serían 2 compras → pedir a Joan el sí para despedir a Yangki y MacDonald.
+- Sesión viva 9 h 45 min.
