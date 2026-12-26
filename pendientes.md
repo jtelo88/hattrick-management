@@ -465,3 +465,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Sáb 26-dic 08:25 HT: sesión viva 1 h 50 min (www85; mi pestaña ahora es tab-3, tab-2 la usa Joan). Joan tiene un evento 'Pick a new winger' (Bowen 17 a Lateral 6 vs Kolar 27 a Lateral 9): recomendado Bowen (ambos valen 0–1,000 en mercado; sueldo ~270 vs ~760).
 - Sáb 26-dic 10:35 HT: sesión viva 4 h. A las 09:52 HT: primeros en Vandervorst (40,700; 1 puja, 3 visitas) y Soykök (1,700; 1 puja, 2 visitas); Malezieux/Petri 0 pujas; plantilla 25 (extremo del evento sin fichar).
 - Sáb 26-dic 12:45 HT: sesión viva 6 h 10 min (www85, pulsos cada 25 min).
+
+## Sáb 26-dic 13:11 HT — Barrido (59 subastas; 26 nuevas) → 1 candidato: Scigliano
+- Sesión viva 6 h 37 min a las 13:12 HT.
+- **Scigliano 518748806** (17 a 80 d, Jugadas 7, Defensa 7, Lateral 5, Pases 3; TSI 2,330; sueldo 530 → Jugadas 7.77 al 19-dic, TSI 7.56). Asking 0, cierra mar 29-dic 12:34 HT (06:34 Florida). Controversial y dishonest (47 % riesgo de ánimo). Transfer Compare PM7+D7: mediana 76,220; parecidos 91d/1350→58,000, 67d/1630→79,000, 110d/1660→30,000, 27d/2380→153,000. → vale ~50,000–80,000 TAL CUAL (reventa pura) y más si sube a 8. Propuesto a Joan: tope 39,700 (espera-aprobacion), sujeto a piso de caja.
+- Otros (solo-info): Esparon 518883133 (90 d, 7.53/7.90, Support, asking 0, 29-dic 12:39), Rodil 518864369 (77 d, 7.52/7.60, asking 0, 28-dic 17:52), Nourn 518876205 (25 d, 7.50/7.66, asking 0, 29-dic 10:07) — recién promovidos (sueldo = foto reciente) pero a ~4 entrenamientos.
+- Vandervorst 40,700 (nuestra) y Soykök 1,700 (nuestra) siguen sin rival en la tabla.
