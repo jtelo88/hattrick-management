@@ -464,3 +464,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Keep-alive a 25 min reactivado.
 - Sáb 26-dic 08:25 HT: sesión viva 1 h 50 min (www85; mi pestaña ahora es tab-3, tab-2 la usa Joan). Joan tiene un evento 'Pick a new winger' (Bowen 17 a Lateral 6 vs Kolar 27 a Lateral 9): recomendado Bowen (ambos valen 0–1,000 en mercado; sueldo ~270 vs ~760).
 - Sáb 26-dic 10:35 HT: sesión viva 4 h. A las 09:52 HT: primeros en Vandervorst (40,700; 1 puja, 3 visitas) y Soykök (1,700; 1 puja, 2 visitas); Malezieux/Petri 0 pujas; plantilla 25 (extremo del evento sin fichar).
+- Sáb 26-dic 12:45 HT: sesión viva 6 h 10 min (www85, pulsos cada 25 min).
