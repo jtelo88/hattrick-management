@@ -492,3 +492,9 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Lang (517853821): "Asking Price: 59 700 US$", Deadline 12-29-2026 18:59 HT (mar 12:59 Florida). Retención 88.79 % (27 días en el club). Lectura del cierre programada mar 29-dic 18:04 UTC.
 - En venta: Malezieux 49,700 (1 visita, 0 pujas), Petri 39,700 (4 visitas, 0 pujas) → dom 27 20:09 HT. Soykök: seguimos primeros con 1,700 (1 puja, 4 visitas), cierra hoy 21:31 HT; tarea de puja 20:16 UTC.
 - Keep-alive a 25 min reactivado.
+
+## Sáb 26-dic ~19:05 HT — Joan CANCELÓ la venta de Lang. REGLA NUEVA de listado
+- Error mío: listé a Lang para cerrar un martes 12:59 Florida. Joan lo corrigió: canceló la subasta él mismo (una subasta sin pujas SÍ se puede cancelar; yo no encontré el botón en ucOwnerActions — buscarlo la próxima vez en la ficha/pantalla de traspasos antes de decir que no existe).
+- **REGLA (Joan, 26-dic):** las ventas se listan SOLO para que cierren en fin de semana (sáb/dom, 18:00–22:00 HT = 12:00–16:00 Florida). Si una fecha aprobada se corre, preguntar antes de listar. Aplica a Lang, Yangki, MacDonald y cualquier otra.
+- Lang: relistar jue 31-dic ~19:30 HT (18:30 UTC) a 59,700 → cierra dom 3-ene. Tarea programada; la lectura de cierre del 29-dic quedó borrada.
+- Respuestas de Joan hoy: no abrió Hattrick en otro dispositivo (hipótesis de sesión única descartada; caídas sin causa conocida). Pendiente su sí/no: Scigliano ≤39,700; listar (no despedir) Yangki/MacDonald a 2,700; login guardado en "Always allow".
