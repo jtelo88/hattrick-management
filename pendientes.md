@@ -485,3 +485,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Sáb 26-dic 16:42 HT — CAYÓ la sesión (duró ~10 h)
 - Viva a 15:16 UTC, caída a 15:42 UTC (login 05:35 UTC → ~9 h 41–10 h 07). El 25-dic cayó entre 13:49 y 14:15 UTC tras ~7 h. Duraciones distintas → no es un límite fijo; ambas caídas son a media mañana de Florida (8:49–9:15 y 10:16–10:42). [inferencia] Hipótesis nueva: Joan abre Hattrick en otro dispositivo/app a esa hora y Hattrick invalida esta sesión (sesión única). Preguntado a Joan.
 - Pendiente con sesión: listar a Lang (17:30 UTC; franja 18:00–22:00 HT) y defender Soykök (cierra 20:31 UTC; somos primeros con 1,700).
+- Sáb 26-dic 18:30 HT: Lang NO listado (sin sesión desde ~16:30 HT). Sigue PENDIENTE; el keep-alive lo lista si Joan entra entre 18:00 y 22:00 HT; si no, mañana dom 27 en esa franja.
