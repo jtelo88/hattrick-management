@@ -498,3 +498,8 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **REGLA (Joan, 26-dic):** las ventas se listan SOLO para que cierren en fin de semana (sáb/dom, 18:00–22:00 HT = 12:00–16:00 Florida). Si una fecha aprobada se corre, preguntar antes de listar. Aplica a Lang, Yangki, MacDonald y cualquier otra.
 - Lang: relistar jue 31-dic ~19:30 HT (18:30 UTC) a 59,700 → cierra dom 3-ene. Tarea programada; la lectura de cierre del 29-dic quedó borrada.
 - Respuestas de Joan hoy: no abrió Hattrick en otro dispositivo (hipótesis de sesión única descartada; caídas sin causa conocida). Pendiente su sí/no: Scigliano ≤39,700; listar (no despedir) Yangki/MacDonald a 2,700; login guardado en "Always allow".
+
+## Sáb 26-dic ~19:20 HT — Puestos de entrenamiento (criterio de Joan: no entrenar a los que ya están para venta)
+- Joan: Lang no debe jugar más; no gastar puestos en subniveles bajos de un jugador que se va a vender. Lang, Petri y Malezieux ya estaban fuera de liga (27-dic) y amistoso (30-dic).
+- Amistoso 30-dic (776600104) cambiado y GUARDADO: Heinloth pasa a extremo derecho "Toward Middle" (50 %) en lugar de Hausmann (delantero, no entrenaba). Queda: Nelson; Simes, Parker, Manning; Kijanowski (TM), Kolczak, Vandervorst, Sandbo, Heinloth (TM); Gilland, Atwood.
+- Propuesto a Joan: si se gana Soykök, entra de extremo TM en la liga del dom 27 en lugar de MacDonald (TSI 650).
