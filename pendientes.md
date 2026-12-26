@@ -462,3 +462,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Las tareas de puja al cierre (15:13 y 20:31 UTC) siguen: defender hasta el tope si hay sesión.
 - Lang: listar hoy 17:30 UTC (18:30 HT) → cierre mar 29-dic 18:30 HT (12:30 Florida). Tarea programada.
 - Keep-alive a 25 min reactivado.
+- Sáb 26-dic 08:25 HT: sesión viva 1 h 50 min (www85; mi pestaña ahora es tab-3, tab-2 la usa Joan). Joan tiene un evento 'Pick a new winger' (Bowen 17 a Lateral 6 vs Kolar 27 a Lateral 9): recomendado Bowen (ambos valen 0–1,000 en mercado; sueldo ~270 vs ~760).
