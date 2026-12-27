@@ -561,3 +561,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Giuliano: sigue sin pujas (asking 10,000, 2 visitas). Barrido B no corrido en esta franja.
 - Todos en espera-aprobacion: NO se puja sin el sí de Joan. Caja 252,892; con los 4 topes (21+23+33+27 = 104,000) quedarían 148,892.
 - Sesión viva 17 h (login 03:20 UTC).
+- Keep-alive dom 27-dic 22:01 UTC: sesión viva 18 h 41 min (login 03:20 UTC, www82). Künzle, Arregui y Giuliano: esperando sí/no de Joan.
