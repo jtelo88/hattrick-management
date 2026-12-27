@@ -533,3 +533,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Semana: gastos 46,628 vs ingresos 43,500 sin taquilla (partido fuera) → −3,128.
 - Dom 27-dic 05:16 HT: barrido A (50 subastas, 11 nuevas ingestadas; B no ejecutado). Sin gangas claras → nada que proponer (criterio de Joan: solo gangas). Sesión viva 1 h tras el login de las 04:20 HT.
 - Dom 27-dic 06:33 HT: sesión viva 2 h 13 min (www82, mi pestaña tab-4).
+- Dom 27-dic 08:43 HT: sesión viva 4 h 23 min (www82).
