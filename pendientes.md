@@ -543,3 +543,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Valor: como Jugadas 7 + Defensa 6 de su edad 6,000–35,000 (TC); subido es el perfil de Lang (Jugadas 8 + D6 + An6): comps 100,000–183,600 (uno de 16,000 con TSI bajo).
 - Propuesto a Joan: tope 23,000; entraría de interior 100 % en el amistoso del 30 (por Kijanowski, que vuelve al 50 % por Sandbo) → subiría el vie 1-ene → listar jue 7-ene para dom 10-ene. Caja: 157,386 − 21,000 (Scigliano) − 23,000 = 113,386 ≥ piso. Plantilla 29.
 - Otros: Villegas 518875324 (82 d, TSI 2,590, 7.62/7.99, D6 Ext6, asking 0, 29-dic 21:41 HT) solo-info; Bant (7.11/7.48) no.
+- Keep-alive dom 27-dic 14:13 UTC: sesión viva 10 h 53 min (login 03:20 UTC, www82). Ventas 13:47 UTC: Malezieux 3 visitas / Petri 5 visitas, 0 pujas; Scigliano seguimos con 1,700. Giuliano: esperando sí/no de Joan.
