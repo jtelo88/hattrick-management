@@ -532,3 +532,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Amistoso mié 30 (776600104) verificado: Nelson; Simes, Parker, Manning; Sandbo (TM), Kolczak, Vandervorst, Kijanowski, Heinloth (TM); Gilland, Atwood; supl. Whitaker, Sanders.
 - Semana: gastos 46,628 vs ingresos 43,500 sin taquilla (partido fuera) → −3,128.
 - Dom 27-dic 05:16 HT: barrido A (50 subastas, 11 nuevas ingestadas; B no ejecutado). Sin gangas claras → nada que proponer (criterio de Joan: solo gangas). Sesión viva 1 h tras el login de las 04:20 HT.
+- Dom 27-dic 06:33 HT: sesión viva 2 h 13 min (www82, mi pestaña tab-4).
