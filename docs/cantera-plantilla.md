@@ -143,3 +143,10 @@ Scout: última llamada 29-nov (toca llamar). Próximo partido: 12-dic 10:00 HT f
 - El pool reservó amistoso: **mar 22-dic 22:10 HT, fuera vs SuperGiovani SaNanna (Italia)**, MatchID 147908550. Los tres retos a rivales de la serie quedaron sin efecto.
 - Alineación GUARDADA y verificada ("Orders have been saved"), 5-3-2, Play creatively: Mier; Updike, Chambón, Castro, Schönau, Barker; Henschel, **Deacon** (único interior con potencial de Jugadas desconocido; 15 años, Pases 5), Ocaña; Banker, Ho. Suplentes Kalantzis, Shirley, Schaible. Sin suplente de medio.
 - El amistoso entrena al 80 % de un partido de liga. Siguiente amistoso posible: ~12-ene (cada tres semanas). El 26-dic sigue la jugada con Rossi.
+
+## Cambios 27-dic-2026 (tras jornada 5, partido 26-dic MatchID 147572934)
+- "Reveal" pulsado. Revelado [juego]: **Rossi Jugadas 5/5** (potencial inadequate, ya en su tope), **Ocaña subió a Jugadas 5/5**, Deacon Jugadas ?/4 y Portería ?/2, Ho Pases 4/?. Ningún potencial de campo ≥6.
+- Scout: ya lo habían llamado hoy (no fui yo; en "Team Events": 27-dic "Alex Perryman was scouted and recruited" y "You fired a player") → lo hizo Joan. **Perryman, 16a53d, Portería ?/7 (potencial solid), Defensa 2/?**; promovible en 79 días. Salió Mier (portero). 18 juveniles. Próxima llamada ~3-ene.
+- Alineación 2-ene (MatchID 147572940, casa vs FC Mjuk Plast) GUARDADA y verificada ("Orders have been saved"), 5-3-2, Play creatively: **Perryman** (portero); Updike, Chambón, Castro, Schönau, Barker; Henschel, **Banker** (único interior con potencial de Jugadas desconocido), Ocaña; Schaible, Shirley. Suplentes Kalantzis, Turco, Ponte. Sin extremos ni suplente de medio.
+- Balance de Jugadas: Ocaña 5/5, Rossi 5/5, Deacon ?/4, Henschel 3/3, Turco 3/3; falta Banker (3/?). Nadie llega a 6 → la cantera no está dando medios vendibles. Único potencial ≥6: Perryman en Portería (7). Propuesto a Joan: valorar entrenamiento principal de Portería (solo entrena al portero) ya que Pases no tiene a quién aprovechar. Decisión de continuidad 6-ene.
+- Amistoso juvenil: no antes de ~12-ene.

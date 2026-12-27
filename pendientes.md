@@ -535,3 +535,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Dom 27-dic 06:33 HT: sesión viva 2 h 13 min (www82, mi pestaña tab-4).
 - Dom 27-dic 08:43 HT: sesión viva 4 h 23 min (www82).
 - Dom 27-dic 10:53 HT: sesión viva 6 h 33 min (www82).
+- Dom 27-dic 11:35 HT: tarea de cantera hecha (ver docs/cantera-plantilla.md). Sesión viva 7 h 15 min.
