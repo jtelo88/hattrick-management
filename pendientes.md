@@ -524,3 +524,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 ## Sáb 26-dic 22:27 HT — CAYÓ la sesión (duró ~3 h 20)
 - Login 17:55 UTC (www88); viva a 21:01 UTC; caída a 21:27 UTC. Tres sesiones: ~7 h, ~10 h, ~3 h 20 → duración errática, no es límite fijo ni inactividad. Al caer, el panel del navegador estaba visible y tab-3 era la pestaña activa (Joan mirando/usando el panel). Causa sin identificar.
 - Nada urgente hoy. Con sesión hacen falta: dom 27 19:25 UTC (cierres Malezieux/Petri, solo lectura), mar 29 11:19 UTC (Scigliano; ya somos primeros), jue 31 18:30 UTC (listados). Alineaciones de liga (27) y amistoso (30) ya guardadas.
+
+## Dom 27-dic 04:22 HT — Joan entró (www82, en tab-3). Revisión completa
+- Mi pestaña pasa a ser tab-4. Caja 157,386. Plantilla 27 (extremo del evento sin fichar). Entrenamiento: Playmaking, intensidad 100 %, resistencia 10 %.
+- Ventas: Malezieux 49,700 (2 visitas, 0 pujas), Petri 39,700 (4 visitas, 0 pujas) → cierran HOY 20:09 HT. Compra: Scigliano 1,700 nuestra (1 puja, 1 visita), tope 21,000, mar 29 12:34 HT.
+- Liga hoy 23:20 HT (775625021) verificada: Carey; Peterson, Coppock, Whitaker; Yangki (TM), Mascort, Choi, Brunello, Soykök (TM); Sanders, Gilland; supl. Nelson, Manning, Kijanowski, Atwood, Parker.
+- Amistoso mié 30 (776600104) verificado: Nelson; Simes, Parker, Manning; Sandbo (TM), Kolczak, Vandervorst, Kijanowski, Heinloth (TM); Gilland, Atwood; supl. Whitaker, Sanders.
+- Semana: gastos 46,628 vs ingresos 43,500 sin taquilla (partido fuera) → −3,128.
