@@ -545,3 +545,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Otros: Villegas 518875324 (82 d, TSI 2,590, 7.62/7.99, D6 Ext6, asking 0, 29-dic 21:41 HT) solo-info; Bant (7.11/7.48) no.
 - Keep-alive dom 27-dic 14:13 UTC: sesión viva 10 h 53 min (login 03:20 UTC, www82). Ventas 13:47 UTC: Malezieux 3 visitas / Petri 5 visitas, 0 pujas; Scigliano seguimos con 1,700. Giuliano: esperando sí/no de Joan.
 - Keep-alive dom 27-dic 16:23 UTC: sesión viva 13 h 03 min (login 03:20 UTC, www82). Ventas 15:31 UTC: Malezieux 5 visitas / Petri 6 visitas, 0 pujas.
+- Keep-alive dom 27-dic 18:07 UTC: sesión viva 14 h 47 min. Ventas: Petri 43,000 (MFC Thomas Team, 4 pujas, 8 visitas); Malezieux 0 pujas, 7 visitas; Scigliano seguimos con 1,700.
