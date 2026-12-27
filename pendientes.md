@@ -546,3 +546,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Keep-alive dom 27-dic 14:13 UTC: sesión viva 10 h 53 min (login 03:20 UTC, www82). Ventas 13:47 UTC: Malezieux 3 visitas / Petri 5 visitas, 0 pujas; Scigliano seguimos con 1,700. Giuliano: esperando sí/no de Joan.
 - Keep-alive dom 27-dic 16:23 UTC: sesión viva 13 h 03 min (login 03:20 UTC, www82). Ventas 15:31 UTC: Malezieux 5 visitas / Petri 6 visitas, 0 pujas.
 - Keep-alive dom 27-dic 18:07 UTC: sesión viva 14 h 47 min. Ventas: Petri 43,000 (MFC Thomas Team, 4 pujas, 8 visitas); Malezieux 0 pujas, 7 visitas; Scigliano seguimos con 1,700.
+
+## Dom 27-dic 20:25 HT — CIERRE DE VENTAS: Petri 60,000 y Malezieux 49,700
+- **Petri → AS Flaver 60,000** (salida 39,700; pujas llegaron en las últimas 3 h: 42,000 → 43,000 → 46,000 → 60,000). Neto ~51,944; ganancia ~50,944 (costo 1,000).
+- **Malezieux → Alamos Majestic 49,700** (única puja, a <1 h del cierre). Neto ~41,826 tras listado; −1,174 sobre costo 43,000 (flip en tablas; liberó puesto).
+- Finanzas [juego]: Player Sales 95,507; **caja 252,892**. Plantilla 25.
+- Lección: cierre de domingo 20:09 HT funcionó; las pujas llegan en las últimas 2–3 h aunque haya 0 visitas antes. Salida baja (Petri) generó guerra; salida alta (Malezieux) solo una puja al mínimo.
+- Sesión viva 16 h 05 min (login 03:20 UTC).
