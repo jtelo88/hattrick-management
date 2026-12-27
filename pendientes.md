@@ -553,3 +553,11 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Finanzas [juego]: Player Sales 95,507; **caja 252,892**. Plantilla 25.
 - Lección: cierre de domingo 20:09 HT funcionó; las pujas llegan en las últimas 2–3 h aunque haya 0 visitas antes. Salida baja (Petri) generó guerra; salida alta (Malezieux) solo una puja al mínimo.
 - Sesión viva 16 h 05 min (login 03:20 UTC).
+
+## Dom 27-dic 21:16 HT — Barrido A (64 subastas, 21 nuevas) + resumen diario
+- **Künzle 518918016**: 17a 62d, Jugadas 7, Pases 6, Extremo 6, TSI 2,260, sueldo 530 → 7.95 medido HOY (scouts 27-dic), TSI 7.99. Pleasant/fiery. Asking 0, 0 visitas. Cierra mié 30-dic 20:34 HT (14:34 Florida). Tope propuesto 33,000.
+- **Arregui 518916177**: 17a 82d, Jugadas 7, Pases 6, TSI 1,700, sueldo 510 → 7.91 medido HOY (promovido 27-dic), TSI 7.99. Pleasant/temperamental. Asking 0, 0 visitas. Cierra mié 30-dic 18:55 HT (12:55 Florida). Tope propuesto 27,000.
+- Referencia de hoy: Petri (Jugadas 7 + Pases 6, 52 d) se vendió en 60,000 SIN subir.
+- Giuliano: sigue sin pujas (asking 10,000, 2 visitas). Barrido B no corrido en esta franja.
+- Todos en espera-aprobacion: NO se puja sin el sí de Joan. Caja 252,892; con los 4 topes (21+23+33+27 = 104,000) quedarían 148,892.
+- Sesión viva 17 h (login 03:20 UTC).
