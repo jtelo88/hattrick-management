@@ -572,3 +572,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Topes propuestos: Künzle 33,000; Arregui 27,000; Giuliano 23,000; Schulte 17,000; Villegas 13,000; da Cruz 11,000. Parar al ganar 5 (plantilla 30). Todo en espera del sí de Joan.
 - Liga J7: 1–2 en Utah Gurus; mediocampo igualado ("poor – very high" ambos), posesión 52/50.
 - Lun 28-dic (dom noche Florida): Joan fija regla §11 (calidad primero; pleasant o mejor; excepciones solo con PRIORIDAD ALTA/URGENTE). Scigliano → no subir puja. Los 6 candidatos pleasant/sympathetic siguen en espera de su sí.
+- Lun 28-dic (dom noche Florida): docs/reglas.md reescrito (versión 2, IDs por sección O/A/C/V/E/P/Y/X/H, estándar para agregar reglas en §0, tabla de sustituidas). Aprobado por Joan. Pendiente: V-05 (precio de salida) y el sí a los 5 candidatos.

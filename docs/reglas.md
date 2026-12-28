@@ -1,107 +1,161 @@
 # Reglas de juego de Satoshian FC
 
-Documento único de reglas vigentes. Si algo aquí contradice un apunte viejo de `pendientes.md` o del log, manda este archivo. Cada regla lleva su origen: [Joan] = instrucción directa; [lección] = aprendida de un caso real, con el caso citado.
-Última revisión: 7-dic-2026.
-Los aprendizajes se anotan primero en `docs/aprendizajes.md` (hipótesis → en prueba → confirmado); solo lo confirmado se vuelve regla aquí.
+Documento único de reglas vigentes. Si algo aquí contradice un apunte de `pendientes.md`, del log o de otro documento, **manda este archivo**.
+Versión 2 — reescrita el 27-dic-2026 (aprobada por Joan). La versión anterior está en el historial de git (`git log docs/reglas.md`).
 
-## 1. Aprobaciones y límites
-1. Claude propone y ejecuta solo con aprobación de Joan. Excepción: alineaciones para aprovechar el entrenamiento (actuar e informar). [Joan, 29-nov]
-2. Acciones irreversibles (despedir, vender, comprar) se aprueban por nombre. [Joan]
-3. Nunca perseguir una puja por encima del tope aprobado. [Joan, 27-nov]
-4. Claude no escribe contraseñas ni compra Credits/autobids extra. No se ingresan credenciales en sitios externos.
-5. Antes de despedir a alguien, abrir su ficha y revisar para qué se fichó. [lección: Aguilera es el prospecto de entrenador y estuvo a punto de despedirse el 6-dic]
+## 0. Cómo se usa y cómo se mantiene este documento (estándar)
 
-## 2. Compras
-1. Carácter: pleasant o mejor; controversial y nasty fuera salvo compra marcada PRIORIDAD ALTA/URGENTE (ver §11). [Joan, 27-nov; relajada 21-dic; restablecida 27-dic]
-2. Nunca pujar ni poner topes en decenas de mil redondas (10,000, 20,000…): usar X3,000 / X7,000. [Joan, 29-nov]
-3. Un solo autobid gratis a la vez: ponerlo de una vez al tope en el objetivo prioritario y pasarlo al siguiente cuando cierre. Los rivales suelen tener autobid; con empate gana el autobid más antiguo. [lección: D'Angelo, Sigdel]
-4. **El tope y el precio de venta se fijan contra la mediana de Transfer Compare leída ese mismo día** (`docs/precios.md`), corregida por edad y hora de cierre; nunca contra la puja visible ni contra "Estimated Value" (que es la media). Las pujas tempranas no indican el precio final. [lección: Sylvestre 1,000 → 24,000; D'Angelo 8,000 → 309,060]
-5. Tope orientativo: puesto de 100% ≤ 35–40% de la reventa esperada; puesto de 50% ≤ 15–20%. Subir el tope solo si la reventa lo aguanta.
-6. Perfiles que más rinden: (a) PM7 con pases 6+ (PM8+P6 mediana 168,000; PM9+P6 a los 17 años mediana 393,500); (b) jugadores "a punto de subir" (ver 4).
-7. Prima de edad: los 17 años con menos de ~25 días se pagan carísimo y esa prima se pierde al entrenar; los de 25–75 días son la franja barata. Preferir la franja barata salvo que el joven pueda llegar a PM9.
-8. Precipicio de los 18: un PM9+P6 de 17 años vale ~393,500 y con 18 ~66,000. Todo aprendiz se vende antes de los 17a100d. [lección: comparables 4-dic]
-9. Preferencia por jugadores estadounidenses (sin recargo de extranjeros). [Joan, 25-nov] En la práctica se ha comprado por perfil y precio; mantener como desempate.
-10. Límite de compras: lo fija Joan en cada ronda (8 hasta el 5-dic; +2 aprobadas el 6-dic).
+**Identificador.** Cada regla tiene un ID fijo: letra de sección + número (`C-07`). Los IDs no se reutilizan ni se renumeran.
 
-12. **Hora de cierre al comprar (hipótesis A13, en medición).** A igualdad de perfil y precio, preferir subastas que cierran en horas de poco tráfico (00:00–12:00 HT entre semana). Los datos hasta ahora son mixtos: no pagar más ni cambiar de objetivo solo por la hora. [Joan, 7-dic]
-11. **Tesis por compra.** Cada compra se registra el mismo día en `docs/tesis-de-compras.md` y `data/tesis.csv`: por qué creemos que da dinero, nivel y precio de venta esperados, fecha esperada, fecha límite (17a100d) y qué invalidaría la tesis. Sin tesis escrita no se puja. [Joan, 7-dic]
+| Letra | Sección |
+|---|---|
+| O | Objetivo y prioridades |
+| A | Aprobaciones y límites |
+| C | Compras |
+| V | Ventas |
+| E | Entrenamiento y alineaciones |
+| P | Plantilla y caja |
+| Y | Cantera (youth) |
+| X | Operación |
+| H | Herramientas y registro |
 
-## 3. Ventas
-1. **Hora de cierre en tráfico alto.** Toda subasta nuestra debe cerrar en horas de más usuarios conectados. La subasta dura exactamente 72 horas: el jugador se lista a la misma hora del día en que queremos que cierre, tres días antes. [Joan, 6-dic]
-   - Franja objetivo provisional: **19:00–23:30 HT** (13:00–17:30 Florida), mejor sábado o domingo; el domingo ~23:20 HT coincide con los partidos de liga. Evidencia hasta ahora: conectados leídos en la cabecera del juego (`data/trafico.csv`) y el caso Ferrán (cierre dom 23:32 HT, 59 pujas).
-   - Para cerrar en domingo hay que listar el jueves; para sábado, el miércoles. Si el jugador sube de nivel el viernes 03:30 HT, listar ese mismo viernes en la franja → cierra lunes por la noche HT.
-   - Nunca listar de madrugada HT (00:00–08:00): cerraría de madrugada.
-   - La franja se recalibra con los datos: cada visita registra hora y conectados en `data/trafico.csv`.
-2. Vender el mismo día en que el jugador sube de nivel (el precio se decide por el nivel visible). [lección: Ferrán]
-3. Salida en 1,000 para atraer pujas y hotlists tempranos; el mercado pone el precio. [lección: Ferrán 1,000 → 63,240]
-4. Listar cuesta **1,000 US$** de tarifa (no reembolsable) y el club recibe 85–93% del precio según el tiempo en el club (85.41% a los 3 días, 87.04% a los 11, 93% desde 16 semanas). Jugadores cuyo perfil se vende en ~1,000 se despiden, no se listan. [lección: Algeier, 6-dic]
-5. Se puede cancelar una venta solo durante los 10 minutos siguientes a listarla.
-6. La venta se liquida al terminar el partido si el equipo está jugando en ese momento. [observado: Ferrán]
-7. **Cierre de tesis.** Al vender (o dar de baja) a un jugador comprado se completa su ficha en `docs/tesis-de-compras.md`: resultado, ganancia, si acertamos y el aprendizaje; lo repetible pasa a estas reglas. [Joan, 7-dic]
-8. La mediana del perfil sobreestima a los jugadores de más edad: descontar ~35% a partir de los 70 días. [lección: Ferrán 63,240 frente a 99,500]
+**Formato de cada regla.** Una línea con: `ID · regla en imperativo · [origen, fecha] · estado`.
+- Origen: `Joan` (instrucción directa), `lección: caso` (aprendida de un caso real), `oficial` (manual del juego), `comunidad`, `datos` (nuestra base).
+- Estado: `firme` (se cumple siempre) o `hipótesis` (se aplica, pero está en medición y puede cambiar).
 
-## 4. La jugada "a punto de subir" (lección Ferrán)
-Ferrán: comprado 11,000 (PM7 D6 Technical, 17a61d, TSI 1,240 con forma 5); subió a PM8 en el primer entrenamiento; vendido en 63,240 a los 7 días.
-1. Buscar PM7 de 17 años con 25–75 días, defensa o pases 6+, y **TSI alto para su perfil y su forma** (señal de subnivel alto). Referencias: PM7+D6 fresco 700–1,000 (Heinloth 690); PM7+P6 fresco 790–1,000; alto ≥1,700 (Mascort 1,880 al comprar, subió en 1 semana).
-2. Entran al 100% en el primer partido posible y tienen prioridad sobre los jóvenes que tienen tiempo de sobra.
-3. Se listan el día que suben.
-4. El TSI orienta, no garantiza. [contraejemplo: Petri TSI 1,330, no subió en su primera semana]
+**Para agregar una regla:**
+1. Elegir la sección; usar el siguiente número libre de esa letra.
+2. Buscar si contradice o repite otra. Si la sustituye: mover la vieja a §10 "Sustituidas" con la fecha y el ID que la reemplaza. Nunca dejar dos reglas vigentes que se contradigan.
+3. Escribirla en el formato de arriba, en una sola línea si se puede. Las cifras que cambian con el mercado (medianas, precios) NO van aquí: van en `docs/precios.md` o `pendientes.md`.
+4. Añadir una línea al registro de cambios (§11).
+5. Commit con el ID en el mensaje.
 
-## 5. Entrenamiento y alineaciones
-1. Se entrena Jugadas, 3-5-2 en liga y amistoso; el entrenamiento manda sobre el resultado. [Joan]
-2. 10 puestos por semana: 6 interiores al 100% (3 por partido) y 4 extremos al 50% (2 por partido, orden "Toward Middle"). Nadie repite puesto de entrenamiento en la semana. Detalle en `docs/regla-puestos-entrenamiento.md`. [Joan, 29-nov]
-3. Los de mayor retorno esperado van al 100%; los demás al 50%. Al 50% solo PM7 con ≤40 días de edad; nunca PM6.
-4. Preferencia de Joan (27-nov): no mover jugadores entre 100% y 50% salvo decisión expresa.
-5. Jugador comprado para entrenar entra en el siguiente partido sin esperar instrucción. [Joan, 29-nov]
-6. Carey, Coppock y Peterson solo juegan partidos oficiales; Nelson en amistosos. [Joan, 2–5 dic]
-7. Verificar siempre el texto "Orders have been saved": el primer clic en "Send Orders" a veces no guarda. [lección, 5-dic]
+**Qué NO va aquí:** el estado del día (va en `pendientes.md`), los aprendizajes en prueba (van en `docs/aprendizajes.md`; pasan aquí cuando se confirman o cuando Joan los fija), y el detalle de cómo usar cada herramienta (`docs/herramientas/README.md`).
 
-## 6. Plantilla y sueldos
-1. Sobrantes: despedir si su perfil se vende en ~1,000; listar solo si las ventas reales superan claramente la tarifa. [Joan, 6-dic]
-2. Aguilera se conserva hasta poder convertirlo en entrenador (~20-mar-2027).
+**Excepciones.** Ninguna regla `firme` se relaja por conveniencia. La única vía es O-03.
 
-## 7. Cantera
-1. El marcador no importa; se alinea para revelar habilidades.
-2. Entrenamiento principal = revela nivel actual; secundario = revela potencial (uno por informe, jugador con ≥44 min en puesto de entrenamiento). Para cribar potencial de jugadas: Pases principal + Jugadas secundario. [comunidad + nuestros datos, 6-dic]
-3. En medio y extremos solo jugadores cuyo potencial de jugadas no se conoce.
-4. Llamar al scout cada semana; con un solo scout el prospecto queda seleccionado por defecto (declinar si no interesa).
-5. Punto de decisión ~6-ene-2027: seguir (10,000/semana) solo si aparece potencial ≥7 en una habilidad principal, o ≥6 con especialidad.
-6. Revelado dirigido: en los puestos que entrenan la habilidad buscada, un solo jugador con dato desconocido; el resto, jugadores con ese dato ya conocido. [8-dic]
-7. Un solo caballo: principal y secundario según el mejor prospecto; no combinar Jugadas+Extremo ni Defensa+Extremo; evitar Individual. [comunidad, 8-dic]
-8. Táctica "jugar creativamente" en partidos juveniles para revelar especialidades; amistoso cada 3 semanas siempre. [comunidad, 8-dic]
-9. Scout: tipo "cualquiera"; aceptar 15 años con actual ≥5 o potencial ≥6 o especialidad. Detalle en docs/cantera-optimizacion.md.
+---
 
-## 8. Operación
-1. Leer el host (wwwNN) con tabs_context antes de navegar; trabajar en una pestaña de fondo propia.
-2. La sesión se cae si se cierra el panel o si Joan entra desde otro dispositivo; avisar una sola vez por caída.
-3. Sin sesión se puede leer el dueño de un jugador en el título de su ficha pública.
-4. Registrar cada evento en el repo y hacer push; `pendientes.md` es el estado vivo.
+## 1. Objetivo y prioridades (O)
 
-## 9. Añadidos del 20–21 dic-2026
-1. **Reventas y la regla de listado.** Solo se puede listar a quien jugó al menos un partido con nosotros (y no más veces que partidos jugados). Toda compra para revender se alinea una vez, en un puesto que no quite entrenamiento, antes de listarla. [oficial; A48]
-2. **Vender en fin de semana por la tarde** (sábado o domingo 18:00–22:00 HT); comprar lejos de esa franja. [A45]
-3. **Menores de 18 días: no se persiguen.** Solo se anotan sus cierres. [A39, `docs/precios.md` §4]
-4. **Al cambiar de plan, revisar los `solo-info`** de la watchlist que encajen en el plan nuevo antes del siguiente cierre. [A47]
-5. **Herramientas externas:** solo las del catálogo CHPP y solo si Joan las autoriza él mismo en `chpp.hattrick.org`. [`docs/herramientas-externas.md`]
-6. Los topes vigentes y el límite de plantilla del momento están en `pendientes.md`; las clases de compra, en `docs/clases-de-compra-2026-12-19.md`.
+- **O-01** · Ganar el máximo dinero por semana con flips: comprar mediocampistas de 17 años a 1–3 entrenamientos de subir de nivel en Jugadas, subirlos y venderlos. No se busca el ascenso. · [Joan, 7-dic y 21-dic] · firme
+- **O-02** · Comprar siempre los MEJORES jugadores al MEJOR precio, pesando tres cosas: rentabilidad (compra vs. venta esperada), cercanía a subir (1–3 entrenamientos) e impacto del carácter en el equipo. · [Joan, 27-dic] · firme
+- **O-03** · No saltarse reglas para comprar jugadores de menor calidad ni "porque hay un hueco". Única excepción: que la compra esté marcada **PRIORIDAD ALTA o URGENTE** con aprobación de Joan; entonces la propuesta dice qué regla incumple y por qué compensa. · [Joan, 27-dic] · firme
+- **O-04** · El entrenamiento manda sobre el resultado del partido. · [Joan, 27-nov] · firme
 
-## 10. Decidir con las herramientas (obligatorio desde el 21-dic-2026) [Joan]
-Ninguna propuesta de compra, venta o reparto de puestos se hace sin correr antes las herramientas propias. Detalle y uso: `docs/herramientas/README.md`.
-1. **Compra (tope):** mediana de Transfer Compare del candidato y del perfil al que llegaría → `tools/tsi.py` y `tools/psicotsi.py` (subnivel; si difieren más de 0.3 no fiarse) → `tools/htms.py` (competencia esperada) → `tools/proyeccion.py scout` (cuándo sube y con qué edad) → `tools/puestos.py --con …` (si hay puesto y cuánto suma a la cartera). El tope sale de ahí y se cita en la propuesta.
-2. **Venta:** mediana de Transfer Compare del día → `tools/venta.py listar` (hora) y `neto` (cuánto queda).
-3. **Puestos y alineaciones de la semana:** `tools/proyeccion.py equipo` y `tools/puestos.py`; se alinea según su tabla salvo motivo anotado. En liga, el resto de puestos sale de `tools/calificaciones.py optimizar`, y después del partido se corre `predecir --real` para medir el error.
-4. **Viernes tras el entrenamiento:** releer Training estimation, añadirla a `data/estimacion-juego.csv`, actualizar `data/plantilla.csv` y correr `proyeccion.py equipo`, `tsi.py equipo` y `puestos.py`.
-5. Si una herramienta falla o contradice al juego, se dice en el reporte y se anota en `docs/aprendizajes.md`.
+## 2. Aprobaciones y límites (A)
 
-- (21-dic) Compras 'cerca de subir': además de TSI y Transfer Compare, correr `tools/sueldo.py`; si el sueldo y el TSI no coinciden en subnivel alto, bajar el tope o descartar.
-- (21-dic) [Joan] **Siempre buscar amistoso**, del primer equipo y de la cantera: comprobar cada semana que hay uno reservado; si no, entrar al pool de amistosos y retar rivales. El reingreso automático al pool del primer equipo depende de Supporter (vence 23-dic): desde entonces, hacerlo a mano cada jueves.
-- (21-dic) [Joan] Carácter: se RELAJA la prohibición de comprar 'controversial'/'nasty' para flips ('relájala a ver qué sale pero siempre alértame'). Se pueden proponer y comprar, pero SIEMPRE avisando a Joan del carácter y del riesgo de ánimo (controversial 47 %, nasty 69 %) en la propuesta y al comprar. Esta línea sustituye a las menciones anteriores de 'no comprar controversial/nasty'. **[SUSTITUIDA el 27-dic-2026 por §11: pleasant o mejor salvo prioridad alta/urgente.]**
-- (21-dic) [Joan] Cantera: no contratar más ojeadores por ahora ('esperemos mejor').
+- **A-01** · Claude propone y ejecuta solo con aprobación de Joan. Excepción: alineaciones para aprovechar el entrenamiento (actuar e informar). · [Joan, 29-nov] · firme
+- **A-02** · Acciones irreversibles (comprar, vender, despedir) se aprueban por nombre. Un nombre nuevo siempre necesita su sí. · [Joan] · firme
+- **A-03** · No superar el tope aprobado. Excepción: un solo paso de puja de hasta 2,000 por encima cuando esa puja nos deja primeros. · [Joan, 27-nov y 25-dic] · firme
+- **A-04** · Claude no escribe contraseñas ni credenciales, no compra Credits ni autobids, y no ingresa credenciales en sitios externos. · [Joan] · firme
+- **A-05** · Antes de despedir a alguien, abrir su ficha y revisar para qué se fichó. · [lección: Aguilera, 6-dic] · firme
+- **A-06** · No enviar mensajes a otros mánagers sin texto aprobado; no abrir el buzón sin que Joan lo pida. · [Joan] · firme
 
-## 11. Calidad primero; las excepciones solo con prioridad declarada (Joan, 27-dic-2026)
-1. **Objetivo permanente de compras:** comprar los MEJORES jugadores al MEJOR precio, pesando tres cosas: rentabilidad (precio de compra vs. venta esperada), beneficio (cuán cerca está de subir: 1–3 entrenamientos) e impacto del carácter en el equipo.
-2. **Carácter: pleasant o mejor** (pleasant, sympathetic, popular, beloved). Vuelve a ser la norma. Controversial y nasty quedan fuera por defecto. Esta línea sustituye la relajación del 21-dic (§10, línea "Carácter").
-3. **No saltarse las reglas para comprar jugadores de menor calidad.** Las reglas de este documento (carácter, edad ≥25 días, subnivel cerca de subir, topes, piso de caja, cierres de venta en fin de semana) no se relajan por conveniencia ni porque "haya un hueco".
-4. **Única excepción:** que Joan (o Claude con su aprobación explícita) marque la compra como **PRIORIDAD ALTA o URGENTE**. Solo entonces se puede proponer un jugador que incumpla alguna regla, diciendo cuál incumple y por qué compensa. Sin esa marca, el candidato no se propone.
-5. Toda propuesta de compra lleva: subnivel estimado (sueldo/TSI y fecha de la medición), entrenamientos para subir, carácter, tope en miles redondos, venta esperada y qué regla incumple (si alguna; normalmente "ninguna").
-6. Efecto inmediato: Scigliano (controversial) no cumple; no se sube su puja de 1,700 salvo prioridad declarada.
+## 3. Compras (C)
+
+### Qué se compra
+- **C-01** · Perfil: 17 años, Jugadas 7, con subnivel estimado a 1–3 entrenamientos de subir (≥ ~7.4; ideal ≥ 7.8). · [Joan, 21-dic] · firme
+- **C-02** · Carácter: pleasant o mejor (pleasant, sympathetic, popular, beloved). Controversial y nasty fuera, salvo O-03. A igualdad, preferir sympathetic o superior. Riesgo de baja de ánimo al llegar: pleasant 30 %, controversial 47 %, nasty 69 %; decirlo siempre en la propuesta. · [Joan, 27-dic] · firme
+- **C-03** · Edad mínima: 25 días (por debajo se paga prima de edad que se pierde al entrenar). · [lección: comparables dic; Joan 27-dic] · firme
+- **C-04** · Edad máxima: se decide por la **edad al cerrar la venta** (edad hoy + días hasta el domingo en que se vendería): ≤80 días ideal; 81–90 aceptable bajando el tope; >90 no se compra. Todo aprendiz se vende antes de los 17 a 100 d. · [lección: Ferrán 63,240 vs 99,500; precipicio de los 18] · firme
+- **C-05** · Secundarias: suman valor Pases 6+, Defensa 6+, Extremo 6+; no pagar más por secundarias altas si el subnivel de Jugadas no está cerca de subir. · [Joan, 8-dic] · firme
+- **C-06** · Nacionalidad estadounidense: solo como desempate. · [Joan, 25-nov] · firme
+
+### Cómo se mide el subnivel
+- **C-07** · Correr `tools/sueldo.py` y `tools/tsi.py`. La mejor medición es el sueldo de un jugador que llegó a su club (promovido, descubierto o comprado) o cumplió años hace ≤7 días. Si el sueldo es viejo, manda el TSI y el tope baja. Si sueldo y TSI difieren en más de 0.3, bajar el tope o descartar. · [lección: Giuliano, Künzle, 27-dic] · firme
+- **C-08** · Abrir la ficha antes de proponer: carácter, fecha de llegada al club, pujas y visitas. · [lección] · firme
+
+### Cuánto se paga
+- **C-09** · El tope cumple DOS condiciones: (a) ≤ 35–40 % de la venta esperada ya subido; (b) ≤ lo que vale revendido tal cual, sin subir, según comparables de su MISMA franja de edad en Transfer Compare leídos ese día. Nunca contra la puja visible, la mediana del perfil entero ni "Estimated Value". · [lección: Sylvestre, D'Angelo, Scigliano 39,700] · firme
+- **C-10** · Topes en miles redondos y nunca en decenas de mil exactas: 11,000, 13,000, 17,000, 21,000, 23,000… · [Joan, 29-nov y 26-dic] · firme
+- **C-11** · Responder a una contrapuja con el mínimo que pida el juego. · [Joan, 26-dic] · firme
+- **C-12** · Poner la primera puja pronto si la sesión no está garantizada para el cierre; defender en los últimos minutos (una puja en los últimos 3 minutos prorroga 3 minutos). · [lección: Tucci] · firme
+- **C-13** · Preferir subastas que cierran entre semana y fuera de 18:00–23:30 HT: se compra más barato. · [datos: mediana 39,000 entre semana vs 101,000 en fin de semana, n=63, perfiles mezclados] · hipótesis
+
+### Cuántos y cuándo
+- **C-14** · Se compra solo si hay puesto de entrenamiento para el jugador en ≤1 semana, o si es ganga clara. Pujar por varios a la vez está bien; parar al llenar los puestos. · [Joan, 26-dic] · firme
+- **C-15** · Jugador comprado para entrenar entra en el siguiente partido sin esperar instrucción. · [Joan, 29-nov] · firme
+- **C-16** · Toda propuesta lleva: subnivel (sueldo/TSI y fecha de la medición), entrenamientos para subir, carácter, edad al vender, tope, venta esperada y regla que incumple (normalmente "ninguna"). · [Joan, 27-dic] · firme
+- **C-17** · Sin tesis escrita no se puja: cada compra se registra el mismo día en `docs/tesis-de-compras.md` y `data/tesis.csv`. · [Joan, 7-dic] · firme
+
+## 4. Ventas (V)
+
+- **V-01** · Toda subasta nuestra cierra en **sábado o domingo, 18:00–23:30 HT**. Si no hay sesión en esa ventana para listar, NO se lista otro día: se pregunta a Joan. · [Joan, 6-dic y 26-dic; caso Petri/Malezieux dom 20:09 HT] · firme
+- **V-02** · La subasta dura 72 horas exactas: para cerrar el domingo se lista el jueves a la misma hora; para el sábado, el miércoles. · [oficial] · firme
+- **V-03** · Jugador que va a subir el viernes: se lista el jueves por la tarde (sube con la subasta abierta y cierra el domingo). Solo si la estimación da margen claro de subida; si no, se espera una semana. · [lección: Ferrán; plan Choi/Vandervorst] · hipótesis
+- **V-04** · Solo se puede listar a quien jugó al menos un partido con nosotros. Las reventas puras se alinean una vez en un puesto que no quite entrenamiento. · [oficial] · firme
+- **V-05** · Precio de salida: **pendiente de decisión de Joan** (punto de no perder vs. precios altos tipo 59,700). Evidencia: Ferrán 1,000 → 63,240; Petri 39,700 → 60,000 con 7 pujas; Malezieux 49,700 → una puja al mínimo. Mientras tanto, nunca salir cerca de la mediana. · [datos, n=3] · hipótesis
+- **V-06** · Listar cuesta 1,000 (no se devuelve) y retenemos 85–93 % según el tiempo en el club (`tools/venta.py neto`). Perfiles que se venden en ~1,000 se despiden, no se listan. · [oficial; lección: Algeier] · firme
+- **V-07** · Una subasta propia sin pujas se puede cancelar (la tarifa no se devuelve). · [lección: Lang, 26-dic] · firme
+- **V-08** · Al vender se cierra la tesis: precio, neto, ganancia, si acertamos y el aprendizaje. · [Joan, 7-dic] · firme
+
+## 5. Entrenamiento y alineaciones (E)
+
+- **E-01** · Se entrena Jugadas, 3-5-2 en liga y amistoso, intensidad 100 %. · [Joan, 28-nov] · firme
+- **E-02** · 10 puestos por semana: 6 interiores al 100 % (3 por partido) y 4 extremos al 50 % (2 por partido, "Toward Middle"). Nadie repite puesto de entrenamiento en la semana. · [Joan, 29-nov] · firme
+- **E-03** · Cada semana, los puestos al 100 % son para quienes más ganan con ellos (más cerca de subir y mayor venta esperada); el resto al 50 %. No hay puestos fijos por jugador. · [Joan, 21-dic; sustituye "no mover entre 100 % y 50 %"] · firme
+- **E-04** · Jugador en venta: si su venta depende de subir el viernes, conserva el puesto; si se vende tal cual, lo libera. · [Joan, 19-dic, precisada 27-dic] · firme
+- **E-05** · Carey, Coppock y Peterson solo juegan partidos oficiales; Nelson en amistosos. · [Joan, 2–5 dic] · firme
+- **E-06** · Siempre tener amistoso reservado (primer equipo y cantera); comprobarlo cada jueves. · [Joan, 21-dic] · firme
+- **E-07** · Verificar el texto "Orders have been saved" después de guardar una alineación. · [lección, 5-dic] · firme
+
+## 6. Plantilla y caja (P)
+
+- **P-01** · Piso de caja: 100,000. Ningún conjunto de topes abiertos puede dejarla por debajo. · [Joan, 21-dic] · firme
+- **P-02** · Plantilla máxima: 30 (32 solo temporalmente con aprobación). · [Joan, 20-dic] · firme
+- **P-03** · Sobrantes: despedir si su perfil se vende en ~1,000; listar solo si las ventas reales superan claramente la tarifa. Joan aprueba la lista. · [Joan, 6-dic] · firme
+- **P-04** · Aguilera se conserva hasta poder convertirlo en entrenador (~20-mar-2027). · [Joan] · firme
+
+## 7. Cantera (Y)
+
+- **Y-01** · El marcador no importa; se alinea para revelar habilidades. · firme
+- **Y-02** · Entrenamiento principal revela nivel actual; secundario, potencial. Un solo caballo: principal y secundario según el mejor prospecto. · [comunidad + datos, 6–8 dic] · firme
+- **Y-03** · Revelado dirigido: en los puestos que entrenan la habilidad buscada, un solo jugador con dato desconocido. · [8-dic] · firme
+- **Y-04** · Llamar al scout cada semana; aceptar 15 años con actual ≥5, o potencial ≥6, o especialidad. No contratar más ojeadores por ahora. · [Joan, 21-dic] · firme
+- **Y-05** · Táctica "jugar creativamente"; amistoso juvenil siempre. · [comunidad, 8-dic] · firme
+- **Y-06** · Punto de decisión ~6-ene-2027: seguir (10,000/semana) solo si aparece potencial ≥7 en una habilidad principal, o ≥6 con especialidad. · firme
+- Detalle: `docs/cantera-optimizacion.md` y `docs/cantera-plantilla.md`.
+
+## 8. Operación (X)
+
+- **X-01** · Hattrick solo se navega con un navegador con pantalla (no headless), con navegación normal. No se evade Cloudflare ni CAPTCHAs. · [Hattrick, 18-dic; Joan] · firme
+- **X-02** · Trabajar en la pestaña propia de Claude; nunca navegar las de Joan; leer el host (wwwNN) antes de navegar. · [lección] · firme
+- **X-03** · Sesión: pulso cada 25 minutos. Si cae: anotar, avisar a Joan una sola vez y no pedir la tarjeta de login sin que él diga que está delante. La causa de las caídas es desconocida (han durado de 3 a 24+ horas). · [Joan; datos 25–28 dic] · firme
+- **X-04** · Horas a Joan en hora de Florida (HT − 6 h). · [Joan] · firme
+- **X-05** · Registrar cada evento en el repo y hacer push; `pendientes.md` es el estado vivo. · [Joan] · firme
+
+## 9. Herramientas y registro (H)
+
+- **H-01** · Compra: `sueldo.py` + `tsi.py` + ficha + Transfer Compare de su franja de edad (y del perfil al que llegaría). Venta: Transfer Compare del día + `venta.py listar` y `neto`. El resto de herramientas (`psicotsi`, `htms`, `puestos`, `calificaciones`) son de apoyo, no obligatorias. · [Joan, 21-dic; simplificada 27-dic] · firme
+- **H-02** · Viernes tras el entrenamiento: releer la estimación del juego, añadirla a `data/estimacion-juego.csv` y correr `proyeccion.py equipo`. · [Joan, 12-dic] · firme
+- **H-03** · Cada barrido de mercado se ingiere en `data/mercado-subastas.csv`; los cierres de los jugadores seguidos se registran con su precio final. · [Joan, 13-dic] · firme
+- **H-04** · Si una herramienta falla o contradice al juego, se dice en el reporte y se anota en `docs/aprendizajes.md`. · firme
+- **H-05** · Herramientas externas: solo las del catálogo CHPP y solo si Joan las autoriza él mismo. Preferir herramientas propias en Python en el repo. · [Joan, 21-dic] · firme
+
+---
+
+## 10. Sustituidas (no vigentes; se conservan para entender el historial)
+
+| Regla vieja | Sustituida por | Fecha |
+|---|---|---|
+| No comprar controversial/nasty "sin excepciones" (27-nov) → relajada "siempre alértame" (21-dic) | C-02 + O-03 | 27-dic |
+| Topes en X3,000 / X7,000 y cifras tipo 19,700 | C-10 | 26-dic |
+| Nunca superar el tope (sin matiz) | A-03 | 25-dic |
+| Un solo autobid gratis al tope | C-12 (ya no hay Supporter) | 27-dic |
+| Comprar de 25–75 días / descuento 35 % desde 70 días / menores de 18 días no se persiguen / aprobación de <17 días | C-03 + C-04 | 27-dic |
+| Límite de compras por ronda (8, +2, 6, 1) | C-14 + P-01 + P-02 | 27-dic |
+| Franja de venta 19:00–23:30 HT cualquier día; "listar el viernes → cierra lunes" | V-01 | 26-dic |
+| Vender el mismo día en que sube | V-03 | 27-dic |
+| Salida en 1,000 | V-05 (pendiente) | 27-dic |
+| Cancelar una venta solo en los 10 minutos siguientes | V-07 | 26-dic |
+| No mover jugadores entre 100 % y 50 %; al 50 % solo PM7 ≤40 días | E-03 | 21-dic |
+| La sesión cae si Joan entra desde otro dispositivo | X-03 | 27-dic |
+| Pipeline obligatorio de 5 herramientas por compra | H-01 | 27-dic |
+| Medianas fijas en las reglas (PM8+P6 168,000, etc.) | van en `docs/precios.md` | 27-dic |
+
+## 11. Registro de cambios
+
+| Fecha | Cambio |
+|---|---|
+| 27-dic-2026 | Versión 2: reescritura completa con IDs por sección y estándar para agregar reglas (§0). Nuevas: O-02, O-03, C-02, C-04, C-07, C-09, C-16, E-04. Aprobada por Joan. |
