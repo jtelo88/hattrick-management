@@ -85,7 +85,8 @@ Versión 2 — reescrita el 27-dic-2026 (aprobada por Joan). La versión anterio
 - **V-02** · La subasta dura 72 horas exactas: para cerrar el domingo se lista el jueves a la misma hora; para el sábado, el miércoles. · [oficial] · firme
 - **V-03** · Jugador que va a subir el viernes: se lista el jueves por la tarde (sube con la subasta abierta y cierra el domingo). Solo si la estimación da margen claro de subida; si no, se espera una semana. · [lección: Ferrán; plan Choi/Vandervorst] · hipótesis
 - **V-04** · Solo se puede listar a quien jugó al menos un partido con nosotros. Las reventas puras se alinean una vez en un puesto que no quite entrenamiento. · [oficial] · firme
-- **V-05** · Precio de salida: **pendiente de decisión de Joan** (punto de no perder vs. precios altos tipo 59,700). Evidencia: Ferrán 1,000 → 63,240; Petri 39,700 → 60,000 con 7 pujas; Malezieux 49,700 → una puja al mínimo. Mientras tanto, nunca salir cerca de la mediana. · [datos, n=3] · hipótesis
+- **V-05** · Precio de salida = punto de no perder + ganancia objetivo por el tiempo entrenado: `(costo + 1,000 de tarifa + 12,000 × semanas al 100 % + 6,000 × semanas al 50 %) ÷ retención` (`tools/venta.py`), redondeado a miles y sin caer en decena de mil exacta. **Tope de cordura:** si ese número queda por encima del precio al que esperamos venderlo (comparables conservadores de su franja de edad leídos ese día), NO se usa: se sale en ~85 % del precio esperado y se anota en la tesis que el flip no alcanzó la ganancia objetivo. · [Joan, 27-dic] · firme
+- **V-05b** · Parámetros de V-05: 12,000 por semana al 100 % y 6,000 al 50 %. Origen: ganancia neta por semana de entrenamiento en los flips cerrados (Ferrán +43,196 en 1 semana; Petri +50,944 en ~4; Cociorvă ~+21,600 en ~2.5; mediana ≈ 12,700). Se recalibra con cada tesis cerrada. · [datos, n=3] · hipótesis
 - **V-06** · Listar cuesta 1,000 (no se devuelve) y retenemos 85–93 % según el tiempo en el club (`tools/venta.py neto`). Perfiles que se venden en ~1,000 se despiden, no se listan. · [oficial; lección: Algeier] · firme
 - **V-07** · Una subasta propia sin pujas se puede cancelar (la tarifa no se devuelve). · [lección: Lang, 26-dic] · firme
 - **V-08** · Al vender se cierra la tesis: precio, neto, ganancia, si acertamos y el aprendizaje. · [Joan, 7-dic] · firme
@@ -147,7 +148,7 @@ Versión 2 — reescrita el 27-dic-2026 (aprobada por Joan). La versión anterio
 | Límite de compras por ronda (8, +2, 6, 1) | C-14 + P-01 + P-02 | 27-dic |
 | Franja de venta 19:00–23:30 HT cualquier día; "listar el viernes → cierra lunes" | V-01 | 26-dic |
 | Vender el mismo día en que sube | V-03 | 27-dic |
-| Salida en 1,000 | V-05 (pendiente) | 27-dic |
+| Salida en 1,000; precios altos tipo 59,700 | V-05 | 27-dic |
 | Cancelar una venta solo en los 10 minutos siguientes | V-07 | 26-dic |
 | No mover jugadores entre 100 % y 50 %; al 50 % solo PM7 ≤40 días | E-03 | 21-dic |
 | La sesión cae si Joan entra desde otro dispositivo | X-03 | 27-dic |
@@ -159,3 +160,4 @@ Versión 2 — reescrita el 27-dic-2026 (aprobada por Joan). La versión anterio
 | Fecha | Cambio |
 |---|---|
 | 27-dic-2026 | Versión 2: reescritura completa con IDs por sección y estándar para agregar reglas (§0). Nuevas: O-02, O-03, C-02, C-04, C-07, C-09, C-16, E-04. Aprobada por Joan. |
+| 27-dic-2026 | V-05 fijada por Joan: salida = no perder + ganancia por semana entrenada, con tope de cordura; V-05b parámetros (12,000 / 6,000). |
