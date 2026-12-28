@@ -575,3 +575,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Lun 28-dic (dom noche Florida): docs/reglas.md reescrito (versión 2, IDs por sección O/A/C/V/E/P/Y/X/H, estándar para agregar reglas en §0, tabla de sustituidas). Aprobado por Joan. Pendiente: V-05 (precio de salida) y el sí a los 5 candidatos.
 - V-05 fijada (salida = no perder + 12,000/sem al 100 % + 6,000/sem al 50 %, con tope de cordura). Los precios de los listados del jue 31-dic (Lang, Choi, Vandervorst) se recalculan ese día con V-05 y Transfer Compare; los 59,700/89,700 del texto de la tarea quedan obsoletos. Compras: objetivo 3 (Giuliano, Schulte, Künzle); Arregui suplente; da Cruz fuera. Sin sí de Joan todavía.
 - H-06/H-07 + tools/frescura.py (control de datos viejos). Añadidos a comparables.csv: ventas propias Petri y Malezieux y las 10 ventas del TC de Giuliano. VENCIDOS a atender: ventas.csv (último dato 27-nov), entrenamientos/estimación/plantilla (falta el entrenamiento del vie 25-dic y las altas/bajas desde el 21-dic).
+
+## Lun 28-dic 05:20 HT — Datos al día, pujas aprobadas y sustitutos
+- Joan aprobó (27-dic noche Florida): pujar por **Giuliano (tope 23,000)** y **Künzle (tope 33,000)**, sin perseguir por encima del tope. Puestas: Giuliano 11,000 y Künzle 1,000 (somos primeros en ambos). Tareas de defensa: mar 29-dic 13:24 UTC (Giuliano) y mié 30-dic 19:19 UTC (Künzle).
+- Máximo 2 compras; entran en los puestos que liberan Choi y Vandervorst el dom 3-ene. Esta semana NO se desplaza a Kolczak (3,000; sube ≈15-ene), Kijanowski (7,000; sube ≈8-ene si sigue al 100 %) ni Vandervorst.
+- **Sustitutos propuestos (EN ESPERA del sí de Joan; nombres nuevos):** Schulte 518894315 (sympathetic, 7.70, 2 entrenamientos, tope 11,000, cierra mar 29 21:08 HT) y Nourn 518876205 (popular, 27 d, 7.50, 3 entrenamientos, tope 17,000, cierra mar 29 10:07 HT). Solo se usan si se pierde Giuliano o Künzle.
+- Corrección: Petri se vendió como Jugadas 8 + Pases 6 (subió el 11-dic), no como Jugadas 7.
+- Datos: plantilla, entrenamiento del 25-dic, 95 ventas de TC en 10 perfiles; estimacion-juego congelada (era de Supporter).
