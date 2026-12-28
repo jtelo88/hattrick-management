@@ -12,7 +12,7 @@ Los aprendizajes se anotan primero en `docs/aprendizajes.md` (hipótesis → en 
 5. Antes de despedir a alguien, abrir su ficha y revisar para qué se fichó. [lección: Aguilera es el prospecto de entrenador y estuvo a punto de despedirse el 6-dic]
 
 ## 2. Compras
-1. No comprar "controversial person" ni "nasty fellow", sin excepciones. [Joan, 27-nov]
+1. Carácter: pleasant o mejor; controversial y nasty fuera salvo compra marcada PRIORIDAD ALTA/URGENTE (ver §11). [Joan, 27-nov; relajada 21-dic; restablecida 27-dic]
 2. Nunca pujar ni poner topes en decenas de mil redondas (10,000, 20,000…): usar X3,000 / X7,000. [Joan, 29-nov]
 3. Un solo autobid gratis a la vez: ponerlo de una vez al tope en el objetivo prioritario y pasarlo al siguiente cuando cierre. Los rivales suelen tener autobid; con empate gana el autobid más antiguo. [lección: D'Angelo, Sigdel]
 4. **El tope y el precio de venta se fijan contra la mediana de Transfer Compare leída ese mismo día** (`docs/precios.md`), corregida por edad y hora de cierre; nunca contra la puja visible ni contra "Estimated Value" (que es la media). Las pujas tempranas no indican el precio final. [lección: Sylvestre 1,000 → 24,000; D'Angelo 8,000 → 309,060]
@@ -95,5 +95,13 @@ Ninguna propuesta de compra, venta o reparto de puestos se hace sin correr antes
 
 - (21-dic) Compras 'cerca de subir': además de TSI y Transfer Compare, correr `tools/sueldo.py`; si el sueldo y el TSI no coinciden en subnivel alto, bajar el tope o descartar.
 - (21-dic) [Joan] **Siempre buscar amistoso**, del primer equipo y de la cantera: comprobar cada semana que hay uno reservado; si no, entrar al pool de amistosos y retar rivales. El reingreso automático al pool del primer equipo depende de Supporter (vence 23-dic): desde entonces, hacerlo a mano cada jueves.
-- (21-dic) [Joan] Carácter: se RELAJA la prohibición de comprar 'controversial'/'nasty' para flips ('relájala a ver qué sale pero siempre alértame'). Se pueden proponer y comprar, pero SIEMPRE avisando a Joan del carácter y del riesgo de ánimo (controversial 47 %, nasty 69 %) en la propuesta y al comprar. Esta línea sustituye a las menciones anteriores de 'no comprar controversial/nasty'.
+- (21-dic) [Joan] Carácter: se RELAJA la prohibición de comprar 'controversial'/'nasty' para flips ('relájala a ver qué sale pero siempre alértame'). Se pueden proponer y comprar, pero SIEMPRE avisando a Joan del carácter y del riesgo de ánimo (controversial 47 %, nasty 69 %) en la propuesta y al comprar. Esta línea sustituye a las menciones anteriores de 'no comprar controversial/nasty'. **[SUSTITUIDA el 27-dic-2026 por §11: pleasant o mejor salvo prioridad alta/urgente.]**
 - (21-dic) [Joan] Cantera: no contratar más ojeadores por ahora ('esperemos mejor').
+
+## 11. Calidad primero; las excepciones solo con prioridad declarada (Joan, 27-dic-2026)
+1. **Objetivo permanente de compras:** comprar los MEJORES jugadores al MEJOR precio, pesando tres cosas: rentabilidad (precio de compra vs. venta esperada), beneficio (cuán cerca está de subir: 1–3 entrenamientos) e impacto del carácter en el equipo.
+2. **Carácter: pleasant o mejor** (pleasant, sympathetic, popular, beloved). Vuelve a ser la norma. Controversial y nasty quedan fuera por defecto. Esta línea sustituye la relajación del 21-dic (§10, línea "Carácter").
+3. **No saltarse las reglas para comprar jugadores de menor calidad.** Las reglas de este documento (carácter, edad ≥25 días, subnivel cerca de subir, topes, piso de caja, cierres de venta en fin de semana) no se relajan por conveniencia ni porque "haya un hueco".
+4. **Única excepción:** que Joan (o Claude con su aprobación explícita) marque la compra como **PRIORIDAD ALTA o URGENTE**. Solo entonces se puede proponer un jugador que incumpla alguna regla, diciendo cuál incumple y por qué compensa. Sin esa marca, el candidato no se propone.
+5. Toda propuesta de compra lleva: subnivel estimado (sueldo/TSI y fecha de la medición), entrenamientos para subir, carácter, tope en miles redondos, venta esperada y qué regla incumple (si alguna; normalmente "ninguna").
+6. Efecto inmediato: Scigliano (controversial) no cumple; no se sube su puja de 1,700 salvo prioridad declarada.
