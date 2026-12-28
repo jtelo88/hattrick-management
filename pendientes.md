@@ -564,3 +564,10 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Keep-alive dom 27-dic 22:01 UTC: sesión viva 18 h 41 min (login 03:20 UTC, www82). Künzle, Arregui y Giuliano: esperando sí/no de Joan.
 - Lun 28-dic 00:11 UTC: LIGA jornada 7: Utah Gurus 2–1 Satoshian FC (Sanders 9'; posesión 52 %/50 %; ocasiones 5–5). Alineación jugada: Carey; Whitaker, Coppock, Peterson; Soykök, Brunello, Choi, Mascort, Yangki; Gilland, Sanders (los 5 medios entrenan). Sesión viva 20 h 51 min.
 - Keep-alive lun 28-dic 02:21 UTC: sesión viva 23 h 01 min (login dom 03:20 UTC, www82).
+
+## Lun 28-dic 04:44 HT — Barrido amplio pedido por Joan (68 subastas PM7 17a 25–95 d, TSI ≥1,600)
+- Joan (27-dic noche): cubrir los puestos vendidos con los mejores precio/beneficio a 1–3 semanas de subir; **carácter pleasant o mejor** (Scigliano es controversial → no subir más su puja sin su sí); aprovechar cierres entre semana.
+- Ranking por subnivel (sueldo reciente / TSI): Künzle 7.95 (pleasant, mié 20:34 HT), Arregui 7.91 (pleasant, mié 18:55), Giuliano 7.87 (pleasant, mar 14:39), Schulte 7.70 (SYMPATHETIC, mar 21:08), da Cruz 7.65 (pleasant, HOY lun 12:29), Villegas 7.62 (pleasant, mar 21:41). Descartados: Petschnig (93 d), Ayala (85 d, ya en 20,000), resto <7.55.
+- Dato propio (débil, perfiles mezclados): cierres con precio final en la base — entre semana n=36 mediana 39,000; fin de semana n=27 mediana 101,000.
+- Topes propuestos: Künzle 33,000; Arregui 27,000; Giuliano 23,000; Schulte 17,000; Villegas 13,000; da Cruz 11,000. Parar al ganar 5 (plantilla 30). Todo en espera del sí de Joan.
+- Liga J7: 1–2 en Utah Gurus; mediocampo igualado ("poor – very high" ambos), posesión 52/50.
