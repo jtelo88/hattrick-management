@@ -562,3 +562,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Todos en espera-aprobacion: NO se puja sin el sí de Joan. Caja 252,892; con los 4 topes (21+23+33+27 = 104,000) quedarían 148,892.
 - Sesión viva 17 h (login 03:20 UTC).
 - Keep-alive dom 27-dic 22:01 UTC: sesión viva 18 h 41 min (login 03:20 UTC, www82). Künzle, Arregui y Giuliano: esperando sí/no de Joan.
+- Lun 28-dic 00:11 UTC: LIGA jornada 7: Utah Gurus 2–1 Satoshian FC (Sanders 9'; posesión 52 %/50 %; ocasiones 5–5). Alineación jugada: Carey; Whitaker, Coppock, Peterson; Soykök, Brunello, Choi, Mascort, Yangki; Gilland, Sanders (los 5 medios entrenan). Sesión viva 20 h 51 min.
