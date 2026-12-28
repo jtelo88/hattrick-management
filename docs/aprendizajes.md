@@ -155,4 +155,4 @@ Cómo se va a probar A13: en `data/subastas-seguidas.csv` ya se guarda la hora d
 - Antes de proponer un tope, comparar con los comparables de la MISMA franja de edad, no con la mediana del perfil (Scigliano: mediana 76,220 pero los de 67–110 días cerraron 30,000–79,000 → 39,700 no era ganga).
 
 ## A62 — Calidad primero: no proponer candidatos que incumplan reglas sin prioridad declarada (27-dic-2026)
-Joan: "no tiene sentido saltarse las reglas y comprar jugadores de mala calidad al menos que asignemos la compra como prioridad alta o urgente". Error mío: propuse a Scigliano (controversial) apoyándome en la relajación del 21-dic, cuando no había urgencia. Regla: ver docs/reglas.md §11. Los barridos solo proponen pleasant o mejor.
+Joan: "no tiene sentido saltarse las reglas y comprar jugadores de mala calidad al menos que asignemos la compra como prioridad alta o urgente". Error mío: propuse a Scigliano (controversial) apoyándome en la relajación del 21-dic, cuando no había urgencia. Regla: ver docs/reglas.md O-02, O-03 y C-02. Los barridos solo proponen pleasant o mejor.
