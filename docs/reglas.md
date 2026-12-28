@@ -134,6 +134,8 @@ Versión 2 — reescrita el 27-dic-2026 (aprobada por Joan). La versión anterio
 - **H-04** · Si una herramienta falla o contradice al juego, se dice en el reporte y se anota en `docs/aprendizajes.md`. · firme
 - **H-05** · Herramientas externas: solo las del catálogo CHPP y solo si Joan las autoriza él mismo. Preferir herramientas propias en Python en el repo. · [Joan, 21-dic] · firme
 
+- **H-06** · Frescura de los datos de precios. Correr `python3 tools/frescura.py` (a) en el resumen diario, (b) antes de proponer una compra o un listado y (c) cada viernes tras el entrenamiento. Si marca algo VENCIDO, se actualiza antes de proponer, o se le dice a Joan qué dato está viejo. Los plazos por archivo están en el propio script. · [Joan, 27-dic] · firme
+- **H-07** · Momentos que obligan a escribir un precio en el repo, el mismo día: cada lectura de Transfer Compare (las 10 ventas → `data/comparables.csv`), cada compra y cada venta propia (→ `comparables.csv`, `tesis.csv`), cada cierre de un jugador seguido (→ `watchlist.csv`, `mercado-subastas.csv`). Las medianas por perfil (`medianas-perfil.csv`, `ventas.csv`) se releen al menos cada 7 y 14 días para los perfiles que compramos y a los que llegan. · [Joan, 27-dic; lección: ventas.csv sin datos desde el 27-nov] · firme
 ---
 
 ## 10. Sustituidas (no vigentes; se conservan para entender el historial)
@@ -161,3 +163,4 @@ Versión 2 — reescrita el 27-dic-2026 (aprobada por Joan). La versión anterio
 |---|---|
 | 27-dic-2026 | Versión 2: reescritura completa con IDs por sección y estándar para agregar reglas (§0). Nuevas: O-02, O-03, C-02, C-04, C-07, C-09, C-16, E-04. Aprobada por Joan. |
 | 27-dic-2026 | V-05 fijada por Joan: salida = no perder + ganancia por semana entrenada, con tope de cordura; V-05b parámetros (12,000 / 6,000). |
+| 27-dic-2026 | H-06 y H-07: control de frescura de los datos de precios (`tools/frescura.py`). |
