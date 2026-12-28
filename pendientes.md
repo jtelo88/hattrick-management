@@ -582,3 +582,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - **Sustitutos propuestos (EN ESPERA del sí de Joan; nombres nuevos):** Schulte 518894315 (sympathetic, 7.70, 2 entrenamientos, tope 11,000, cierra mar 29 21:08 HT) y Nourn 518876205 (popular, 27 d, 7.50, 3 entrenamientos, tope 17,000, cierra mar 29 10:07 HT). Solo se usan si se pierde Giuliano o Künzle.
 - Corrección: Petri se vendió como Jugadas 8 + Pases 6 (subió el 11-dic), no como Jugadas 7.
 - Datos: plantilla, entrenamiento del 25-dic, 95 ventas de TC en 10 perfiles; estimacion-juego congelada (era de Supporter).
+- Keep-alive lun 28-dic 04:31 UTC: sesión viva 25 h 11 min (login dom 03:20 UTC, www82).
