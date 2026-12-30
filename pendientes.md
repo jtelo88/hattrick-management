@@ -592,3 +592,6 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Mar 29-dic 13:52 UTC (ficha pública): **Giuliano PERDIDO** → Lolo72190 FC (nuestra puja quedó en 11,000; no se defendió por falta de sesión; precio final por leer). Scigliano sigue en First FC Island Horses (no lo compramos). Schulte sigue en Kleines Ferkelchen (cierra 20:08 UTC). Künzle: única puja viva (1,000; tope 33,000; mié 19:34 UTC).
 - Mar 29-dic 20:15 UTC: barrido NO ejecutado (sin sesión ~40 h). Schulte cerró 20:08 UTC sin puja nuestra. Reprogramado 04:15 UTC.
 - Mié 30-dic 04:16 UTC: barrido NO ejecutado (sin sesión ~48 h). El panel del navegador se volvió a recrear (la app de Claude en la Mac se reabrió entre la 01:32 y las 04:16 UTC). Reprogramado 12:17 UTC.
+- Mié 30-dic 17:00 UTC: sin sesión (~60 h). Aviso (a) al teléfono ENVIADO (Künzle). Keep-alive sigue cada 240 min.
+- Mié 30-dic 19:19 UTC: defensa de Künzle NO ejecutada (sin sesión; puja puesta 1,000, tope 33,000).
+- Mié 30-dic 19:50 UTC (ficha pública): **Künzle PERDIDO** → Domingo FC. Precio final por leer al recuperar sesión. Ya no queda ninguna puja viva. Huecos de Choi/Vandervorst (desde dom 3-ene) siguen sin sustituto: hace falta barrido con sesión.
