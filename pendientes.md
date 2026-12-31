@@ -598,3 +598,6 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Mié 30-dic 20:18 UTC: barrido NO ejecutado (sin sesión ~64 h). Reprogramado 04:19 UTC.
 - Jue 31-dic 04:19 UTC: barrido NO ejecutado (sin sesión ~72 h). Reprogramado 12:20 UTC.
 - Jue 31-dic 12:20 UTC: barrido NO ejecutado (sin sesión ~80 h). Reprogramado 20:21 UTC.
+- Jue 31-dic 12:30 UTC: revisión de amistosos NO ejecutada (sin sesión); reintento 18:31 UTC.
+- Jue 31-dic 16:30 UTC: sin sesión (~84 h). Aviso (b) al teléfono ENVIADO (listados).
+- Jue 31-dic 18:30 UTC: listados NO ejecutados (sin sesión). Reintentos: keep-alive 20:31 UTC y último intento 21:30 UTC; si no, pasan al jue 7-ene (preguntar a Joan).
