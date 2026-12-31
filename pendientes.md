@@ -602,3 +602,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Jue 31-dic 16:30 UTC: sin sesión (~84 h). Aviso (b) al teléfono ENVIADO (listados).
 - Jue 31-dic 18:30 UTC: listados NO ejecutados (sin sesión). Reintentos: keep-alive 20:31 UTC y último intento 21:30 UTC; si no, pasan al jue 7-ene (preguntar a Joan).
 - Jue 31-dic 20:21 UTC: barrido NO ejecutado (sin sesión ~88 h). Reprogramado 1-ene 04:22 UTC.
+- Jue 31-dic 21:30 UTC: último intento de listados NO ejecutado (sin sesión ~89 h). **Lang, Choi, Vandervorst y MacDonald NO se listaron**: pasan al jue 7-ene (18:00–22:00 UTC, cierre dom 10-ene), pendiente de que Joan confirme o diga otra cosa. Consecuencia: puestos de Choi/Vandervorst no se liberan hasta ~10-ene → sin compras hasta entonces (C-14). Choi tendrá ~95 d al listar.
