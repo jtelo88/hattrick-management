@@ -603,3 +603,13 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Jue 31-dic 18:30 UTC: listados NO ejecutados (sin sesión). Reintentos: keep-alive 20:31 UTC y último intento 21:30 UTC; si no, pasan al jue 7-ene (preguntar a Joan).
 - Jue 31-dic 20:21 UTC: barrido NO ejecutado (sin sesión ~88 h). Reprogramado 1-ene 04:22 UTC.
 - Jue 31-dic 21:30 UTC: último intento de listados NO ejecutado (sin sesión ~89 h). **Lang, Choi, Vandervorst y MacDonald NO se listaron**: pasan al jue 7-ene (18:00–22:00 UTC, cierre dom 10-ene), pendiente de que Joan confirme o diga otra cosa. Consecuencia: puestos de Choi/Vandervorst no se liberan hasta ~10-ene → sin compras hasta entonces (C-14). Choi tendrá ~95 d al listar.
+
+## Jue 31-dic 21:33 UTC (22:33 HT) — SESIÓN RECUPERADA (Joan hizo login; host www89) y LISTADOS HECHOS
+- Sesión caída ~89 h (28-dic 04:30 → 31-dic 21:33 UTC). Mi pestaña "seed". OJO: usé fetch en página para leer 4 fichas y Cloudflare respondió con challenge en 2 → confirmado: SOLO navegación normal, nunca fetch.
+- Caja 260,093 (New Signings 0 esta semana → Scigliano no se compró). Amistoso 30-dic: RRVFC 8–0 Satoshian; Vandervorst jugó IM 94' (ya se puede vender).
+- LISTADOS (Joan: "lista a los jugadores", confirmando hora; 22:34–22:37 HT, dentro de V-01), cierre dom 3-ene:
+  - Lang 517853821 (PM8 D6 Sc6, 59 d, TSI 2,610): salida 67,000 (V-05: (11,000+1,000+4×12,000)/0.8888); cierra 22:34 HT; retención 89.20 %. TC PM8+D6+Sc: 89,000–100,000 los más bajos de 90+ d; mediana 133,140.
+  - Vandervorst 518767684 (PM7 P6, 76 d, TSI 2,070): salida 62,000 (V-05: (40,700+1,000+12,000)/0.8595); cierra 22:35 HT; retención 85.95 %. TC PM7+P6: mediana 52,500; sin especialidad TSI 2,130 96 d = 80,000; varios en 1,000.
+  - Choi 516944810 (PM7 D7, 88 d, TSI 2,570, forma 5): salida 62,000 = punto de no perder (V-05 daba ~129,000 → tope de cordura; 85 % del esperado quedaba bajo el no-perder, se usa el no-perder); cierra 22:36 HT; retención 89.12 %. TC PM7+D7: mediana 108,500 pero de su edad sin especialidad 12,000 (83 d) y 58,000 (91 d, Powerful); 91,000–255,000 con especialidad.
+  - MacDonald 518291831: salida 2,700; cierra 22:37 HT; retención 89.35 %.
+- Pendiente con sesión: entrenamiento vie 1-ene (subidas Choi/Vandervorst), amistoso 6-ene, precios finales de la watchlist, barrido.
