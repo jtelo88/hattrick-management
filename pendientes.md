@@ -596,3 +596,4 @@ Método: `psicotsi.py` + `tsi.py` sobre 136 subastas abiertas del CSV y 50 de do
 - Mié 30-dic 19:19 UTC: defensa de Künzle NO ejecutada (sin sesión; puja puesta 1,000, tope 33,000).
 - Mié 30-dic 19:50 UTC (ficha pública): **Künzle PERDIDO** → Domingo FC. Precio final por leer al recuperar sesión. Ya no queda ninguna puja viva. Huecos de Choi/Vandervorst (desde dom 3-ene) siguen sin sustituto: hace falta barrido con sesión.
 - Mié 30-dic 20:18 UTC: barrido NO ejecutado (sin sesión ~64 h). Reprogramado 04:19 UTC.
+- Jue 31-dic 04:19 UTC: barrido NO ejecutado (sin sesión ~72 h). Reprogramado 12:20 UTC.
